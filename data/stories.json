@@ -37,25 +37,6 @@
    "instructions_checked": true
   },
   {
-   "id": "29bf9050cc14",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Exploit für Windows Active Directory Schwachstelle CVE-2026-70229",
-   "link": "https://borncity.com/blog/2026/11/21/exploit-fuer-windows-active-directory-schwachstelle-cve-2026-70229/",
-   "published": "2026-11-21T16:41:29+00:00",
-   "summary": "Im Oktober 2026 hat Microsoft die Remote Code Execution-Schwachstelle CVE-2026-70229 geschlossen. Die Sicherheitslücke betrifft Windows Active Directory Domain Services, verursacht durch eine fehlerhafte Autorisierung. Die Sicherheitslücke hat einen CVSS-Basiswert von 8,1. Nun wurde ein Proof of Concept für einen…",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
-   "cves": [
-    "CVE-2026-70229"
-   ],
-   "first_seen": "2026-11-21T19:49:12.288442+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "024a76b249e7",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -2047,25 +2028,6 @@
    "instructions_checked": true
   },
   {
-   "id": "4b6021947b3e",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-   "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-   "published": "2026-11-21T15:17:27+00:00",
-   "summary": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2024/12/19/android-malware-botnet.jpg",
-   "cves": [],
-   "first_seen": "2026-11-21T19:49:12.288442+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Users should only buy certified Android devices from reputable manufacturers and ensure that Play Protect is available and active."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "f8665cc5b1ef",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2143,6 +2105,28 @@
    "instructions_checked": true
   },
   {
+   "id": "259243c742ec",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "published": "2026-11-28T17:45:59+00:00",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg",
+   "cves": [],
+   "first_seen": "2026-11-28T21:09:07.497789+00:00",
+   "image_checked": true,
+   "instructions": [
+    "College Board says users should be prepared to receive these password reset notifications, with additional resets potentially being issued as the investigation continues.",
+    "In a security incident update published Friday, College Board confirmed that threat actors gained access to systems used to create new accounts and submit CSS Profile applications for financial aid.",
+    "\"Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" reads College Board's security update .",
+    "The student had not initiated the password change but was able to regain access to his account and reset his password."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "30a43f231a87",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2179,25 +2163,6 @@
    "first_seen": "2026-11-24T18:01:18.816744+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "efef5bd50b96",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-   "published": "2026-11-21T14:26:04+00:00",
-   "summary": "FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between local, state, and federal law enforcement agencies.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2022/12/16/FBI__headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-11-21T19:49:12.288442+00:00",
-   "image_checked": true,
-   "instructions": [
-    "mSecure password manager hack prompts password reset warnings"
-   ],
    "instructions_checked": true
   },
   {
@@ -2417,28 +2382,6 @@
    "instructions_checked": true
   },
   {
-   "id": "1e1dbef95d66",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-   "published": "2026-11-21T18:01:58+00:00",
-   "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2024/01/26/microsoft-red-header.jpg",
-   "cves": [],
-   "first_seen": "2026-11-21T19:49:12.288442+00:00",
-   "image_checked": true,
-   "instructions": [
-    "However, Microsoft recommends that organizations alert their security teams to potential targeted phishing and social-engineering attacks that could target the exposed administrator email addresses and tenant information.",
-    "Organizations are also advised to ensure privileged accounts use phishing-resistant multifactor authentication, review their Connect Health configurations, and examine Microsoft Entra audit and sign-in logs for suspicious activity.",
-    "Microsoft releases Windows 10 KB5126657 extended security update",
-    "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "a3b682ce2592",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2633,6 +2576,28 @@
    "first_seen": "2026-11-24T18:01:18.816744+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "2607e0272e79",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "published": "2026-11-28T15:32:49+00:00",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/malware.jpg",
+   "cves": [],
+   "first_seen": "2026-11-28T21:09:07.497789+00:00",
+   "image_checked": true,
+   "instructions": [
+    "However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use.",
+    "Users are advised to check their downloads against the SHA-256 published on the official download page.",
+    "The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication.",
+    "“Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.”"
+   ],
    "instructions_checked": true
   },
   {
@@ -3092,6 +3057,23 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "7968afa19ba3",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "published": "2026-11-25T14:06:06+00:00",
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-11-28T21:09:07.497789+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "5265d3f089df",
