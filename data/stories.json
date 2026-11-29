@@ -2623,26 +2623,6 @@
    "instructions_checked": true
   },
   {
-   "id": "9f2af01a2aa9",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-   "published": "2026-11-21T22:59:58+00:00",
-   "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2022/12/09/Rackspace.jpg",
-   "cves": [],
-   "first_seen": "2026-11-22T00:16:44.111931+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Rackspace also advised customers to analyze logs associated with databases, container registries, Git repositories, cloud storage, and third-party services dating back to November 17 to identify possible abuse of exposed credentials.",
-    "Affected customers have been instructed to reissue their Spot API tokens, replace refresh tokens used in automation tools, download fresh Kubernetes configuration files, and rotate credentials stored in their cluster Secrets."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "adb18ca6aea0",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3068,7 +3048,7 @@
    "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
    "published": "2026-11-25T14:06:06+00:00",
    "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-   "image": null,
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-11-28T21:09:07.497789+00:00",
    "image_checked": true,
@@ -3304,6 +3284,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-11-25T20:40:14.417616+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "cd4d25c27a80",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "published": "2026-11-24T23:30:19+00:00",
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64c5b91d356b8f36/695dcdfe65f0530fe8307f73/2WE59B9.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-11-29T02:23:10.188396+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -3759,25 +3755,6 @@
    "first_seen": "2026-11-24T18:01:18.816744+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "aeb7ef21f8ed",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-   "link": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-   "published": "2026-11-22T00:53:02+00:00",
-   "summary": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains. The post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/04/FBI-Surveillance.jpg",
-   "cves": [],
-   "first_seen": "2026-11-22T07:11:15.030065+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Trump Administration Moves to Block China From Indirect Access to American AI Technology"
-   ],
    "instructions_checked": true
   },
   {
