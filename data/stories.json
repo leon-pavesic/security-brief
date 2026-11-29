@@ -2026,25 +2026,6 @@
    "instructions_checked": true
   },
   {
-   "id": "855a50efe0f3",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-   "published": "2026-11-22T15:43:04+00:00",
-   "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/credit-cards.jpg",
-   "cves": [],
-   "first_seen": "2026-11-22T21:17:16.911335+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Cleverbridge also recommends contacting card issuers about the incident, as banks may decide to replace compromised cards."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "259243c742ec",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2158,28 +2139,6 @@
    "instructions": [
     "The company also shared indicators of compromise (IoCs) that could help identify additional intrusions or block future attempts.",
     "mSecure password manager hack prompts password reset warnings"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "e84afceb005f",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-   "published": "2026-11-22T18:45:37+00:00",
-   "summary": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting backdoors and reverse shells giving remote access to infected devices.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg",
-   "cves": [],
-   "first_seen": "2026-11-22T21:17:16.911335+00:00",
-   "image_checked": true,
-   "instructions": [
-    "For KVM devices, customers can follow the company's firmware upgrade guidance , which recommends version 1.10.3 or later for the RM10, RM1, RM1V2, RM1PE, and RM4PE, version 1.10.3 beta or later for the RM10RC, and version 1.8.7 or later for the RMQ1.",
-    "In a security advisory published on November 20, GL.iNet confirmed that an unauthorized party exploited a vulnerability in its cloud remote management services to access devices and install malicious software.",
-    "GL.iNet recommends that customers check their devices for signs of infection and install the latest security firmware, even if no malware is detected.",
-    "Router owners should install the latest security firmware for their specific model as soon as it becomes available."
    ],
    "instructions_checked": true
   },
@@ -2337,6 +2296,26 @@
    "image_checked": true,
    "instructions": [
     "That is the requirement we built the AI around, so the model runs wherever a team needs it to, including entirely inside their own network.\" – Luka Šikic, CEO, Secure Block ."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "00939d404eda",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "published": "2026-11-29T15:16:42+00:00",
+   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/newbalance.jpg",
+   "cves": [],
+   "first_seen": "2026-11-29T18:54:21.138701+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The firm advised customers to watch for suspicious communications impersonating New Balance, avoid clicking links or opening email attachments, and report any cases of impersonation to its customer support.",
+    "The KARTE breach impacts 570 companies in Japan, according to an update on November 20 from PLAID ."
    ],
    "instructions_checked": true
   },
@@ -2639,28 +2618,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2361e0929a29",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-   "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-   "published": "2026-11-22T15:15:25+00:00",
-   "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2025/09/08/Signal.jpg",
-   "cves": [],
-   "first_seen": "2026-11-22T15:29:22.436414+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Signal recommends that users upgrade to the latest available version and go to Settings > App Security to check that Block Siri AI is enabled on iOS.",
-    "For macOS 27 users, Signal recommends adding the app to the Excluded Apps list under System Settings > Siri to prevent Siri AI from proactively accessing message content.",
-    "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-    "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "f1397973b7c6",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2779,6 +2736,25 @@
     "In an advisory, the FBI said multiple threat actors had used ARTEX since at least August 2026 in attacks targeting government, defense, healthcare, financial, and technology organizations.",
     "The government should worry less about TP-Link routers and more about it's own security.",
     "According to Reuters , the intrusion was discovered within the past month during an upgrade of the cloud platform, disrupting application migrations and software updates."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "efd756497fad",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "published": "2026-11-29T14:20:29+00:00",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing.",
+   "image": "https://www.bleepstatic.com/content/posts/2026/11/26/webz-dark-web-monitoring-apis-v2.jpg",
+   "cves": [],
+   "first_seen": "2026-11-29T18:54:21.138701+00:00",
+   "image_checked": true,
+   "instructions": [
+    "A password reset can also leave other credentials untouched, including API keys stolen from the same device."
    ],
    "instructions_checked": true
   },
@@ -3298,6 +3274,25 @@
     "Check the recommendations card for the deployment status of monitored mitigations.",
     "Defenders can further reduce and mitigate the effectiveness of ARTEX and similar AI agentic attacks by following Microsoft’s recommendations outlined in this report to reduce internet-facing exposure, secure credentials and secrets, and limit lateral movement paths in their environment.",
     "Additionally, Microsoft recommends customers to enable automatic attack disruption in Microsoft Defender XDR to contain and isolate affected devices during an attack."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "81aea015568f",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+   "published": "2026-11-29T18:15:41+00:00",
+   "summary": "In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/image-61.webp",
+   "cves": [],
+   "first_seen": "2026-11-29T18:54:21.138701+00:00",
+   "instructions": [
+    "With only the article as input, we evaluated how far Perception could take the analysis, from understanding the threat to identifying exposure and recommended actions.",
+    "The result is a set of end-to-end recommendations for protecting your environment against the threat."
    ],
    "instructions_checked": true
   },
