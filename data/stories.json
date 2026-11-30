@@ -531,23 +531,20 @@
    "instructions_checked": true
   },
   {
-   "id": "80927b607c9d",
+   "id": "53c93a9854fb",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-   "link": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-   "published": "2026-11-23T08:24:15+00:00",
-   "summary": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned activity has resulted in unauthorized financial transactions at…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijDifo0ih-I06DQJbgdnt34Xg1qWdMibKByoJO-4vqa50M4yN0Lwu4fDe88GBtoiKHMJnRDYM0WXvYDEMyCWFHEbedl0wzwKI7juH9Q9xs3osQjZK0xPygeuGm0bm6jgpWPa7bca1EuZfTQiLxn-X3aNaAhbchhvemZrCqslieabzsGmz4ezqhrKuYhDyk/s1600/ai-india.jpg",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "published": "2026-11-30T08:51:11+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
    "cves": [],
-   "first_seen": "2026-11-23T10:39:11.528168+00:00",
+   "first_seen": "2026-11-30T10:05:14.976741+00:00",
    "instructions": [
-    "\"In the observed incidents, attackers targeted business records and approval processes to carry out unauthorized transactions through otherwise legitimate systems,\" CERT-In said in an advisory last week.",
-    "\"Organizations should review the security of business applications, critical records, user identities and third-party interfaces,\" CERT-In said.",
-    "\"Existing monitoring and incident-response arrangements should also account for the risks arising from misuse of trusted business processes and automated intrusion activity.\"",
-    "\"It compares code before and after patch announcements, analyzes findings to identify potential vulnerabilities, drafts exploits, and automatically executes them without human intervention.\""
+    "Take steps to evade detection by hiding the app icon, resist efforts to uninstall the app, and issue a \"destroy\" command from the command-and-control (C2) panel to cover up the tracks"
    ],
    "instructions_checked": true
   },
@@ -606,6 +603,27 @@
    "instructions": [
     "Users are advised to update to the latest version of the library for optimal protection.",
     "According to an advisory released by the project maintainer on November 11, 2026, the problem arose from the fact that some user-controlled string options were inserted directly into the generated JavaScript code without adequate validation."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "3d5994da4325",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "published": "2026-11-30T05:46:07+00:00",
+   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+   "cves": [
+    "CVE-2026-124286"
+   ],
+   "first_seen": "2026-11-30T10:05:14.976741+00:00",
+   "instructions": [
+    "\"As a last resort, a client that must use TLS 1.2 and cannot yet take the fix can offer only static RSA key transport suites, which have no ServerKeyExchange and so are not subject to the unsigned-SKX bypass,\" Erlang said.",
+    "It's essential that users move to a patched release, or restrict the client to TLS 1.3."
    ],
    "instructions_checked": true
   },
@@ -735,28 +753,6 @@
    "instructions_checked": true
   },
   {
-   "id": "31afdc96e80b",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-   "published": "2026-11-23T09:11:56+00:00",
-   "summary": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914, carries a CVSS score of 9.3 out of…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWv3LP9w9Iv-ZmqonS5mwf1jDE-lTLUcDPxCOvYn3RF87-n2epMtdhqH5xXf-bsIIyKXq6U9qU5T1OQ6_Y3VeytS0CCA4TLJtFDcfcHR-I2EHY3t2e94UPvppaaXG9jDQPj4wNwt6CdwQCmXm5uK16BAp5Fn12DmxUk-Wu5ZwPT2kPQFo37oxSeqc6hX7X/s1600/asp.net.jpg",
-   "cves": [
-    "CVE-2026-131914"
-   ],
-   "first_seen": "2026-11-23T10:39:11.528168+00:00",
-   "instructions": [
-    "In the absence of an official patch, organizations still using the library are advised to discontinue its use and replace it with an actively supported anti-CSRF alternative such as follows -",
-    "\"Environments with evidence of exploitation should rotate all secrets stored in Web.config and applicationHost.config (including <machineKey> keys, encryption keys, and database credentials) and inspect webroots for unauthorized files.\"",
-    "The Hacker News has contacted Google, and we will update the story if we hear back."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "33d65726f50e",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -841,27 +837,6 @@
     "Those who signed up with GitHub should still log back in to their clients, and reset two-factor authentication if they enabled it.",
     "The security advisory lists hex.pm as affected from February 23, 2016 until Monday.",
     "The Ash flaw requires keyset pagination with a client-supplied cursor, certain sort field types, and a signing secret left at its unset default, according to the Ash advisory ."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "791422e9c323",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-   "published": "2026-11-23T09:04:08+00:00",
-   "summary": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today. The company identified and fixed the flaw on Friday and blocked the access…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6ctvKkiuJ-JViYFHxOV5w1CYjcopn7_YrQt2SnF6JC_SvdOugBSXLdVaMgnWhLCO1NfVgwru4ieWK8L3IeCP-OR75HltWOF5qNhOm9iH_VzJi3PSuUgCUtvhy0zkh_nZFv14tLCRsWly39aREkIphJtNMYUvsGS-CvIwunALU5KxtjFswov-lcS2iqzY/s1600/glinet.jpg",
-   "cves": [],
-   "first_seen": "2026-11-23T10:39:11.528168+00:00",
-   "instructions": [
-    "A model missing from the firmware table below is not necessarily unaffected, the notice says, and owners should not install firmware meant for another model.",
-    "The vendor advises checking the computer attached to an infected KVM for unfamiliar programs, accounts, startup items, and unusual network activity.",
-    "Check before rebooting or upgrading where compromise is suspected, the researchers advise, because the shell's traces disappear at restart.",
-    "Hackers exploited a vulnerability in GL.iNet 's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today."
    ],
    "instructions_checked": true
   },
@@ -1817,28 +1792,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d0dd2916cf58",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft confirms Windows printing issues affecting Forcepoint users",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
-   "published": "2026-11-23T09:11:15+00:00",
-   "summary": "Microsoft confirmed printing issues on systems running Forcepoint DLP software after installing the KB5132043 November 2026 Windows 11 hotpatch.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/05/Windows_11.jpg",
-   "cves": [],
-   "first_seen": "2026-11-23T10:39:11.528168+00:00",
-   "image_checked": true,
-   "instructions": [
-    "According to Microsoft, the printing problems stem from a compatibility issue between the KB5132043 Windows hotpatch update and the Forcepoint DLP Endpoint Agent endpoint data loss prevention solution.",
-    "While a fix is not yet available, Forcepoint has shared a temporary workaround for its customers in this support document , which can be accessed after signing in to the Forcepoint support portal.",
-    "These two known issues should not affect systems with the standard November 2026 Patch Tuesday security updates, only those that have installed the hotpatch updates pushed through Microsoft's Windows Autopatch , a cloud-based enterprise service designed to automate Windows and Microsoft 365 updates.",
-    "Windows 11 KB5132057 update released with 28 changes and fixes"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "bd8fc6246012",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -1985,26 +1938,6 @@
    "image_checked": true
   },
   {
-   "id": "5d81d8091009",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-   "published": "2026-11-23T07:44:19+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/23/Cisco.jpg",
-   "cves": [],
-   "first_seen": "2026-11-23T10:39:11.528168+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Although BOD 26-04 targets only federal agencies, CISA urged all network defenders, including private-sector security teams, to prioritize patching this flaw to block ongoing attacks that may target their networks.",
-    "Two weeks ago, CISA also flagged a high-severity Cisco BroadWorks vulnerability (CVE-2026-20320) as actively exploited in attacks and ordered federal agencies to patch their systems by November 24."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "97df8d954787",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2066,6 +1999,26 @@
     "Those who can't immediately upgrade to Drupal 10.6.23 , 11.3.23 , or 11.4.14 should secure the installer on all new and existing sites by blocking access to /core/install.php in the web server configuration or the .htaccess file in the web root.",
     "\"However, certain sites in unusual or incomplete install states remain vulnerable to site takeover following that advisory, including production sites.",
     "While it has yet to share further details regarding these attacks, Drupal warned users that any unsecured website may have been compromised and advised admins to ensure the user 1 email address is one they control, and to consider resetting it."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "5d885b0f565e",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "published": "2026-11-30T08:53:56+00:00",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/easyDNS-headpic.jpg",
+   "cves": [],
+   "first_seen": "2026-11-30T10:05:14.976741+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Customers who use easyMail are advised to change their passwords to avoid compromise if the attackers successfully crack their mailbox password hashes.",
+    "easyDNS is now forcing password resets on the next login to the control panel for all customers and warned them to rotate AWS keys stored in the control panel immediately, but said that the attackers didn't steal credit card numbers, easyDNS account passwords, or easyDNS REST API keys."
    ],
    "instructions_checked": true
   },
@@ -4057,6 +4010,25 @@
    "instructions_checked": true
   },
   {
+   "id": "9413ce11cce4",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "published": "2026-11-30T08:22:53+00:00",
+   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg",
+   "cves": [],
+   "first_seen": "2026-11-30T10:05:14.976741+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Trump Administration Moves to Block China From Indirect Access to American AI Technology"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "bb4d635f16b7",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4097,24 +4069,19 @@
    "instructions_checked": true
   },
   {
-   "id": "2e92de5c4e42",
+   "id": "62acd5eeafea",
    "source": "troyhunt",
    "source_name": "Troy Hunt",
    "official": false,
    "source_type": "news",
-   "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-   "link": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-   "published": "2026-11-23T07:58:47+00:00",
-   "summary": "When I asked Claude to write the blog post below, I already knew what was in the messages it would read. Hundreds of emails back and forth with companies that had had data breaches, and some very common patterns. I knew the emails contained standoffish behaviour, deliberate delays, heavy involvement from lawyers, and…",
-   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/4----Marked-up-close-up@2x.png",
+   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+   "link": "https://www.troyhunt.com/weekly-update-532/",
+   "published": "2026-11-30T04:14:45+00:00",
+   "summary": "It's kinda freaky reading a blog post written about my own emails. It's so familiar, yet so foreign. But I do think Claude did a very impressive job of the readability and many other people have made comments to that effect. What a remarkable year we've had with AI, definitely a lot I didn't see coming for 2026!…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/maxresdefault--1-.jpg",
    "cves": [],
-   "first_seen": "2026-11-23T10:39:11.528168+00:00",
-   "instructions": [
-    "This is reasonable in principle, since nobody should take a stranger's word for a breach.",
-    "In the most serious cases I read, it came from a law firm, an outside advisor or the company's general counsel, rather than the security team.",
-    "He tells the company's advisor that it may well decide the incident doesn't meet the threshold for mandatory disclosure, \"that's a position many orgs take\".",
-    "In the most recent case, the advisor asked for a call with management to make sure everyone was \"aligned\"."
-   ],
+   "first_seen": "2026-11-30T10:05:14.976741+00:00",
+   "instructions": [],
    "instructions_checked": true
   }
  ]
