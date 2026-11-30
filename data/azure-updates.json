@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "9f942376cb09",
+   "title": "[In preview] Public Preview: PITR Immutability",
+   "link": "https://azure.microsoft.com/updates?id=582185",
+   "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+   "published": "2026-11-30T22:16:45+00:00"
+  },
+  {
+   "id": "66d9b388788c",
+   "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+   "link": "https://azure.microsoft.com/updates?id=582195",
+   "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+   "published": "2026-11-30T21:03:47+00:00"
+  },
+  {
+   "id": "531cc345faf8",
+   "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+   "link": "https://azure.microsoft.com/updates?id=582067",
+   "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
+   "published": "2026-11-30T19:59:11+00:00"
+  },
+  {
+   "id": "dbfa8c6bacbf",
+   "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
+   "link": "https://azure.microsoft.com/updates?id=582247",
+   "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
+   "published": "2026-11-30T19:57:41+00:00"
+  },
+  {
+   "id": "9a174431de48",
+   "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+   "link": "https://azure.microsoft.com/updates?id=582307",
+   "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
+   "published": "2026-11-30T17:41:29+00:00"
+  },
+  {
    "id": "b01a64a2091d",
    "title": "[In preview] Public Preview: ECMP Nexthop",
    "link": "https://azure.microsoft.com/updates?id=582326",
@@ -139,41 +174,6 @@
    "link": "https://azure.microsoft.com/updates?id=581388",
    "summary": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a model, model router f",
    "published": "2026-11-23T20:29:36+00:00"
-  },
-  {
-   "id": "5cfc9f6214ec",
-   "title": "[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry",
-   "link": "https://azure.microsoft.com/updates?id=581393",
-   "summary": "Model router in Microsoft Foundry now supports the Responses API protocol in general availability on both resource and project endpoints. Set model to your model router deployment name to add automatic model selection to Responses-based applications and a",
-   "published": "2026-11-23T20:28:24+00:00"
-  },
-  {
-   "id": "746d25d40f4e",
-   "title": "[In preview] Public Preview: Use model router with AI Gateway",
-   "link": "https://azure.microsoft.com/updates?id=581398",
-   "summary": "Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request. The gateway combines that ranking with the alias's priorities and weights to select a backend, while its access cont",
-   "published": "2026-11-23T20:15:53+00:00"
-  },
-  {
-   "id": "450fda41dfae",
-   "title": "[Launched] Generally Available: Deploy hosted agents from your own container registry in Foundry Toolkit for VS Code",
-   "link": "https://azure.microsoft.com/updates?id=581478",
-   "summary": "Foundry Toolkit for Visual Studio Code now deploys hosted agents from prebuilt images in customer-managed container registries, including registries other than Azure Container Registry. Choose the matching registry connection in your Foundry project; the",
-   "published": "2026-11-23T20:13:42+00:00"
-  },
-  {
-   "id": "1e19d4218224",
-   "title": "[Launched] Generally Available: Wildcard domain support in Azure Firewall network rules",
-   "link": "https://azure.microsoft.com/updates?id=582030",
-   "summary": "Wildcard domain support in Azure Firewall network rules is now generally available. This capability enables customers to use wildcard patterns, such as *.contoso.com, when defining FQDN-based network rules. Wildcard support makes it easier to secure desti",
-   "published": "2026-11-23T18:51:31+00:00"
-  },
-  {
-   "id": "4c74bb46098b",
-   "title": "Retirement: Azure AI Content Safety selected features will be retired on April 30, 2027",
-   "link": "https://azure.microsoft.com/updates?id=577474",
-   "summary": "The following Azure AI Content Safety preview capabilities will retire on April 30, 2027:Analyze MultimodalCustom categories (rapid), including text and imageConnected containers for Text, Image, and Prompt ShieldsDisconnected containers for Text, ImageEm",
-   "published": "2026-11-23T18:11:31+00:00"
   }
  ]
 }
