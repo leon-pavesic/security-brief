@@ -1,14 +1,24 @@
 {
  "stories": [
   {
-   "id": "abe2cb94c351",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File…",
+   "id": "e66a2e1c8c17",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "30 Nov 2026, 12:00 UTC",
+   "date": "27 Nov 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories, The Hacker News",
-   "url": "story/abe2cb94c351.html"
+   "url": "story/e66a2e1c8c17.html"
+  },
+  {
+   "id": "a514f13b09a4",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 05:10 UTC",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories, BleepingComputer",
+   "url": "story/a514f13b09a4.html"
   },
   {
    "id": "bb9d1e6ae562",
@@ -31,14 +41,14 @@
    "url": "story/30a43f231a87.html"
   },
   {
-   "id": "14a00d8221c4",
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited…",
-   "priority": "Critical",
+   "id": "ce6b0e4dd120",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as…",
+   "priority": "High",
    "category": "Patch Radar",
-   "date": "24 Nov 2026, 06:02 UTC",
-   "sources": "The Hacker News",
-   "url": "story/14a00d8221c4.html"
+   "date": "01 Dec 2026, 06:20 UTC",
+   "sources": "The Hacker News, BleepingComputer",
+   "url": "story/ce6b0e4dd120.html"
   },
   {
    "id": "54346e3ca581",
@@ -61,26 +71,6 @@
    "url": "story/fe5e955290a4.html"
   },
   {
-   "id": "852a324e96ef",
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "30 Nov 2026, 16:20 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/852a324e96ef.html"
-  },
-  {
-   "id": "1a7aa26c3e91",
-   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "30 Nov 2026, 10:43 UTC",
-   "sources": "The Hacker News",
-   "url": "story/1a7aa26c3e91.html"
-  },
-  {
    "id": "7bb089ac45e5",
    "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
    "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday.",
@@ -89,6 +79,26 @@
    "date": "25 Nov 2026, 10:10 UTC",
    "sources": "BleepingComputer",
    "url": "story/7bb089ac45e5.html"
+  },
+  {
+   "id": "bb161343e765",
+   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "01 Dec 2026, 11:56 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/bb161343e765.html"
+  },
+  {
+   "id": "2319b562f8e8",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Dec 2026, 06:26 UTC",
+   "sources": "The Hacker News",
+   "url": "story/2319b562f8e8.html"
   },
   {
    "id": "7813c8af0ad2",
@@ -111,14 +121,14 @@
    "url": "story/36ca70b15eec.html"
   },
   {
-   "id": "62acd5eeafea",
-   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-   "summary": "It's kinda freaky reading a blog post written about my own emails. It's so familiar, yet so foreign. But I do think Claude did a very impressive job of the readability…",
+   "id": "1a7aa26c3e91",
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "30 Nov 2026, 04:14 UTC",
-   "sources": "Troy Hunt",
-   "url": "story/62acd5eeafea.html"
+   "category": "Patch Radar",
+   "date": "30 Nov 2026, 10:43 UTC",
+   "sources": "The Hacker News",
+   "url": "story/1a7aa26c3e91.html"
   },
   {
    "id": "bdba96d745bb",
@@ -159,6 +169,36 @@
    "date": "25 Nov 2026, 09:05 UTC",
    "sources": "SecurityWeek",
    "url": "story/45c257ac25c8.html"
+  },
+  {
+   "id": "8704d1021947",
+   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 10:59 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/8704d1021947.html"
+  },
+  {
+   "id": "73a48b4594df",
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Dec 2026, 09:37 UTC",
+   "sources": "The Hacker News",
+   "url": "story/73a48b4594df.html"
+  },
+  {
+   "id": "2e7254246ecf",
+   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+   "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows-…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Dec 2026, 09:00 UTC",
+   "sources": "The Record",
+   "url": "story/2e7254246ecf.html"
   },
   {
    "id": "54d68ac6d42f",
@@ -251,54 +291,14 @@
    "url": "story/cf153f4c073b.html"
   },
   {
-   "id": "a16c980f9535",
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.",
+   "id": "62acd5eeafea",
+   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+   "summary": "It's kinda freaky reading a blog post written about my own emails. It's so familiar, yet so foreign. But I do think Claude did a very impressive job of the readability…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Nov 2026, 10:10 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/a16c980f9535.html"
-  },
-  {
-   "id": "4fbf34829f36",
-   "title": "Boston Scientific Data Breach Exposes 177,000 People",
-   "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Nov 2026, 10:02 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/4fbf34829f36.html"
-  },
-  {
-   "id": "5d885b0f565e",
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Nov 2026, 08:53 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/5d885b0f565e.html"
-  },
-  {
-   "id": "53c93a9854fb",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Nov 2026, 08:51 UTC",
-   "sources": "The Hacker News",
-   "url": "story/53c93a9854fb.html"
-  },
-  {
-   "id": "3d5994da4325",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "30 Nov 2026, 05:46 UTC",
-   "sources": "The Hacker News",
-   "url": "story/3d5994da4325.html"
+   "category": "AI Risk Lab",
+   "date": "30 Nov 2026, 04:14 UTC",
+   "sources": "Troy Hunt",
+   "url": "story/62acd5eeafea.html"
   },
   {
    "id": "81aea015568f",
@@ -309,16 +309,6 @@
    "date": "29 Nov 2026, 18:15 UTC",
    "sources": "Microsoft Security Blog",
    "url": "story/81aea015568f.html"
-  },
-  {
-   "id": "8ca8ad8d1113",
-   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "29 Nov 2026, 08:30 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/8ca8ad8d1113.html"
   },
   {
    "id": "9a79f6f175db",
@@ -389,6 +379,126 @@
    "date": "24 Nov 2026, 16:54 UTC",
    "sources": "The Hacker News",
    "url": "story/6b48789d1147.html"
+  },
+  {
+   "id": "6c6175be1a8d",
+   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 11:11 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/6c6175be1a8d.html"
+  },
+  {
+   "id": "29001f8b8f49",
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 10:47 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/29001f8b8f49.html"
+  },
+  {
+   "id": "2f2c25cf8928",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 10:23 UTC",
+   "sources": "The Hacker News",
+   "url": "story/2f2c25cf8928.html"
+  },
+  {
+   "id": "a29be9aba18e",
+   "title": "Chromium CVE-2026-87564: Type confusion in V8",
+   "summary": "Information published.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 09:30 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/a29be9aba18e.html"
+  },
+  {
+   "id": "e0c9cfcb2ef3",
+   "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
+   "summary": "Information published.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 09:12 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/e0c9cfcb2ef3.html"
+  },
+  {
+   "id": "da79188e3b11",
+   "title": "CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
+   "summary": "Information published.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 09:06 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/da79188e3b11.html"
+  },
+  {
+   "id": "788cf6f110d4",
+   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+   "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 06:56 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/788cf6f110d4.html"
+  },
+  {
+   "id": "8efba2c14378",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 05:27 UTC",
+   "sources": "The Hacker News",
+   "url": "story/8efba2c14378.html"
+  },
+  {
+   "id": "2f015bd83c61",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 02:29 UTC",
+   "sources": "The Hacker News",
+   "url": "story/2f015bd83c61.html"
+  },
+  {
+   "id": "7764f2bc0ac1",
+   "title": "AI ‘encryption-breaking’ discovery is not a threat, cryptographers say",
+   "summary": "Despite speculation that widely used cryptographic standards had secretly been broken by an artificial intelligence model, papers published Monday showed a mathematical…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Dec 2026, 00:00 UTC",
+   "sources": "The Record",
+   "url": "story/7764f2bc0ac1.html"
+  },
+  {
+   "id": "d795f34684ad",
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Dec 2026, 00:00 UTC",
+   "sources": "The Record",
+   "url": "story/d795f34684ad.html"
+  },
+  {
+   "id": "baac7fb13ae4",
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "30 Nov 2026, 23:02 UTC",
+   "sources": "Dark Reading",
+   "url": "story/baac7fb13ae4.html"
   },
   {
    "id": "20a4663b755e",
@@ -491,6 +601,56 @@
    "url": "story/b9185c6623af.html"
   },
   {
+   "id": "a16c980f9535",
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Nov 2026, 10:10 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/a16c980f9535.html"
+  },
+  {
+   "id": "4fbf34829f36",
+   "title": "Boston Scientific Data Breach Exposes 177,000 People",
+   "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Nov 2026, 10:02 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/4fbf34829f36.html"
+  },
+  {
+   "id": "5d885b0f565e",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Nov 2026, 08:53 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/5d885b0f565e.html"
+  },
+  {
+   "id": "53c93a9854fb",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Nov 2026, 08:51 UTC",
+   "sources": "The Hacker News",
+   "url": "story/53c93a9854fb.html"
+  },
+  {
+   "id": "3d5994da4325",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "30 Nov 2026, 05:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/3d5994da4325.html"
+  },
+  {
    "id": "00939d404eda",
    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
    "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.",
@@ -509,6 +669,16 @@
    "date": "29 Nov 2026, 14:20 UTC",
    "sources": "BleepingComputer",
    "url": "story/efd756497fad.html"
+  },
+  {
+   "id": "8ca8ad8d1113",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Nov 2026, 08:30 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/8ca8ad8d1113.html"
   },
   {
    "id": "2778b393e634",
@@ -549,16 +719,6 @@
    "date": "25 Nov 2026, 17:15 UTC",
    "sources": "Microsoft Security Blog",
    "url": "story/2bc53ab48fab.html"
-  },
-  {
-   "id": "be8229fa8688",
-   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-   "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "25 Nov 2026, 06:50 UTC",
-   "sources": "The Hacker News, BleepingComputer, SecurityWeek",
-   "url": "story/be8229fa8688.html"
   },
   {
    "id": "cd4d25c27a80",
@@ -631,6 +791,56 @@
    "url": "story/230a967c24e6.html"
   },
   {
+   "id": "ed5681c5ccc0",
+   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "01 Dec 2026, 11:33 UTC",
+   "sources": "The Hacker News",
+   "url": "story/ed5681c5ccc0.html"
+  },
+  {
+   "id": "29a693f72c66",
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 11:22 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/29a693f72c66.html"
+  },
+  {
+   "id": "1df0688043f6",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Dec 2026, 09:01 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/1df0688043f6.html"
+  },
+  {
+   "id": "a9d6daf829dc",
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 07:38 UTC",
+   "sources": "The Hacker News",
+   "url": "story/a9d6daf829dc.html"
+  },
+  {
+   "id": "f39a9aa894ea",
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "01 Dec 2026, 07:00 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/f39a9aa894ea.html"
+  },
+  {
    "id": "cdfa4e86dec1",
    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
    "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their…",
@@ -649,6 +859,16 @@
    "date": "30 Nov 2026, 20:48 UTC",
    "sources": "Dark Reading",
    "url": "story/5b29f335800f.html"
+  },
+  {
+   "id": "3a25fd3e1840",
+   "title": "Cacti patcht 0-Day-Schwachstellen (29.11.2026); Sicherheitsvorfall bei Strato?",
+   "summary": "Seit einigen Tagen gab es Berichte, dass Cacti über 0-Day-Schwachstellen angegriffen werde. Vor wenigen Stunden hat Cacti dann Sicherheits-Updates zum Schließen von vier…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "30 Nov 2026, 19:18 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/3a25fd3e1840.html"
   },
   {
    "id": "b1fc74a6628a",
@@ -689,26 +909,6 @@
    "date": "30 Nov 2026, 12:00 UTC",
    "sources": "SecurityWeek",
    "url": "story/ca4672140bbb.html"
-  },
-  {
-   "id": "8447ac01055b",
-   "title": "Com group leader gets 14.5 years for blackmailing young girls",
-   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "30 Nov 2026, 11:24 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/8447ac01055b.html"
-  },
-  {
-   "id": "9413ce11cce4",
-   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Nov 2026, 08:22 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/9413ce11cce4.html"
   },
   {
    "id": "259243c742ec",
@@ -1061,54 +1261,24 @@
    "url": "story/bb2efaa9d0e6.html"
   },
   {
-   "id": "64c88b8151ed",
-   "title": "Windows 11: Hotpatch Update KB5132043 macht mit Forcepoint Druckprobleme",
-   "summary": "Microsoft hat zum 10. November 2026 das Hotpatch Update KB5132043 für Windows 11 24H2 – 26H2 veröffentlicht. Dürfte nur in Unternehmensumgebungen zum Einsatz kommen. Nun…",
+   "id": "8447ac01055b",
+   "title": "Com group leader gets 14.5 years for blackmailing young girls",
+   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for…",
    "priority": "Standard",
-   "category": "Microsoft",
-   "date": "24 Nov 2026, 11:53 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/64c88b8151ed.html"
+   "category": "Industry & Research",
+   "date": "30 Nov 2026, 11:24 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/8447ac01055b.html"
   },
   {
-   "id": "f3a43b39549f",
-   "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-   "summary": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at…",
+   "id": "9413ce11cce4",
+   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "24 Nov 2026, 11:50 UTC",
+   "date": "30 Nov 2026, 08:22 UTC",
    "sources": "SecurityWeek",
-   "url": "story/f3a43b39549f.html"
-  },
-  {
-   "id": "9436fc5b47f7",
-   "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-   "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "24 Nov 2026, 10:44 UTC",
-   "sources": "The Hacker News",
-   "url": "story/9436fc5b47f7.html"
-  },
-  {
-   "id": "15b8b568346d",
-   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-   "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "24 Nov 2026, 10:44 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/15b8b568346d.html"
-  },
-  {
-   "id": "5e4209ae3740",
-   "title": "Hackers breach Austrian Foreign Ministry website, access diplomats' contact details",
-   "summary": "Austria's Foreign Ministry said late last week that hackers breached one of its websites and accessed the names and official contact information of employees at its…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "24 Nov 2026, 00:00 UTC",
-   "sources": "The Record",
-   "url": "story/5e4209ae3740.html"
+   "url": "story/9413ce11cce4.html"
   },
   {
    "id": "ed56aac972a3",
@@ -1301,6 +1471,16 @@
    "url": "story/a903b208e0b0.html"
   },
   {
+   "id": "22bf6552c322",
+   "title": "Check Point Security Management Servers Hacked in AI-Assisted Campaign",
+   "summary": "The attacks were launched from 99 IP addresses and targeted organizations across multiple industries and countries. The post Check Point Security Management Servers…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "24 Nov 2026, 14:21 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/22bf6552c322.html"
+  },
+  {
    "id": "bd462ecd28ca",
    "title": "Signal blocks AI assistants from snooping on your encrypted messages",
    "summary": "Signal is blocking Siri and Gemini from reading your encrypted chats off the screen, and warning that AI agents built into operating systems are an \"existential threat\"…",
@@ -1359,16 +1539,6 @@
    "date": "24 Nov 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
    "url": "story/153407077dbd.html"
-  },
-  {
-   "id": "a0a25e5ec068",
-   "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "24 Nov 2026, 06:02 UTC",
-   "sources": "The Hacker News",
-   "url": "story/a0a25e5ec068.html"
   },
   {
    "id": "9a5641a98b22",
@@ -1819,26 +1989,6 @@
    "date": "24 Nov 2026, 12:01 UTC",
    "sources": "The Hacker News",
    "url": "story/bb2aa84be511.html"
-  },
-  {
-   "id": "20534b25c7da",
-   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-   "summary": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "24 Nov 2026, 10:35 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/20534b25c7da.html"
-  },
-  {
-   "id": "06ddd1a68807",
-   "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-   "summary": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "24 Nov 2026, 08:34 UTC",
-   "sources": "The Hacker News",
-   "url": "story/06ddd1a68807.html"
   }
  ]
 }

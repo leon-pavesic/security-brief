@@ -1,6 +1,111 @@
 {
  "items": [
   {
+   "id": "c6c2c3f700b5",
+   "title": "MC1574674: Notice - Availability of Microsoft (no Teams) Suites in the EEA",
+   "link": "https://mc.merill.net/message/MC1574674",
+   "summary": "Customers in the EEA can purchase Microsoft suites without Teams at a lower price, with applicable discounts, through commercial licensing. Multi-year agreement customers may switch at their next annual order. These “no Teams” Suites can be used with competing collaboration solutions.",
+   "published": "2026-12-01T02:39:27+00:00"
+  },
+  {
+   "id": "a22ab7a62f16",
+   "title": "MC1574673: Microsoft Viva Engage: New conversation analytics engagement insights",
+   "link": "https://mc.merill.net/message/MC1574673",
+   "summary": "Microsoft Viva Engage will introduce enhanced conversation analytics by December 2026, including click-through rate, open rate, dwell time, and video performance insights. These metrics help communicators understand employee engagement with posts and videos. The rollout is automatic, requiring no admin action.",
+   "published": "2026-12-01T01:12:02+00:00"
+  },
+  {
+   "id": "be6ccc6d1491",
+   "title": "MC1574670: Microsoft Viva Glint: Enhanced multi-attribute report exports",
+   "link": "https://mc.merill.net/message/MC1574670",
+   "summary": "Microsoft Viva Glint is enhancing multi-attribute report exports by expanding access to non-admin roles, increasing export capacity to about one million rows, and allowing more control over survey questions and attributes. Rollout begins mid-January 2027. Admins must enable access for non-admin users.",
+   "published": "2026-12-01T01:10:37+00:00"
+  },
+  {
+   "id": "4db9982ee87c",
+   "title": "MC1574669: New tab for Copilot desktop app's built-in browser",
+   "link": "https://mc.merill.net/message/MC1574669",
+   "summary": "The Copilot desktop app's built-in browser now has a New Tab feature for direct website or search navigation, enhancing browsing speed and flexibility. It will roll out globally from mid-December 2026 to early January 2027. No action is required, but organizations should confirm browser settings and review governance.",
+   "published": "2026-12-01T01:10:10+00:00"
+  },
+  {
+   "id": "8e880f508365",
+   "title": "MC1574667: Microsoft Word for iPhone and iPad: App update required to access the latest supported Copilot capabilities",
+   "link": "https://mc.merill.net/message/MC1574667",
+   "summary": "Microsoft Word for iPhone and iPad requires an update to access the latest Copilot features via the Dynamic Action Button (DAB), replacing legacy experiences by September 2026. Users must update to version 2.114.26100837+ (Public Cloud) or 2.115.1023.1+ (Sovereign Cloud) to maintain access, including CoScribe on…",
+   "published": "2026-12-01T01:09:48+00:00"
+  },
+  {
+   "id": "a4fecb0ce193",
+   "title": "MC1574664: eSignature for Microsoft 365 - Recipient groups",
+   "link": "https://mc.merill.net/message/MC1574664",
+   "summary": "Microsoft 365 eSignature introduces recipient groups for signing requests initiated only from the Word desktop app, allowing up to 10 people per recipient slot with the first signer fulfilling the requirement. Public Preview starts November 16, 2026, and General Availability in December 2026. No admin action needed.",
+   "published": "2026-12-01T01:07:33+00:00"
+  },
+  {
+   "id": "d77b86ba7c04",
+   "title": "MC1574663: Facilitator followup mode",
+   "link": "https://mc.merill.net/message/MC1574663",
+   "summary": "Facilitator followup mode lets users chat naturally in Teams meeting chats without repeatedly tagging it. It uses recent context to identify follow-ups and remains silent if uncertain. Rolling out worldwide from mid-December 2026 to late January 2027 for Copilot-licensed users. No action required.",
+   "published": "2026-12-01T01:07:07+00:00"
+  },
+  {
+   "id": "1b3dac0b7491",
+   "title": "MC1574661: Microsoft Viva Engage: Calendar invitations for events and community settings",
+   "link": "https://mc.merill.net/message/MC1574661",
+   "summary": "Microsoft Viva Engage will add calendar invitations for events, allowing organizers to send and update Outlook invites. Community admins can manage invitation settings via My Account or Engage community settings. Rollout begins early December 2026. No immediate action is required, but admins should review subscription…",
+   "published": "2026-12-01T01:06:38+00:00"
+  },
+  {
+   "id": "30858b55cbc9",
+   "title": "MC1574658: Reactions support for 100,000 person Events",
+   "link": "https://mc.merill.net/message/MC1574658",
+   "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2026. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
+   "published": "2026-12-01T01:05:17+00:00"
+  },
+  {
+   "id": "8ce90cb4f6b6",
+   "title": "MC1574657: Microsoft Entra: Strengthening Seamless SSO security with Kerberos channel binding",
+   "link": "https://mc.merill.net/message/MC1574657",
+   "summary": "Microsoft Entra Seamless SSO will enhance security by enforcing Kerberos channel-binding validation starting late November 2026. Organizations must evaluate compatibility, especially if using TLS inspection, before enabling enforcement. Report-only mode helps identify issues, and Conditional Access with MFA is…",
+   "published": "2026-12-01T01:04:43+00:00"
+  },
+  {
+   "id": "5303abb5565f",
+   "title": "MC1574656: Sign in Improvements for Entra accounts using Authenticator App",
+   "link": "https://mc.merill.net/message/MC1574656",
+   "summary": "Starting December 2026, iOS sign-in for Entra accounts using Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names. Users should keep their old phone during setup; help-desk updates are recommended. No compliance issues noted.",
+   "published": "2026-12-01T01:04:08+00:00"
+  },
+  {
+   "id": "ec578178cc42",
+   "title": "MC1574655: Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
+   "link": "https://mc.merill.net/message/MC1574655",
+   "summary": "Microsoft Purview now supports trimming retained file versions in OneDrive and SharePoint to reduce storage bloat without breaking compliance. Admins with proper RBAC can enable this policy from December 2026 (preview) and January 2027 (general availability) to save costs while maintaining legal holds.",
+   "published": "2026-12-01T01:02:47+00:00"
+  },
+  {
+   "id": "70b6c880b643",
+   "title": "MC999442: Microsoft Purview | Data Lifecycle Management: Retention based on “last accessed” for OneDrive and SharePoint files",
+   "link": "https://mc.merill.net/message/MC999442",
+   "summary": "Microsoft Purview will enable retention policies in OneDrive and SharePoint based on the \"last accessed\" date for Office files, starting preview in late January 2027 and general availability in early March 2027. This helps delete obsolete data and improve Microsoft 365 Copilot responses, with no admin action needed…",
+   "published": "2026-12-01T00:40:12+00:00"
+  },
+  {
+   "id": "9885f9d1ca98",
+   "title": "MC1486289: Microsoft Purview |Unified Classification Management Experience",
+   "link": "https://mc.merill.net/message/MC1486289",
+   "summary": "Microsoft Purview will launch a unified Classification Management experience, consolidating classifier management for admins. Public preview starts October 2026; general availability begins March 2027. Admins can manage sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting in one…",
+   "published": "2026-11-30T23:21:32+00:00"
+  },
+  {
+   "id": "d42a910fa8a4",
+   "title": "MC1222978: Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
+   "link": "https://mc.merill.net/message/MC1222978",
+   "summary": "Microsoft 365 Copilot dashboard now offers a public preview of a user-day export option for de-identified, daily aggregated usage metrics covering 28 days. Available mid-May 2026, it requires 50+ licenses and company-level access, supporting detailed short-term adoption analysis without new access controls.",
+   "published": "2026-11-30T23:16:54+00:00"
+  },
+  {
    "id": "1f68ddd399fa",
    "title": "MC1562278: Microsoft Teams: Expanded Markdown support in the compose box",
    "link": "https://mc.merill.net/message/MC1562278",
@@ -314,111 +419,6 @@
    "link": "https://mc.merill.net/message/MC1472601",
    "summary": "Microsoft Purview Data Lifecycle Management will enable admins to archive inactive SharePoint files under retention policies starting mid-January 2027. Archived files move to Microsoft 365 Archive, remain compliant and discoverable, and are excluded from Copilot indexing to improve response relevance. Admin…",
    "published": "2026-11-23T22:27:57+00:00"
-  },
-  {
-   "id": "728e965ad419",
-   "title": "MC1325441: Microsoft Purview | Data Lifecycle Management - Archive SharePoint files under retention",
-   "link": "https://mc.merill.net/message/MC1325441",
-   "summary": "Microsoft Purview Data Lifecycle Management will add an Archive option to retention policies, allowing admins to move inactive SharePoint files to Microsoft 365 Archive for cost savings while maintaining compliance and discoverability. Archived content is excluded from Copilot indexing. Rollout begins September 2026…",
-   "published": "2026-11-23T22:25:28+00:00"
-  },
-  {
-   "id": "9ec4a364c35b",
-   "title": "MC1261587: Microsoft Purview | Data Lifecycle Management - Hard delete OneDrive and SharePoint files with priority cleanup workflow",
-   "link": "https://mc.merill.net/message/MC1261587",
-   "summary": "Microsoft Purview introduces a priority cleanup workflow allowing admins to hard delete specific OneDrive and SharePoint content, overriding retention policies with eDiscovery admin approval. Rolling out mid-August 2026 (preview) and early December 2026 (general availability), this feature requires explicit admin…",
-   "published": "2026-11-23T22:22:22+00:00"
-  },
-  {
-   "id": "62e3fdf3a1c0",
-   "title": "MC1550542: Microsoft Teams: Updated recording and transcript access setting behavior for town halls and webinars",
-   "link": "https://mc.merill.net/message/MC1550542",
-   "summary": "Microsoft Teams is updating the \"Who has access to the recording or transcript\" option for Events App town halls and webinars. Starting mid-January 2027, access will depend on the RecordingForTownhall or RecordingForWebinar settings, not AllowCloudRecording. No action is required.",
-   "published": "2026-11-23T22:19:25+00:00"
-  },
-  {
-   "id": "6b8b2fc6f038",
-   "title": "MC1552394: Microsoft Viva Engage: Retiring the legacy live event creation option in Engage",
-   "link": "https://mc.merill.net/message/MC1552394",
-   "summary": "Starting December 7, 2026, Microsoft Viva Engage will retire the legacy live event creation option. Organizers can no longer create legacy events but can still use Broadcast, Meeting, and Async Engage events. Existing legacy events will run as planned. Update organizers and documentation accordingly.",
-   "published": "2026-11-23T22:15:32+00:00"
-  },
-  {
-   "id": "62479b50e74f",
-   "title": "MC1093912: Microsoft Outlook for iOS/Android: Improved Contacts with profile enrichment and duplicate management",
-   "link": "https://mc.merill.net/message/MC1093912",
-   "summary": "Microsoft Outlook Mobile (iOS/Android) will unify duplicate contacts and enrich profiles with organizational info, improving contact views. The rollout starts mid-July 2025 and completes by March 2027, with no admin action needed. Users should update to the latest app version after rollout.",
-   "published": "2026-11-23T17:25:52+00:00"
-  },
-  {
-   "id": "655a16158279",
-   "title": "MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS deprecation",
-   "link": "https://mc.merill.net/message/MC1446796",
-   "summary": "Exchange Web Services (EWS) deprecation starts October 1, 2026, affecting cross-tenant Free/Busy, MailTips, and Calendar Sharing. Microsoft 365 Cross-Tenant Access Policy will replace EWS by September-December 2026. Organizations must migrate to avoid service disruption; hybrid/on-premises scenarios have separate…",
-   "published": "2026-11-23T17:18:07+00:00"
-  },
-  {
-   "id": "411f9ce6ef50",
-   "title": "MC1562279: Microsoft Teams: View files and conversations side by side",
-   "link": "https://mc.merill.net/message/MC1562279",
-   "summary": "Microsoft Teams will enable side-by-side viewing of files (PDF, Markdown, HTML) and their related conversations, enhancing context during review. This feature will roll out worldwide from late December 2026 to early January 2027 on Windows, Mac, and web, requiring no admin action.",
-   "published": "2026-11-20T23:37:24+00:00"
-  },
-  {
-   "id": "463d4e7aed94",
-   "title": "MC1562277: Microsoft Teams: Copilot in channels provides channel-wide context",
-   "link": "https://mc.merill.net/message/MC1562277",
-   "summary": "Microsoft Teams is adding a channel-level Copilot feature allowing users to ask questions and summarize all posts and replies in a channel. Public preview starts December 2026 worldwide, with no action required. Copilot responses will include source citations and be available on Teams desktop and mobile.",
-   "published": "2026-11-20T23:36:02+00:00"
-  },
-  {
-   "id": "d6fdebf59148",
-   "title": "MC1562275: Microsoft 365 Copilot app: New search experience for Microsoft 365 users without a Microsoft 365 Copilot license",
-   "link": "https://mc.merill.net/message/MC1562275",
-   "summary": "Microsoft 365 is updating the Copilot app's search experience for users without a Copilot license, enabling modern search controls by default starting late November 2026. Users can toggle back to classic search. The update improves file and third-party content search while respecting access permissions.",
-   "published": "2026-11-20T23:35:27+00:00"
-  },
-  {
-   "id": "9131a0e223be",
-   "title": "MC1562272: New Contact Support Experience in Outlook for iOS, Android and Mac",
-   "link": "https://mc.merill.net/message/MC1562272",
-   "summary": "A new Contact Support experience is rolling out in Outlook for iOS, Android, and Mac, aligning with the new Outlook for Windows. It uses the existing policy \"Allow access to Contact Support in the new Outlook.\" Rollout starts late November 2026, completing by January 2027. No new policy needed; admins with disabled…",
-   "published": "2026-11-20T23:33:58+00:00"
-  },
-  {
-   "id": "b96d45db0d4f",
-   "title": "MC1562269: Sync between Copilot desktop app and Microsoft Edge",
-   "link": "https://mc.merill.net/message/MC1562269",
-   "summary": "Optional sync of passwords, personal info, settings, and browsing history between Copilot desktop app and Microsoft Edge will roll out worldwide in December 2026. Sync is account-based, opt-in, excludes payment info, and aims to improve user continuity and organizational productivity. Review governance before enabling.",
-   "published": "2026-11-20T23:31:47+00:00"
-  },
-  {
-   "id": "2e57e01a2dc0",
-   "title": "MC1230457: Moderation approvals now available across Outlook apps",
-   "link": "https://mc.merill.net/message/MC1230457",
-   "summary": "Moderation approvals in Exchange Online will use Actionable Messages adaptive cards across all Outlook clients starting March 2026, completing by November 2026. Dual-mode approvals end July 31, 2026. Moderators must have Microsoft 365 mailboxes. Actionable Messages must be enabled to prepare for this update.",
-   "published": "2026-11-20T22:45:08+00:00"
-  },
-  {
-   "id": "3b1c70d66ffc",
-   "title": "MC1559642: Continuous interpreter visibility with pop out video in Teams",
-   "link": "https://mc.merill.net/message/MC1559642",
-   "summary": "Microsoft Teams will allow users to pop out sign language interpreters' videos into a resizable, movable window for continuous visibility during meetings. Rolling out from December 2026 to January 2027 on Windows and Mac, this feature aids Deaf and hard-of-hearing users without affecting other participants' views.",
-   "published": "2026-11-20T22:21:27+00:00"
-  },
-  {
-   "id": "fc90e439f918",
-   "title": "MC1515303: Power Apps - Information regarding the end of support for Power Apps Developer Plan and unmanaged developer environments",
-   "link": "https://mc.merill.net/message/MC1515303",
-   "summary": "The free Power Apps Developer Plan is being retired. As this plan works only in unmanaged developer environments, these environments are also being retired. Beginning with a regional rollout starting November 15, 2026, users will no longer be able to sign up for the plan or create new unmanaged developer environments…",
-   "published": "2026-11-20T21:10:07+00:00"
-  },
-  {
-   "id": "8e70df9980f3",
-   "title": "MC1515294: Power Apps – Feature retirement of Microsoft Dataverse for Teams: migrate before September 15, 2027",
-   "link": "https://mc.merill.net/message/MC1515294",
-   "summary": "We are announcing the retirement of Microsoft Dataverse for Teams, the built-in subset of Dataverse capabilities in Microsoft Teams. Beginning with a regional rollout on November 15, 2026, customers will no longer be able to create new Dataverse for Teams environments. Existing Dataverse for Teams environments will…",
-   "published": "2026-11-20T21:02:04+00:00"
   }
  ]
 }
