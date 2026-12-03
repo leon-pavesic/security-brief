@@ -1,6 +1,76 @@
 {
  "items": [
   {
+   "id": "ff0cfc74477a",
+   "title": "MC1577303: Microsoft Dataverse - Plug-in trace log column access update",
+   "link": "https://mc.merill.net/message/MC1577303",
+   "summary": "Starting January 5, 2027, we're restricting access to three columns in the Plug-in Trace Log table: Message Block, Configuration and Secure Configuration. Only users with one of the following will be able to read them:The System Administrator or System Customizer security roleA security role that includes the new…",
+   "published": "2026-12-03T00:41:08+00:00"
+  },
+  {
+   "id": "ff4e87f58d68",
+   "title": "MC1577287: Users in 100,000 person events can raise their hand",
+   "link": "https://mc.merill.net/message/MC1577287",
+   "summary": "Users in events with up to 100,000 attendees can now raise their hand to ask questions live, with organizers enabling mic and camera access. Rollout begins early December 2026, completing by late December. Update internal documentation; no compliance issues identified.",
+   "published": "2026-12-03T00:09:27+00:00"
+  },
+  {
+   "id": "9a4ffa998aee",
+   "title": "MC1577171: SharePoint: Agent Access Heatmap for SharePoint and OneDrive sites",
+   "link": "https://mc.merill.net/message/MC1577171",
+   "summary": "The Agent Access Heatmap for SharePoint and OneDrive provides a visual tool for admins to detect agent activity patterns and unusual behavior. Rolling out from mid-November to late December 2026, it requires Microsoft 365 E7 or A365 licenses and allows governance actions via the SharePoint Admin Center.",
+   "published": "2026-12-02T21:16:14+00:00"
+  },
+  {
+   "id": "4f371ad6e179",
+   "title": "MC1577162: Microsoft SharePoint: Organization-wide page templates",
+   "link": "https://mc.merill.net/message/MC1577162",
+   "summary": "SharePoint introduces organization-wide page templates managed centrally in the brand center site, enabling consistent, reusable page creation across tenant sites. Available worldwide from January to February 2027, templates appear in the Template Gallery for authors to customize. Setup requires brand center…",
+   "published": "2026-12-02T21:08:13+00:00"
+  },
+  {
+   "id": "e0591bb541c9",
+   "title": "MC1577158: Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+   "link": "https://mc.merill.net/message/MC1577158",
+   "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting documentation and…",
+   "published": "2026-12-02T21:07:08+00:00"
+  },
+  {
+   "id": "557c68f50ba0",
+   "title": "MC1577145: Access denied reporting for SharePoint security policies",
+   "link": "https://mc.merill.net/message/MC1577145",
+   "summary": "SharePoint Advanced Management expands access denied reporting beyond Restricted Access Control, enabling admins to identify denied actions, affected sites, users, and policies via the SharePoint admin center or PowerShell. Reports cover multiple policies, update daily, span 28 days, and roll out from December 2026 to…",
+   "published": "2026-12-02T20:45:50+00:00"
+  },
+  {
+   "id": "9de9b4fd1bdd",
+   "title": "MC1385583: Microsoft Purview | Data Lifecycle Management - Power Automate integration with records management",
+   "link": "https://mc.merill.net/message/MC1385583",
+   "summary": "Microsoft Purview Records Management will integrate with Power Automate to enable custom workflows when retention-labeled items expire. Rolling out from late February to mid-May 2027, admins can trigger actions like relabeling or deletion via Power Automate flows, which must be explicitly configured. No user impact…",
+   "published": "2026-12-02T19:17:45+00:00"
+  },
+  {
+   "id": "46f607572ae7",
+   "title": "MC1577060: Windows Autopatch: Client Broker retirement and optional removal",
+   "link": "https://mc.merill.net/message/MC1577060",
+   "summary": "What and why:Windows Autopatch no longer requires Client Broker, which is now retiring. No action is required to keep Windows Autopatch working. An optional removal experience is now temporarily available to remove Client Broker from Microsoft Intune. A future app auto-update mechanism will remove Client Broker from…",
+   "published": "2026-12-02T19:01:31+00:00"
+  },
+  {
+   "id": "0a633dea3873",
+   "title": "MC1462460: Microsoft Entra: Domain update for My Account and identity self-service experiences",
+   "link": "https://mc.merill.net/message/MC1462460",
+   "summary": "Microsoft Entra is updating its self-service identity domains from myaccount.microsoft.com to myaccount.cloud.microsoft, consolidating related sites for a unified experience. Rollout is paused; admins should ensure *.cloud.microsoft domains are allowed in network policies. Users will be auto-redirected with no action…",
+   "published": "2026-12-02T17:08:21+00:00"
+  },
+  {
+   "id": "28d4b40dd1a6",
+   "title": "MC1484009: Microsoft Defender for Office 365: New email submissions data in Advanced Hunting",
+   "link": "https://mc.merill.net/message/MC1484009",
+   "summary": "Microsoft Defender for Office 365 is adding two new Advanced Hunting tables—SubmissionEvents and SubmissionResults—to enhance visibility into email submissions. Rollout begins December 2026, completing by February 2027. No immediate action is needed; these tables help security teams build tailored detection workflows.",
+   "published": "2026-12-02T17:02:57+00:00"
+  },
+  {
    "id": "77b2f18307fa",
    "title": "MC1575980: Updates available for Microsoft 365 Apps for Current Channel",
    "link": "https://mc.merill.net/message/MC1575980",
@@ -349,76 +419,6 @@
    "link": "https://mc.merill.net/message/MC1568697",
    "summary": "Microsoft Purview Insider Risk Management will introduce alert classification as True positive, Benign, or False positive to improve risk reporting and tuning. Rolling out from December 2026 to January 2027, it separates classification from alert status and updates alert actions. No configuration changes required…",
    "published": "2026-11-25T23:35:32+00:00"
-  },
-  {
-   "id": "ff13a1cc36e6",
-   "title": "MC920304: Microsoft Purview | Communication Compliance: Policy alerts improvements",
-   "link": "https://mc.merill.net/message/MC920304",
-   "summary": "Microsoft Purview Communication Compliance will enhance policy alert customization, allowing admins to adjust alert frequency and recipients. Public preview starts October 2026, with general availability by mid-August 2027. Features include pseudonymized usernames, role-based access, and audit logs to support…",
-   "published": "2026-11-25T21:45:46+00:00"
-  },
-  {
-   "id": "fed1d9357aa8",
-   "title": "MC1568568: Configure security key sign-in experience for display-based NFC readers",
-   "link": "https://mc.merill.net/message/MC1568568",
-   "summary": "What and why: An improved security key sign-in experience is available on Windows 11 devices with display-based Near Field Communication (NFC) readers. A new on-screen indicator now shows where to tap your security key during sign-in. The indicator adjusts to the device's screen orientation, making it easier to locate…",
-   "published": "2026-11-25T20:58:16+00:00"
-  },
-  {
-   "id": "89e855297afb",
-   "title": "MC1566260: Video creation from a prompt in Microsoft Clipchamp: now in Video Hub, with an upgraded experience coming",
-   "link": "https://mc.merill.net/message/MC1566260",
-   "summary": "Video creation from a prompt in Microsoft Clipchamp has moved to Clipchamp Home with an upgraded experience coming by February 2027. Users access it via the Microsoft 365 app launcher. Existing projects remain accessible, no admin action is needed, and all other features stay unchanged.",
-   "published": "2026-11-25T18:16:29+00:00"
-  },
-  {
-   "id": "d0ee322cea35",
-   "title": "MC1568439: Out-of-band hotpatch update addresses stop error 0x139 on Windows Server 2025",
-   "link": "https://mc.merill.net/message/MC1568439",
-   "summary": "Microsoft has released a new Windows out-of-band (OOB) update today, November 25, 2026, to address an issue affecting a limited number of Windows Servers with Router Advertisement (RA) enabled that receive time-bound IPv6 routes. Affected devices might stop unexpectedly with stop error 0x139…",
-   "published": "2026-11-25T18:05:59+00:00"
-  },
-  {
-   "id": "85c276f42a30",
-   "title": "MC1481313: Microsoft Purview | DLM: Legacy Teams retention policies that cover Copilot will be treated as Teams-only",
-   "link": "https://mc.merill.net/message/MC1481313",
-   "summary": "Starting mid-January 2027, legacy Microsoft Teams retention policies will apply only to Teams data, excluding Microsoft 365 Copilot interactions. Organizations must create separate retention policies for Copilot to maintain compliance. Existing Teams retention behavior remains unchanged, but action is required to…",
-   "published": "2026-11-25T17:12:08+00:00"
-  },
-  {
-   "id": "1bcf64459bbf",
-   "title": "MC1567320: Power Apps - Information about SharePoint thumbnails not rendering",
-   "link": "https://mc.merill.net/message/MC1567320",
-   "summary": "We identified that changes made in relation to the retirement of SharePoint temporary authentication URLs communicated under MC1551122 may prevent thumbnails for SharePoint items from rendering in Power Apps. How does this affect me? SharePoint thumbnails displayed in your apps may not render. Other app functionality…",
-   "published": "2026-11-25T00:23:25+00:00"
-  },
-  {
-   "id": "dbf4efce3ffb",
-   "title": "MC1567263: Microsoft 365 Copilot: New notification option when pinning Copilot to the Windows taskbar",
-   "link": "https://mc.merill.net/message/MC1567263",
-   "summary": "Microsoft 365 introduces an optional notification for admins pinning Microsoft Copilot to the Windows taskbar for selected groups. This notifies users with an Open Copilot action, enhancing communication and adoption. Rollout begins late November 2026. Admins must enable and schedule notifications via the Microsoft…",
-   "published": "2026-11-24T22:45:53+00:00"
-  },
-  {
-   "id": "fbaafd4abe1d",
-   "title": "MC1567262: Microsoft 365 Backup: Up to 10-year recovery windows for SharePoint and OneDrive",
-   "link": "https://mc.merill.net/message/MC1567262",
-   "summary": "Microsoft 365 Backup now allows configurable recovery windows up to 10 years for SharePoint and OneDrive, extending from the previous 2 years. Administrators can set recovery periods from 3 months to 10 years, while Exchange backup windows remain unchanged. No action is needed unless longer retention is desired.",
-   "published": "2026-11-24T22:45:25+00:00"
-  },
-  {
-   "id": "5c889779fcf1",
-   "title": "MC1567261: OneDrive for Business: Bug fixes to ensure proper storage quota aligns with license limits",
-   "link": "https://mc.merill.net/message/MC1567261",
-   "summary": "OneDrive for Business will fix a bug causing incorrect 1 TB storage quotas for users with certain license combinations. Starting January 2027, quotas will match the actual storage plan, potentially reducing some users' quotas. Organizations should review usage, adjust licenses, and prepare for possible read-only…",
-   "published": "2026-11-24T22:44:49+00:00"
-  },
-  {
-   "id": "fdf1e2c9c9f3",
-   "title": "MC1567258: Microsoft Teams for Android and iOS: Update to the latest app version to maintain file access",
-   "link": "https://mc.merill.net/message/MC1567258",
-   "summary": "Update Microsoft Teams mobile to version 1416/1.0.0.2026151302 (Android) or 8.19.0 (iOS) by April 1, 2027, to maintain file access. Older versions will lose file functionality due to a shift to Microsoft Entra ID authentication replacing pre-authenticated URLs. Begin updates now.",
-   "published": "2026-11-24T22:42:44+00:00"
   }
  ]
 }
