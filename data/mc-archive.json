@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "id": "acc261f6f769",
+   "title": "MC1540293: Sales agent in Microsoft 365 Copilot - Semantic model in Sales Agent",
+   "link": "https://mc.merill.net/message/MC1540293",
+   "summary": "Updated Message: The feature release date has been updated. This feature will reach general availability on December 14, 2026. We are announcing the ability to enable semantic model support for Sales Agent. This feature will reach general availability on December 14, 2026. How does this affect me? The semantic model…",
+   "published": "2026-12-04T21:54:57+00:00"
+  },
+  {
+   "id": "f5b52aa2da3d",
+   "title": "MC1579701: Copilot Cowork: Create on-brand documents and decks with your Brand Kits",
+   "link": "https://mc.merill.net/message/MC1579701",
+   "summary": "Microsoft Copilot Cowork will enable users to create documents and decks using brand kits that apply colors, fonts, and brand voice automatically. Rolling out worldwide by December 2026, this feature requires no admin action and uses existing brand kit access and governance settings.",
+   "published": "2026-12-04T18:52:39+00:00"
+  },
+  {
+   "id": "6658860c1b09",
+   "title": "MC1579699: Power BI MCP server endpoint tenant setting will be enabled by default",
+   "link": "https://mc.merill.net/message/MC1579699",
+   "summary": "The Power BI MCP server endpoint tenant setting will be enabled by default starting January 2027, allowing AI agents to create and edit semantic models in Fabric workspaces. Existing configurations remain unchanged. To disable or restrict, adjust the setting in the Fabric admin portal. No compliance issues noted.",
+   "published": "2026-12-04T18:52:24+00:00"
+  },
+  {
+   "id": "e9e2b7eb3217",
+   "title": "MC1579698: Power BI MCP server endpoint tenant setting will be enabled by default",
+   "link": "https://mc.merill.net/message/MC1579698",
+   "summary": "The Power BI MCP server endpoint tenant setting will be enabled by default starting January 2027, allowing AI agents to create and edit semantic models in Fabric workspaces. Existing configurations remain unchanged. To disable or restrict, adjust the setting in the Fabric admin portal. No compliance issues noted.",
+   "published": "2026-12-04T18:51:39+00:00"
+  },
+  {
+   "id": "d73fef954c74",
+   "title": "MC1579695: Microsoft 365 Copilot Chat: Study and Learn agent preselected for students in higher education",
+   "link": "https://mc.merill.net/message/MC1579695",
+   "summary": "Microsoft 365 Copilot Chat now preselects the Study and Learn AI tutor for higher education students to encourage responsible AI use. Rollout began late November 2026, completing by mid-December. Students can dismiss the agent, and admins can disable it if desired. No action required to enable.",
+   "published": "2026-12-04T18:48:04+00:00"
+  },
+  {
+   "id": "6eb77d950585",
+   "title": "MC1442614: Microsoft Teams: Enhanced IntelliFrame with AI data channel for intelligent cameras",
+   "link": "https://mc.merill.net/message/MC1442614",
+   "summary": "Microsoft Teams Rooms on Windows will gain enhanced IntelliFrame features using AI data channels on certified cameras, enabling faster speaker framing, participant recognition, and smoother views, especially in low bandwidth. The update rolls out worldwide from early to late February 2027, requires no admin action…",
+   "published": "2026-12-04T18:05:23+00:00"
+  },
+  {
+   "id": "541b48b55448",
+   "title": "MC1579665: Action recommended: Prepare for five-digit Windows 11 build revisions",
+   "link": "https://mc.merill.net/message/MC1579665",
+   "summary": "What and why:Windows 11 build revision numbers have naturally incremented past 9999 and now have five digits for some Windows versions. The build revision number is the last part of the OS version number, for example, 10075 in 26300.10075. Rollout schedule:November 2026 non-security preview update (KB5132057): First…",
+   "published": "2026-12-04T18:00:15+00:00"
+  },
+  {
+   "id": "d4d38eae2481",
+   "title": "MC1523084: Microsoft Defender for Office 365: Move email messages to quarantine with a new remediation action",
+   "link": "https://mc.merill.net/message/MC1523084",
+   "summary": "Microsoft Defender for Office 365 Plan 2 introduces a \"Move to Quarantine\" remediation action, allowing admins to move suspicious emails from user mailboxes to Defender quarantine for safer investigation and management. This feature rolls out worldwide from January to March 2027, requiring no action to enable.",
+   "published": "2026-12-04T17:11:13+00:00"
+  },
+  {
    "id": "b6374de9cd9d",
    "title": "MC1537656: Copilot access configuration for your education tenant",
    "link": "https://mc.merill.net/message/MC1537656",
@@ -363,62 +419,6 @@
    "link": "https://mc.merill.net/message/MC1574657",
    "summary": "Microsoft Entra Seamless SSO will enhance security by enforcing Kerberos channel-binding validation starting late November 2026. Organizations must evaluate compatibility, especially if using TLS inspection, before enabling enforcement. Report-only mode helps identify issues, and Conditional Access with MFA is…",
    "published": "2026-12-01T01:04:43+00:00"
-  },
-  {
-   "id": "70b6c880b643",
-   "title": "MC999442: Microsoft Purview | Data Lifecycle Management: Retention based on “last accessed” for OneDrive and SharePoint files",
-   "link": "https://mc.merill.net/message/MC999442",
-   "summary": "Microsoft Purview will enable retention policies in OneDrive and SharePoint based on the \"last accessed\" date for Office files, starting preview in late January 2027 and general availability in early March 2027. This helps delete obsolete data and improve Microsoft 365 Copilot responses, with no admin action needed…",
-   "published": "2026-12-01T00:40:12+00:00"
-  },
-  {
-   "id": "9885f9d1ca98",
-   "title": "MC1486289: Microsoft Purview |Unified Classification Management Experience",
-   "link": "https://mc.merill.net/message/MC1486289",
-   "summary": "Microsoft Purview will launch a unified Classification Management experience, consolidating classifier management for admins. Public preview starts October 2026; general availability begins March 2027. Admins can manage sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting in one…",
-   "published": "2026-11-30T23:21:32+00:00"
-  },
-  {
-   "id": "d42a910fa8a4",
-   "title": "MC1222978: Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
-   "link": "https://mc.merill.net/message/MC1222978",
-   "summary": "Microsoft 365 Copilot dashboard now offers a public preview of a user-day export option for de-identified, daily aggregated usage metrics covering 28 days. Available mid-May 2026, it requires 50+ licenses and company-level access, supporting detailed short-term adoption analysis without new access controls.",
-   "published": "2026-11-30T23:16:54+00:00"
-  },
-  {
-   "id": "1f68ddd399fa",
-   "title": "MC1562278: Microsoft Teams: Expanded Markdown support in the compose box",
-   "link": "https://mc.merill.net/message/MC1562278",
-   "summary": "Microsoft Teams will expand Markdown support in the compose box, allowing users to write with visible syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. Public preview starts early January 2027; general availability begins mid-January 2027. No admin action required.",
-   "published": "2026-11-30T19:01:16+00:00"
-  },
-  {
-   "id": "a3e706135095",
-   "title": "MC1574383: Maintenance windows for cloud-managed systems",
-   "link": "https://mc.merill.net/message/MC1574383",
-   "summary": "What and why:If you manage critical infrastructure, maintenance windows are designed for you. Earlier in the year, you gained the ability to configure maintenance windows policies through Group Policy. Now, an improved configuration experience is also available in Microsoft Intune. Your userless and critical-use…",
-   "published": "2026-11-30T18:01:26+00:00"
-  },
-  {
-   "id": "5f1ebe53527f",
-   "title": "MC1446805: Microsoft Viva: Targeted audience surveys in the Copilot dashboard",
-   "link": "https://mc.merill.net/message/MC1446805",
-   "summary": "Microsoft Viva introduces targeted audience surveys in the Copilot dashboard, allowing authorized users to send Viva Pulse surveys to predefined Copilot user groups without managing recipient lists. Enabled by default for eligible organizations, rollout begins mid-August 2026 (preview) and mid-January 2027 (general…",
-   "published": "2026-11-30T17:44:42+00:00"
-  },
-  {
-   "id": "c0d99112f625",
-   "title": "MC1520901: Insights Agent V2 Frontier",
-   "link": "https://mc.merill.net/message/MC1520901",
-   "summary": "Insights Agent usage analytics and feedback are now generally available, enabling agent owners to review ratings, comments, and usage trends in Microsoft 365 Copilot Chat. The Insights Agent V2 (Frontier) preview is retired. Admins must enable Agent Feedback Sharing in the Microsoft 365 admin center.",
-   "published": "2026-11-30T17:41:46+00:00"
-  },
-  {
-   "id": "61d611643b11",
-   "title": "MC1479514: Microsoft Teams: Improved file sharing experience in external chats",
-   "link": "https://mc.merill.net/message/MC1479514",
-   "summary": "Microsoft Teams is enabling Attach file and drag-and-drop for external chats by default, improving file sharing. Files upload to the sender’s OneDrive with automatic permission assignment, respecting existing OneDrive/SharePoint policies. Admins can disable this via Teams PowerShell. Rollout dates will be announced…",
-   "published": "2026-11-30T17:25:29+00:00"
   }
  ]
 }

@@ -22,6 +22,27 @@
    "instructions_checked": true
   },
   {
+   "id": "3a60597f214b",
+   "source": "ars",
+   "source_name": "Ars Technica Security",
+   "official": false,
+   "source_type": "news",
+   "title": "Chrome will stop trusting popular HTTPS certificates in March",
+   "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "published": "2026-12-04T20:09:20+00:00",
+   "summary": "Google is preparing to shake up online security. The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027. Any site still using HTTPS certificate chains that include P-256 CA after the cutoff will produce a full-page…",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "instructions": [
+    "Google advises certification authorities using the P-256 standard to immediately begin work on issuing new keys.",
+    "The company recommends moving to one that is compliant with the Commercial National Security Algorithm Suite (CNSA) 1.0 system.",
+    "Certificate authorities have just over three months to issue new keys, after which website operators will have to update their certificates.",
+    "However, if a site uses HTTP Strict Transport Security and for some reason doesn’t update its certificates, it would not be accessible via Chrome at all after the cutoff."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "181ebe261a02",
    "source": "ars",
    "source_name": "Ars Technica Security",
@@ -158,6 +179,25 @@
     "Das Update KB5127936 von Ende Oktober 2026 (oder spätere Updates) können bei Windows 11 24H2-26H2 zu Boot-Problemen führen.",
     "Einige Nutzer von Windows 11 25H2 oder 26H2 gerieten nach der Installation des kumulativen Update KB5132061 vom 10.",
     "Ist Windows 11 durch das installierte Update in einer Boot-Schleife gefangen und startet nicht mehr, schlägt Microsoft im Support-Beitrag einen Workaround über das Windows Recovery Environment vor."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "dbcdb3b97cf4",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "IONOS – 1&1-Phishing nach Ausfall?",
+   "link": "https://borncity.com/blog/2026/12/05/ionos-11-phishing-nach-ausfall/",
+   "published": "2026-12-04T23:01:18+00:00",
+   "summary": "Derzeit kämpft IONOS ja mit den Folgen eines Cyberangriffs und es gab die Tage davor Störungen. Schlägt auch auf andere Brands von 1&1 durch (Leser haben mich über WEB.DE-Ruckler informiert). Passend dazu schlagen derzeit einige SPAM-Nachrichten durch den SPAM-Filter durch … Weiterlesen → Quelle",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Chrome-Update: Google schließt 229 Sicherheitslücken, 21 davon kritisch News 4."
    ],
    "instructions_checked": true
   },
@@ -773,7 +813,14 @@
    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "instructions": [
+    "Let's Encrypt, citing the advisory, published its own algorithm recommendations yesterday.",
+    "Two further recommendations are separate tasks: moving a site's own server keys off P-256 and enabling hybrid key agreement with X25519MLKEM768 to protect the traffic itself.",
+    "In an incident notice published yesterday, it said it highly discourages intermediates that chain up to its GTSR4 root and the GlobalSign ECC Root CA - R4, and it recommends moving to RSA certificates under GTS R1.",
+    "National Security Agency advised an immediate move to post-quantum cryptography for national security systems, citing private disclosures of discoveries that affect the security of some cryptographic systems in use."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a3ec891cb2cd",
@@ -1150,7 +1197,14 @@
    "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "A few of these attacks require clever engineering; others work because ordinary systems give away more access than they should.",
+    "CAPTCHA to thwart MFA fraud Microsoft Rolls Out New Entra ID Defenses Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).",
+    "\"We're reserving this set for more complex features that users may want to enable separately to address their particular needs,\" Google said.",
+    "Blockchain-powered malware delivery ClickFix Campaign Delivers Windows and macOS Malware via EtherHiding A ClickFix campaign has been observed using public blockchains to host and dynamically update malicious delivery scripts for Windows and macOS."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f826bc33c8c8",
@@ -1220,6 +1274,23 @@
    "first_seen": "2026-12-03T12:55:01.759489+00:00"
   },
   {
+   "id": "bad1ff8f8e4f",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "published": "2026-12-04T21:00:00+00:00",
+   "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+   "image": "https://cms.therecord.media/uploads/aba_logo_969f7e0831.jpg",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "7764f2bc0ac1",
    "source": "therecord",
    "source_name": "The Record",
@@ -1232,6 +1303,27 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-01T11:58:14.493949+00:00"
+  },
+  {
+   "id": "d5b6592f6215",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "published": "2026-12-04T17:30:00+00:00",
+   "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+   "image": "https://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The memo noted that while the DOJ encourages companies to continue innovating with AI, industry should remain on alert given the powerful technology can “introduce new ways in which criminal conduct can occur.”",
+    "The memo cited existing guidance from the White House Accord on Super Intelligence that was released in September and states that industry should have rigorous internal controls to make sure their technology operates as planned and that they quickly detect problems and fix them.",
+    "Firms should be prepared to explain to prosecutors what tools they use to track and mitigate risks, what their AI is authorized to do and how management stays aware of and responds to incidents."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "2e7254246ecf",
@@ -1538,7 +1630,9 @@
    "image": "https://cms.therecord.media/uploads/Port_of_Rotterdam_afc8f1f67e.jpg",
    "cves": [],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "67b632145e3e",
@@ -2015,6 +2109,30 @@
    "instructions_checked": true
   },
   {
+   "id": "53cd409a3d55",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "published": "2026-12-04T19:18:19+00:00",
+   "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [
+    "JetBrains published a bulletin on December 2, “strongly recommending” that all users update to versions 2026.1.7, 2026.2.3, and 2026.3, which address the issue.",
+    "The vendor’s bulletin notes that they have observed no active exploitation of the flaw, but shares two signs of suspicious activity administrators should check for.",
+    "Users should check teamcity-server.log entries for the line ‘of the existing agent, but different authorization token <token>.’",
+    "If such a token is found, it is recommended to check the agent’s connection history, source IP, and builds around the timestamp to determine whether the attempt succeeded."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "9f890f579048",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2233,6 +2351,50 @@
    "instructions_checked": true
   },
   {
+   "id": "7697a23da5fa",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "published": "2026-12-04T18:09:49+00:00",
+   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Google says it has already contacted certificate authorities using the affected keys and advises website operators to work with their certificate authority or hosting provider to obtain replacement certificates before the March deadline.",
+    "Update 12/4/26 06:39 PM ET: In an update to a blog post discussing the NSA's warning , cryptographer Bruce Schneier said a reliable source had informed him that ECC P-256 had been broken.",
+    "If your certificate comes from one of the CAs above, you need a new one from a non-P-256 intermediate before 15 March 2027; with auto-renewal that should happen on a normal renewal once the CA switches.",
+    "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "524e2ebfc037",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published": "2026-12-04T21:56:42+00:00",
+   "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Users should avoid downloading software from G.SKILL's website until the issue is resolved.",
+    "Those who installed the malicious software should treat their computers as compromised, disconnect them from the network, scan for additional malware, and change their passwords from a clean device.",
+    "Ideally, impacted users should perform a clean installation of Windows, as it is unknown what additional commands or malware the attackers may have executed on the device.",
+    "Microsoft rolls out Entra ID MFA checks to block automated fraud"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "852a324e96ef",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2266,9 +2428,17 @@
    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
    "published": "2026-12-04T10:50:25+00:00",
    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/06/Veeam-headpic.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The company advised customers to upgrade their Veeam Service Provider Console deployments to version 9.3.0.35057 , which addresses the two flaws.",
+    "While Veeam's August advisory has not yet tagged the two vulnerabilities as exploited in the wild, the Canadian Centre for Cyber Security warned earlier this week that attackers have started actively exploiting them.",
+    "Veeam security flaws are often exploited in attacks, with ransomware groups having told BleepingComputer in the past that they target Veeam backup servers because it lets them steal sensitive data and block restoration efforts by deleting backups.",
+    "Microsoft rolls out Entra ID MFA checks to block automated fraud"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1d8e19e4666e",
@@ -2359,7 +2529,14 @@
    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "instructions": [
+    "It also added that the social media giant should provide human reviewers with adequate training and resources to identify and act on scam ads.",
+    "DSA is a set of rules adopted in 2022 that requires online platforms to remove harmful content and protect users across the European Union.",
+    "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "CISA orders federal agencies to patch HFS servers by Thursday"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "00939d404eda",
@@ -2378,25 +2555,6 @@
    "instructions": [
     "The firm advised customers to watch for suspicious communications impersonating New Balance, avoid clicking links or opening email attachments, and report any cases of impersonation to its customer support.",
     "The KARTE breach impacts 570 companies in Japan, according to an update on November 20 from PLAID ."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "72cf1a5347d2",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "published": "2026-11-27T18:57:42+00:00",
-   "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/bostonscientific.jpg",
-   "cves": [],
-   "first_seen": "2026-11-27T22:39:15.149877+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The notification does not offer free credit monitoring to impacted individuals but recommends using free credit reports and considering placing fraud alerts and credit freezes."
    ],
    "instructions_checked": true
   },
@@ -2463,25 +2621,6 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00"
-  },
-  {
-   "id": "c33ac200edb1",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "pCloud confirms password manager hack after suspicious login alerts",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "published": "2026-11-27T19:26:04+00:00",
-   "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/pcloud-logo.jpg",
-   "cves": [],
-   "first_seen": "2026-11-27T22:39:15.149877+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Earlier in November, mSeven Software warned mSecure customers to change stored passwords, reset two-factor authentication, and remove passkeys after a hacker reportedly stole an encrypted customer database."
-   ],
-   "instructions_checked": true
   },
   {
    "id": "1d57e0dd38fe",
@@ -2680,7 +2819,12 @@
    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "instructions": [
+    "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "CISA orders federal agencies to patch HFS servers by Thursday"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f39a9aa894ea",
@@ -2764,6 +2908,30 @@
     "CVE-2026-87887"
    ],
    "first_seen": "2026-12-04T08:16:18.374209+00:00"
+  },
+  {
+   "id": "e5bffe57f495",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-04T12:00:00+00:00",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions…",
+   "image": null,
+   "cves": [
+    "CVE-2026-139934",
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9cd64834af79",
@@ -2875,7 +3043,9 @@
    "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7ff1590fc720",
@@ -2943,7 +3113,7 @@
    "source_name": "Dark Reading",
    "official": false,
    "source_type": "news",
-   "title": "November's Outages Are a Resilience Wake-Up Call",
+   "title": "November's Outages Are a Resilience Wake-up Call",
    "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
    "published": "2026-12-04T16:25:19+00:00",
    "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
@@ -3078,6 +3248,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "7d247f4a25f9",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "published": "2026-12-04T20:39:25+00:00",
+   "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -3261,23 +3447,6 @@
    "first_seen": "2026-12-04T08:16:18.374209+00:00"
   },
   {
-   "id": "9a5641a98b22",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-   "link": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-   "published": "2026-11-27T22:01:25+00:00",
-   "summary": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-27T22:39:15.149877+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "b9185c6623af",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -3343,6 +3512,23 @@
    "instructions": [
     "Put simply if somebody is “Direction Finding”(DF) they rotate an antenna in the RF field."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d341a5302e6e",
+   "source": "schneier",
+   "source_name": "Schneier on Security",
+   "official": false,
+   "source_type": "news",
+   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "published": "2026-12-04T22:03:12+00:00",
+   "summary": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-04T23:59:24.631702+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3464,7 +3650,7 @@
    "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
    "published": "2026-12-04T11:34:01+00:00",
    "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/11/website-system-security-hacked.jpeg",
    "cves": [],
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
    "instructions": [
@@ -3473,7 +3659,8 @@
     "Acquia, which provides enterprises with a cloud platform for building and running Drupal websites, is urging customers to rotate their credentials after hackers may have stolen configuration data from their environments.",
     "By November 30, Acquia had restored major services and was working with its partners to update integrations."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b67296f0dd90",
@@ -3730,7 +3917,9 @@
    "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "bc8757e404d2",
@@ -3887,11 +4076,19 @@
    "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
    "published": "2026-12-04T10:51:24+00:00",
    "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Jetbrains.jpeg",
    "cves": [
     "CVE-2026-136858"
    ],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "image_checked": true,
+   "instructions": [
+    "It also recommended restricting requests to /app/agents and its subpaths to trusted IP addresses.",
+    "WatchTowr recommends that organizations update their TeamCity On-Premises deployments as soon as possible, prioritizing servers accessible from the web and then those with builds that handle credentials.",
+    "JetBrains disclosed the security defect on December 2, warning that all TeamCity On-Premises versions are affected and urging users to update their servers to versions 2026.1.7, 2026.2.3, and 2026.3.",
+    "The company also released a security patch plugin for customers running TeamCity 2021.2 and later who are unable to update."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "2b5083e27f04",
@@ -4034,9 +4231,14 @@
    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
    "published": "2026-12-04T10:42:06+00:00",
    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/05/Ransomware-Alert-threat.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00"
+   "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The original plans also included a mechanism that would enable the government to scrutinize and potentially block ransom payments before they were made."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9413ce11cce4",
