@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "09ba0c0026de",
+   "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+   "link": "https://azure.microsoft.com/updates?id=582734",
+   "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+   "published": "2026-12-03T19:21:32+00:00"
+  },
+  {
+   "id": "bba010d10ad7",
+   "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "link": "https://azure.microsoft.com/updates?id=582683",
+   "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+   "published": "2026-12-03T17:00:34+00:00"
+  },
+  {
    "id": "e5dddb8e9627",
    "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
    "link": "https://azure.microsoft.com/updates?id=582395",
@@ -160,20 +174,6 @@
    "link": "https://azure.microsoft.com/updates?id=581368",
    "summary": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
    "published": "2026-11-23T21:08:46+00:00"
-  },
-  {
-   "id": "244aaad12d7b",
-   "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
-   "link": "https://azure.microsoft.com/updates?id=581378",
-   "summary": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced routing mode acros",
-   "published": "2026-11-23T20:32:57+00:00"
-  },
-  {
-   "id": "231477b57782",
-   "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
-   "link": "https://azure.microsoft.com/updates?id=581383",
-   "summary": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route only to supported",
-   "published": "2026-11-23T20:31:40+00:00"
   }
  ]
 }

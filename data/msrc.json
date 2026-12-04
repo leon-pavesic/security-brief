@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "3438de468092",
+   "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+   "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+   "published": "2026-12-03T16:00:00+00:00"
+  },
+  {
+   "id": "bce1be2fa930",
+   "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+   "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-03T16:00:00+00:00"
+  },
+  {
+   "id": "db4a1e9cabb2",
+   "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+   "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+   "published": "2026-12-03T16:00:00+00:00"
+  },
+  {
+   "id": "87935144672a",
+   "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+   "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+   "published": "2026-12-03T16:00:00+00:00"
+  },
+  {
    "id": "3151827705a8",
    "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
@@ -144,34 +172,6 @@
    "id": "7dcb2d1fdf6f",
    "title": "CVE-2026-95989 vhdmp.sys Elevation of Privilege Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95989",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "published": "2026-11-19T16:00:00+00:00"
-  },
-  {
-   "id": "fd25b2dc30d6",
-   "title": "CVE-2026-96082 Windows Kerberos Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96082",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "published": "2026-11-19T16:00:00+00:00"
-  },
-  {
-   "id": "f24b40bd501c",
-   "title": "CVE-2026-113817 Windows Devices Human Interface Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113817",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "published": "2026-11-19T16:00:00+00:00"
-  },
-  {
-   "id": "3f05595e8ffc",
-   "title": "CVE-2026-121669 PowerShell Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121669",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "published": "2026-11-19T16:00:00+00:00"
-  },
-  {
-   "id": "6b511f53eef7",
-   "title": "CVE-2026-118302 Microsoft Office Excel Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118302",
    "summary": "Updated an acknowledgement. This is an informational change only.",
    "published": "2026-11-19T16:00:00+00:00"
   }
