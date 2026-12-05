@@ -143,7 +143,14 @@
    "summary": "Über die durch einen Sicherheitsvorfall bedingten Ausfälle der IONOS Public Cloud hatte ich separat im Beitrag Cybervorfall in IONOS Public Cloud (2. Dezember 2026) berichtet. Abseits dieser Meldung haben mich aber weitere Informationen von Lesern über Cybervorfälle und Sicherheitsprobleme erreicht, … Weiterlesen →…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "Whitebox ist wohl ein Entwickler eines sogenannten Robo-Advisor zur Geldanlage in Wertpapieren.",
+    "We also recommend that you review your access logs to identify any unusual access.",
+    "It is your responsibility to assess whether this incident must be notified to your supervisory authority and, where applicable, communicated to the data subjects.",
+    "Herr P. zu Windows 11 Update KB5127936: Boot-Probleme durch PxHlpa64.sys bestätigt"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "c9e38d710c48",
@@ -155,7 +162,7 @@
    "link": "https://borncity.com/blog/2026/12/03/windows-hotpatch-kb5132043-legt-citrix-workspace-lahm/",
    "published": "2026-12-02T23:06:39+00:00",
    "summary": "Microsoft hat zum 10. November 2026 das Hotpatch Update KB5132043 für Windows 11 24H2 – 26H2 veröffentlicht. Dieses dürfte nur in Unternehmensumgebungen zum Einsatz kommen, entwickelt sich aber immer mehr zum \"Problembär\". Ein Leser hat mich darauf hingewiesen, dass das … Weiterlesen → Quelle",
-   "image": null,
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [
@@ -164,7 +171,8 @@
     "November 2026 das Hotpatch Update KB5132043 für Windows 11 24H2 – 26H2 veröffentlicht.",
     "Ein Leser hat mich darauf hingewiesen, dass das Windows 11 Hotpatch Update KB5132043 Citrix Workspace lahm legt."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a54ecd4c99e8",
@@ -280,11 +288,12 @@
    "link": "https://grahamcluley.com/smashing-security-podcast-495/",
    "published": "2026-12-03T00:15:42+00:00",
    "summary": "You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and they'd like you to set it up. What exactly did the surgeon put in there? Meanwhile, we look at the cyber attack on the UK's Department for Work and…",
-   "image": null,
+   "image": "https://grahamcluley.com/wp-content/uploads/2026/12/ss-episode-495.webp",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "90ac76e5f96e",
@@ -298,7 +307,12 @@
    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining…",
    "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "Texas’s one-year destruction deadline and Washington’s “only as long as reasonably necessary” standard apply to biometric identifiers such as face geometry, not to a photograph of a license.",
+    "I probably should have asked them more questions cause I’ve always wondered about them… Reply → Goog knows a lot about people by virtue of what they ask it thinking it’s a private inquiry."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "da79188e3b11",
@@ -899,6 +913,27 @@
    "instructions_checked": true
   },
   {
+   "id": "adfec11ac3ac",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "published": "2026-12-05T17:28:53+00:00",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
+   "instructions": [
+    "The advisory's indicator list leans on behavior: bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string artex turning up in user agents or account names, and password spraying against login endpoints.",
+    "IC3 also publishes a STIX (JSON) attachment alongside the advisory.",
+    "Shrink the attack surface: inventory what faces the internet, restrict admin interfaces, and move what you can behind Zero Trust access.",
+    "Patch the highest-risk flaws first, and segment networks so one break-in cannot reach everything."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "8448104dc2b8",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -979,7 +1014,14 @@
    "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "For devices still waiting on the update, the notes list no workaround specific to these flaws.",
+    "They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.",
+    "CVE-2026-45530 is a permission bypass in the code that reads APEX manifests, the packaging format Android uses to update parts of the operating system.",
+    "It began reaching supported Pixel phones on November 10, a month ahead of schedule, with the November patch levels, per a report by the Android news site 9to5Google on the November rollout ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8efba2c14378",
@@ -1171,7 +1213,11 @@
    "cves": [
     "CVE-2026-137285"
    ],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "However, it urged customers to patch their instances as soon as possible given their \"complexity, breadth, and impact.\""
+   ],
+   "instructions_checked": true
   },
   {
    "id": "7713251e8a62",
@@ -1322,6 +1368,24 @@
    "instructions_checked": true
   },
   {
+   "id": "50afcaf81d82",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "published": "2026-12-05T18:12:30+00:00",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
+   "instructions": [
+    "Chrome and Mozilla both recommend that server operators turn on hybrid key agreement with X25519MLKEM768, and any site whose certificate chain includes a P-256 CA key needs a replacement to stay trusted in Chrome after March 15."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "ce0c4fb6008b",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1462,7 +1526,9 @@
    "summary": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "bad1ff8f8e4f",
@@ -1569,7 +1635,12 @@
    "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "“Failing to implement quantum-resistant protections during acquisition could create persistent vulnerabilities and require costly hardware replacement,” NSA warned. “Organizations must prioritize the transition to PQC before outdated systems can be exploited.”",
+    "The agency published accompanying guidance , aimed primarily at those systems and their contractors, telling operators to find and remove several encryption methods not approved for government use — including some widely used to secure websites and sign software, and in cryptocurrencies."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "4458a1356a35",
@@ -1704,13 +1775,14 @@
    "link": "https://therecord.media/flock-safety-cameras-layoffs",
    "published": "2026-12-02T21:30:00+00:00",
    "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/Flock_ALPR_e4c29cc2af.jpg",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [
     "Flock is evolving, the blog post said, and will make changes to its product lines and impose new safeguards to block abuse of its ALPR cameras."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a0af4d166778",
@@ -1850,7 +1922,9 @@
    "summary": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "9540e50fd110",
@@ -1893,9 +1967,12 @@
    "link": "https://therecord.media/spyware-pegasus-poland-israel",
    "published": "2026-12-02T19:15:00+00:00",
    "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/Donald_Tusk_525b36a93e.jpg",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "888ac6df2541",
@@ -2132,7 +2209,9 @@
    "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "9120781a14c5",
@@ -2158,9 +2237,15 @@
    "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
    "published": "2026-12-02T19:30:57+00:00",
    "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/16/robot.jpg",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The researchers recommend patching internet-facing apps, limiting service account privileges and outbound traffic, and monitoring for rapid command retries, internal probing, and unexpected relays.",
+    "Where a compromise is detected, contain affected hosts while preserving evidence, rotate exposed credentials, revoke tokens, and check connected systems for further compromise."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e8786a8927fc",
@@ -2213,6 +2298,27 @@
    "instructions_checked": true
   },
   {
+   "id": "9b8de0da4a23",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "published": "2026-12-05T19:29:11+00:00",
+   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Since reporting the discoveries, both companies have been working closely with the U.S. government, including consulting with officials on what information should be publicly disclosed and when.",
+    "On Friday, prominent cryptographer Bruce Schneier revealed in an update to a blog post that a reliable source had informed him that ECC P-256 had been broken.",
+    "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "7505260436ac",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2222,11 +2328,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
    "published": "2026-12-02T21:06:22+00:00",
    "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5e84e990510a",
@@ -2278,28 +2385,6 @@
     "This follows advisories and reports from the Canadian Centre for Cyber Security (Cyber Centre) , the United Kingdom National Cyber Security Centre’s (NCSC-UK) , the Google Threat Intelligence Group , and Microsoft regarding a surge of AI-enabled cyberattacks.",
     "In a November FLASH advisory , the FBI also warned that threat actors have been using the ARTEX AI-powered penetration testing framework in cyberattacks against organizations worldwide.",
     "Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued.\""
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "259243c742ec",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "published": "2026-11-28T17:45:59+00:00",
-   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg",
-   "cves": [],
-   "first_seen": "2026-11-28T21:09:07.497789+00:00",
-   "image_checked": true,
-   "instructions": [
-    "College Board says users should be prepared to receive these password reset notifications, with additional resets potentially being issued as the investigation continues.",
-    "In a security incident update published Friday, College Board confirmed that threat actors gained access to systems used to create new accounts and submit CSS Profile applications for financial aid.",
-    "\"Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" reads College Board's security update .",
-    "The student had not initiated the password change but was able to regain access to his account and reset his password."
    ],
    "instructions_checked": true
   },
@@ -2566,9 +2651,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
    "published": "2026-12-02T19:28:48+00:00",
    "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/05/13/Foxconn-headpic.jpg",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "673003d00dda",
@@ -2826,6 +2914,25 @@
    "image_checked": true
   },
   {
+   "id": "8483b137831a",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published": "2026-12-05T20:33:30+00:00",
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
+   "image_checked": true,
+   "instructions": [
+    "In a security update published Friday, Mixpanel said the incident began earlier this week and impacted a subset of its customers."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "00939d404eda",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2855,11 +2962,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
    "published": "2026-12-02T20:57:23+00:00",
    "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a2bf04cb1348",
@@ -2893,7 +3001,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
    "published": "2026-12-02T22:32:39+00:00",
    "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/osaic.jpg",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [
@@ -2901,7 +3009,8 @@
     "Osaic Wealth, Inc. is a large U.S. brokerage and investment advisory firm that helps clients buy and sell investments, and provides portfolio management, financial planning, and retirement advice.",
     "Osaic advises clients to be wary of unsolicited communications, review their account statements and credit reports, and report any suspicious activity to the appropriate authorities."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "eec77e5451bc",
@@ -2915,7 +3024,9 @@
    "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "1d57e0dd38fe",
@@ -3377,6 +3488,22 @@
    "instructions_checked": true
   },
   {
+   "id": "a6a8896269f9",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "published": "2026-12-04T18:59:17+00:00",
+   "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "8a8baed46bfa",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3405,6 +3532,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "19945d1a6ce4",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "published": "2026-12-04T18:15:04+00:00",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -3610,7 +3753,9 @@
    "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte1b65168e9679e0a/6af379bdf986ff173e0a7def/Lock_with_target-Alena_Butusava-GettyImages-2263307877.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "2b66ce5fd055",
@@ -4065,6 +4210,25 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-11-30T23:21:31.715260+00:00"
+  },
+  {
+   "id": "9926459b9adc",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "published": "2026-12-05T18:48:22+00:00",
+   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T22:52:02.373693+00:00",
+   "image_checked": true,
+   "instructions": [
+    "And the peril is real.” Metreweli said MI6 is focused on AI’s “unprecedented leaps” in capability. “With imminent recursive self-improvement, we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them,” she said."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6c6175be1a8d",
