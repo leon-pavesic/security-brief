@@ -157,7 +157,14 @@
    "summary": "Microsoft hat zum 10. November 2026 das Hotpatch Update KB5132043 für Windows 11 24H2 – 26H2 veröffentlicht. Dieses dürfte nur in Unternehmensumgebungen zum Einsatz kommen, entwickelt sich aber immer mehr zum \"Problembär\". Ein Leser hat mich darauf hingewiesen, dass das … Weiterlesen → Quelle",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "Das ist exakt der gleiche Workaround, den ich im Beitrag Windows 11 24H2-26H2: Hotpatch Update KB5132043 löst Error 0xC0000099 aus beschrieben habe.",
+    "Ähnliche Artikel: Windows 11: Hotpatch Update KB5132043 macht mit Forcepoint Druckprobleme Windows 11 24H2-26H2: Hotpatch Update KB5132043 löst Error 0xC0000099 aus",
+    "November 2026 das Hotpatch Update KB5132043 für Windows 11 24H2 – 26H2 veröffentlicht.",
+    "Ein Leser hat mich darauf hingewiesen, dass das Windows 11 Hotpatch Update KB5132043 Citrix Workspace lahm legt."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a54ecd4c99e8",
@@ -200,6 +207,30 @@
     "Das Update KB5127936 von Ende Oktober 2026 (oder spätere Updates) können bei Windows 11 24H2-26H2 zu Boot-Problemen führen.",
     "Einige Nutzer von Windows 11 25H2 oder 26H2 gerieten nach der Installation des kumulativen Update KB5132061 vom 10.",
     "Ist Windows 11 durch das installierte Update in einer Boot-Schleife gefangen und startet nicht mehr, schlägt Microsoft im Support-Beitrag einen Workaround über das Windows Recovery Environment vor."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "9507079e5dcb",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "FRITZ patcht CVE-2026-98432 in ersten FRITZ!Boxen",
+   "link": "https://borncity.com/blog/2026/12/05/fritz-patcht-cve-2026-98432-in-fritzboxen/",
+   "published": "2026-12-05T08:05:30+00:00",
+   "summary": "Der Hersteller FRITZ rollt mit einem FRITZ!OS Update wohl einen Sicherheitsfix für die Remote Execution-Schwachstelle CVE-2026-98432 im Linux der mit FRITZ!OS erster FRITZ!Boxen aus. Mir ist seit Tagen FRITZ!OS 8.51 für die FRITZ!Box 7590 angeboten worden, enthält aber keinen Fix. … Weiterlesen → Quelle",
+   "image": "https://borncity.com/blog/wp-content/uploads/2024/01/image-8.png",
+   "cves": [
+    "CVE-2026-98432"
+   ],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Mitigation – Routerseitig – Vorweg : Das derzeit technisch sauberste ist ein Update durch Hersteller.",
+    "Der Hersteller FRITZ rollt mit einem FRITZ!OS Update wohl einen Sicherheitsfix für die Remote Execution-Schwachstelle CVE-2026-98432 im Linux der mit FRITZ!OS erster FRITZ!Boxen aus.",
+    "Für die mögliche Nutzung durch eine Fritzbox spricht das angekündigte Update durch Fritz selbst.",
+    "Anfang des Monats hat mir die hier verwendet FRITZ!Box 7590 signalisiert, dass ein Update auf FRITZ!OS 8.51 anstehen würde – was ich dann auch installieren ließ."
    ],
    "instructions_checked": true
   },
@@ -251,7 +282,9 @@
    "summary": "You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and they'd like you to set it up. What exactly did the surgeon put in there? Meanwhile, we look at the cyber attack on the UK's Department for Work and…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "90ac76e5f96e",
@@ -301,6 +334,44 @@
     "CVE-2023-35373"
    ],
    "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "00217aaa8123",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+   "published": "2026-12-05T09:17:18+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2025-10502"
+   ],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "9a47de3b1767",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+   "published": "2026-12-05T09:14:58+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2025-6558"
+   ],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -525,25 +596,6 @@
    "instructions": [
     "CertiK recommends that organizations audit models in the exact environment where they will run to avoid such discrepancies.",
     "It's advised to run behavioral audits on the deployment stack, test agents together with their serving adapter and tool permissions, check generated tool requests against the client's execution log, and repeat these checks whenever the inference stack changes."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "ed56aac972a3",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "published": "2026-11-28T08:08:11+00:00",
-   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
-   "cves": [],
-   "first_seen": "2026-11-28T13:22:57.964652+00:00",
-   "instructions": [
-    "The Hacker News has contacted pCloud for comment, and we will update the story if we hear back.",
-    "At the start of November 2026, mSeven Software urged customers to change their passwords, reset 2FA, and remove their passkeys after detecting suspicious activity associated with its mSecure password management application."
    ],
    "instructions_checked": true
   },
@@ -902,7 +954,7 @@
    "source_type": "news",
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published": "2026-12-04T09:56:39+00:00",
+   "published": "2026-12-05T11:17:01+00:00",
    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
    "cves": [],
@@ -963,6 +1015,28 @@
    "first_seen": "2026-12-01T11:58:14.493949+00:00",
    "instructions": [
     "Account holders use it to submit and track applications and to request advisory opinions."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d4d78b40951e",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "published": "2026-12-05T11:04:59+00:00",
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+   "cves": [
+    "CVE-2026-58072"
+   ],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "instructions": [
+    "To defend against the threat, users are advised to update to version 8.5.0 , released on October 26, 2026.",
+    "For vulnerable instances that are publicly accessible, users are recommended to check for web shells and SSH keys.",
+    "If immediate patching is not an option, it's essential to restrict direct internet access to the affected systems."
    ],
    "instructions_checked": true
   },
@@ -1077,7 +1151,11 @@
    "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "How to enforce phishing-resistant authentication across sign-in and account recovery."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "be3ee2adc242",
@@ -1278,6 +1356,24 @@
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "615036abdf2c",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "published": "2026-12-05T11:16:48+00:00",
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
+   "cves": [],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "instructions": [
+    "BARR Advisory helps organizations establish, manage, and assess cybersecurity and compliance programs through advisory services, managed services, security assessments, and GRC engineering."
+   ],
    "instructions_checked": true
   },
   {
@@ -1610,7 +1706,11 @@
    "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "Flock is evolving, the blog post said, and will make changes to its product lines and impose new safeguards to block abuse of its ALPR cameras."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a0af4d166778",
@@ -1711,9 +1811,15 @@
    "link": "https://therecord.media/ransomware-united-kingdom-ban",
    "published": "2026-12-03T13:30:00+00:00",
    "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/London_electricity_9889741a93.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The new regime set out Thursday will only apply to medium and large organizations, while victims will now have to disclose payments only after making them, without any mechanism that could allow officials to intervene beforehand.",
+    "Under that proposal, victims outside of the sectors banned from making payments would have had to notify officials of their intention to pay, allowing the government to potentially block payments that would breach sanctions laws."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a343d4849828",
@@ -1868,6 +1974,25 @@
     "In response to questions from users, the company confirmed that it was recommending the app and reassured users that they could safely log in using their existing VK credentials.",
     "In a statement on Tuesday, the Russian tech giant described the release as its “biggest update yet,” urging users to download the app “while it is still available.”",
     "The European Union sanctioned VK this summer, accusing the company of helping Russian authorities monitor internet users, suppress political dissent and restrict access to independent information."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e9582ce9b08c",
+   "source": "grahamcluley",
+   "source_name": "Graham Cluley",
+   "official": false,
+   "source_type": "news",
+   "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+   "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
+   "published": "2026-12-05T12:11:20+00:00",
+   "summary": "Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.",
+   "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/woolworths.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "image_checked": true,
+   "instructions": [
+    "As such, all Everyday Rewards members should be on high alert for suspicious emails or text messages they receive."
    ],
    "instructions_checked": true
   },
@@ -2099,7 +2224,9 @@
    "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "5e84e990510a",
@@ -2259,6 +2386,28 @@
    "instructions_checked": true
   },
   {
+   "id": "09ee05503634",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "published": "2026-12-05T14:10:19+00:00",
+   "summary": "",
+   "image": "https://www.bleepstatic.com/content/posts/2026/12/04/ctm360-famebait.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The operators have switched to PWAs: websites that install like apps, with a home-screen icon, a full-screen view and push notifications.",
+    "The PWA does not install malware or steal passwords; instead it steers victims to unlicensed offshore casinos, where withdrawals stay blocked until they deposit more.",
+    "If you installed one by mistake, delete its icon from your home screen and turn off its notifications in your browser settings (Site settings › Notifications).",
+    "Only install apps from the real Google Play or App Store app, never from a link in an ad, and treat any celebrity “casino launch” as a scam."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "aee3105fdb0a",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2268,7 +2417,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
    "published": "2026-12-03T14:14:17+00:00",
    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
    "cves": [],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
    "instructions": [
@@ -2277,7 +2426,8 @@
     "Users should enter device codes only when they started the sign-in process themselves or know that it was initiated by a trusted party.",
     "Microsoft recommends blocking device-code authentication through Entra Conditional Access wherever it isn’t needed."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b685aab28bc3",
@@ -2440,6 +2590,28 @@
    "instructions_checked": true
   },
   {
+   "id": "3a40f2d15c4d",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published": "2026-12-05T15:05:15+00:00",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "image_checked": true,
+   "instructions": [
+    "We should have communicated this information earlier,\" the company said.",
+    "In the meantime, GL.iNet has released security firmware updates for affected routers and KVM devices and recommends that customers update their firmware and change potentially exposed credentials.",
+    "Those who suspect their devices were compromised should reinstall the firmware without retaining existing settings.",
+    "However, in a December 4 incident update , GL.iNet acknowledged that connections to 170.39.226.219 between November 20 and November 21, including reverse shells, were part of its own investigation and remediation efforts."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "cdfa4e86dec1",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2582,11 +2754,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
    "published": "2026-12-03T15:01:11+00:00",
    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/posts/2026/11/27/20261125_Bleeping-Computer-Article.png",
    "cves": [],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f7c4262e9548",
@@ -2684,7 +2857,9 @@
    "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "a2bf04cb1348",
@@ -2720,7 +2895,13 @@
    "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [
+    "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.",
+    "Osaic Wealth, Inc. is a large U.S. brokerage and investment advisory firm that helps clients buy and sell investments, and provides portfolio management, financial planning, and retirement advice.",
+    "Osaic advises clients to be wary of unsolicited communications, review their account statements and credit reports, and report any suspicious activity to the appropriate authorities."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "eec77e5451bc",
@@ -2754,28 +2935,6 @@
     "New Google Authenticator update locks iOS 27 users out of accounts",
     "Microsoft rolls out Entra ID MFA checks to block automated fraud",
     "CISA orders federal agencies to patch HFS servers by Thursday"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "2607e0272e79",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "published": "2026-11-28T15:32:49+00:00",
-   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/malware.jpg",
-   "cves": [],
-   "first_seen": "2026-11-28T21:09:07.497789+00:00",
-   "image_checked": true,
-   "instructions": [
-    "However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use.",
-    "Users are advised to check their downloads against the SHA-256 published on the official download page.",
-    "The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication.",
-    "“Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.”"
    ],
    "instructions_checked": true
   },
@@ -2973,9 +3132,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
    "published": "2026-12-03T13:30:00+00:00",
    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/Microsoft__Copilot.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "abe2cb94c351",
@@ -3022,7 +3184,13 @@
    "cves": [
     "CVE-2026-87887"
    ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e5bffe57f495",
@@ -3220,7 +3388,9 @@
    "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda0bd4d289b9aab1/6b1088925ba44d3eafda3174/vieo_dotshock_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "4b3aec135898",
@@ -3454,7 +3624,9 @@
    "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-03T12:55:01.759489+00:00"
+   "first_seen": "2026-12-03T12:55:01.759489+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7c0dc986abc4",
@@ -4093,7 +4265,7 @@
    "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
    "published": "2026-12-03T13:51:00+00:00",
    "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/08/PQC-post-quantum-cryptography.jpeg",
    "cves": [],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
    "instructions": [
@@ -4102,7 +4274,8 @@
     "The UK’s National Cyber Security Centre (NCSC) issued its own advisory on Wednesday, reaffirming its existing PQC migration plan, which calls for the completion of the highest-priority work by 2031.",
     "Cryptography engineer Filippo Valsorda believes the NSA’s advisory hints at a new, non-quantum attack against the most widely used elliptic curve cryptography, but sees no indication that existing PQC standards are affected."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "1df0688043f6",

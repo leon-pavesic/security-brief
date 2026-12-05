@@ -21,6 +21,16 @@
    "url": "story/00eb51171ea8.html"
   },
   {
+   "id": "00217aaa8123",
+   "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
+   "summary": "Information published.",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "05 Dec 2026, 09:17 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/00217aaa8123.html"
+  },
+  {
    "id": "05b2285dfdce",
    "title": "Hackers now exploiting critical Veeam flaws patched in August",
    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.",
@@ -41,6 +51,16 @@
    "url": "story/a514f13b09a4.html"
   },
   {
+   "id": "d4d78b40951e",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "05 Dec 2026, 11:04 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d4d78b40951e.html"
+  },
+  {
    "id": "53cd409a3d55",
    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.",
@@ -54,7 +74,7 @@
    "id": "6e430d660a7a",
    "title": "UK Advances Targeted Ransomware Payment Ban",
    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted…",
-   "priority": "High",
+   "priority": "Standard",
    "category": "Attacks & Breaches",
    "date": "04 Dec 2026, 10:42 UTC",
    "sources": "SecurityWeek",
@@ -64,7 +84,7 @@
    "id": "1e6bab83f990",
    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in…",
-   "priority": "High",
+   "priority": "Standard",
    "category": "Patch Radar",
    "date": "04 Dec 2026, 08:02 UTC",
    "sources": "SecurityWeek",
@@ -74,7 +94,7 @@
    "id": "924e41f241bd",
    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
-   "priority": "High",
+   "priority": "Standard",
    "category": "Patch Radar",
    "date": "04 Dec 2026, 07:37 UTC",
    "sources": "BleepingComputer",
@@ -91,56 +111,6 @@
    "url": "story/f826bc33c8c8.html"
   },
   {
-   "id": "db4a1e9cabb2",
-   "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
-   "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "03 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/db4a1e9cabb2.html"
-  },
-  {
-   "id": "381eed988952",
-   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-   "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 13:30 UTC",
-   "sources": "The Record",
-   "url": "story/381eed988952.html"
-  },
-  {
-   "id": "0042b773395a",
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 11:33 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/0042b773395a.html"
-  },
-  {
-   "id": "e1fee86de07a",
-   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-   "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "03 Dec 2026, 10:54 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/e1fee86de07a.html"
-  },
-  {
-   "id": "b504084c2aeb",
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "03 Dec 2026, 08:56 UTC",
-   "sources": "The Hacker News",
-   "url": "story/b504084c2aeb.html"
-  },
-  {
    "id": "ce6b0e4dd120",
    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
    "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as…",
@@ -149,6 +119,36 @@
    "date": "01 Dec 2026, 06:20 UTC",
    "sources": "The Hacker News, BleepingComputer",
    "url": "story/ce6b0e4dd120.html"
+  },
+  {
+   "id": "3a40f2d15c4d",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "05 Dec 2026, 15:05 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/3a40f2d15c4d.html"
+  },
+  {
+   "id": "e9582ce9b08c",
+   "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+   "summary": "Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "05 Dec 2026, 12:11 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/e9582ce9b08c.html"
+  },
+  {
+   "id": "615036abdf2c",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "05 Dec 2026, 11:16 UTC",
+   "sources": "The Hacker News",
+   "url": "story/615036abdf2c.html"
   },
   {
    "id": "91bd585cf664",
@@ -179,46 +179,6 @@
    "date": "04 Dec 2026, 20:39 UTC",
    "sources": "Dark Reading",
    "url": "story/7d247f4a25f9.html"
-  },
-  {
-   "id": "4b3aec135898",
-   "title": "November's Outages Are a Resilience Wake-up Call",
-   "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "04 Dec 2026, 16:25 UTC",
-   "sources": "Dark Reading",
-   "url": "story/4b3aec135898.html"
-  },
-  {
-   "id": "6b07480ef2f1",
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 11:36 UTC",
-   "sources": "The Hacker News",
-   "url": "story/6b07480ef2f1.html"
-  },
-  {
-   "id": "82a2c6db012c",
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 11:34 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/82a2c6db012c.html"
-  },
-  {
-   "id": "e4c28b463b9e",
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 08:38 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/e4c28b463b9e.html"
   },
   {
    "id": "a54ecd4c99e8",
@@ -271,44 +231,54 @@
    "url": "story/ec551370b659.html"
   },
   {
-   "id": "bce1be2fa930",
-   "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-   "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "id": "db4a1e9cabb2",
+   "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+   "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "03 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/bce1be2fa930.html"
+   "url": "story/db4a1e9cabb2.html"
   },
   {
-   "id": "3438de468092",
-   "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-   "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+   "id": "381eed988952",
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 13:30 UTC",
+   "sources": "The Record",
+   "url": "story/381eed988952.html"
+  },
+  {
+   "id": "0042b773395a",
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 11:33 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/0042b773395a.html"
+  },
+  {
+   "id": "e1fee86de07a",
+   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "03 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/3438de468092.html"
+   "date": "03 Dec 2026, 10:54 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/e1fee86de07a.html"
   },
   {
-   "id": "63552b4885e7",
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential…",
+   "id": "b504084c2aeb",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "03 Dec 2026, 13:30 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/63552b4885e7.html"
-  },
-  {
-   "id": "52f54d8d9db3",
-   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043).",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "03 Dec 2026, 10:20 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/52f54d8d9db3.html"
+   "date": "03 Dec 2026, 08:56 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b504084c2aeb.html"
   },
   {
    "id": "1264dbf91ab3",
@@ -361,6 +331,16 @@
    "url": "story/1a7aa26c3e91.html"
   },
   {
+   "id": "2ce1bfce29ed",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "05 Dec 2026, 11:17 UTC",
+   "sources": "The Hacker News, BleepingComputer",
+   "url": "story/2ce1bfce29ed.html"
+  },
+  {
    "id": "bad1ff8f8e4f",
    "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
    "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
@@ -369,16 +349,6 @@
    "date": "04 Dec 2026, 21:00 UTC",
    "sources": "The Record",
    "url": "story/bad1ff8f8e4f.html"
-  },
-  {
-   "id": "7697a23da5fa",
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "04 Dec 2026, 18:09 UTC",
-   "sources": "BleepingComputer, The Hacker News",
-   "url": "story/7697a23da5fa.html"
   },
   {
    "id": "d5b6592f6215",
@@ -401,94 +371,44 @@
    "url": "story/8c7df99845ca.html"
   },
   {
-   "id": "4edf83fff5e5",
-   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI…",
+   "id": "4b3aec135898",
+   "title": "November's Outages Are a Resilience Wake-up Call",
+   "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "04 Dec 2026, 15:13 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/4edf83fff5e5.html"
-  },
-  {
-   "id": "23bfdd1f01f9",
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 15:00 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/23bfdd1f01f9.html"
-  },
-  {
-   "id": "7c0dc986abc4",
-   "title": "Who's Responsible for the AI Agents Running in Your Network?",
-   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 15:00 UTC",
+   "category": "Microsoft",
+   "date": "04 Dec 2026, 16:25 UTC",
    "sources": "Dark Reading",
-   "url": "story/7c0dc986abc4.html"
+   "url": "story/4b3aec135898.html"
   },
   {
-   "id": "04161675e605",
-   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "id": "6b07480ef2f1",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 14:14 UTC",
-   "sources": "Dark Reading",
-   "url": "story/04161675e605.html"
+   "date": "04 Dec 2026, 11:36 UTC",
+   "sources": "The Hacker News",
+   "url": "story/6b07480ef2f1.html"
   },
   {
-   "id": "3d04164c61d0",
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 13:18 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/3d04164c61d0.html"
-  },
-  {
-   "id": "ee7a72690946",
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active…",
+   "id": "82a2c6db012c",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 12:02 UTC",
-   "sources": "The Hacker News",
-   "url": "story/ee7a72690946.html"
-  },
-  {
-   "id": "ccbeed83a0ad",
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 11:50 UTC",
+   "date": "04 Dec 2026, 11:34 UTC",
    "sources": "SecurityWeek",
-   "url": "story/ccbeed83a0ad.html"
+   "url": "story/82a2c6db012c.html"
   },
   {
-   "id": "2bfe74fb19d5",
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the…",
+   "id": "e4c28b463b9e",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 11:01 UTC",
-   "sources": "The Hacker News",
-   "url": "story/2bfe74fb19d5.html"
-  },
-  {
-   "id": "3aae7f73c268",
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "04 Dec 2026, 08:54 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/3aae7f73c268.html"
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 08:38 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/e4c28b463b9e.html"
   },
   {
    "id": "869a217c5655",
@@ -551,64 +471,44 @@
    "url": "story/bc8757e404d2.html"
   },
   {
-   "id": "aee3105fdb0a",
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
+   "id": "bce1be2fa930",
+   "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+   "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "03 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/bce1be2fa930.html"
+  },
+  {
+   "id": "3438de468092",
+   "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+   "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "03 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/3438de468092.html"
+  },
+  {
+   "id": "63552b4885e7",
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "03 Dec 2026, 13:30 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/63552b4885e7.html"
+  },
+  {
+   "id": "52f54d8d9db3",
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043).",
    "priority": "Standard",
    "category": "Microsoft",
-   "date": "03 Dec 2026, 14:14 UTC",
+   "date": "03 Dec 2026, 10:20 UTC",
    "sources": "BleepingComputer",
-   "url": "story/aee3105fdb0a.html"
-  },
-  {
-   "id": "e3a15fa83a76",
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 12:34 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e3a15fa83a76.html"
-  },
-  {
-   "id": "ce0c4fb6008b",
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "03 Dec 2026, 12:03 UTC",
-   "sources": "The Hacker News",
-   "url": "story/ce0c4fb6008b.html"
-  },
-  {
-   "id": "f998a7d78b60",
-   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-   "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 12:01 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/f998a7d78b60.html"
-  },
-  {
-   "id": "7314e865e7f2",
-   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "03 Dec 2026, 09:33 UTC",
-   "sources": "The Hacker News",
-   "url": "story/7314e865e7f2.html"
-  },
-  {
-   "id": "1d57e0dd38fe",
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 09:08 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/1d57e0dd38fe.html"
+   "url": "story/52f54d8d9db3.html"
   },
   {
    "id": "a496ac4bfbd0",
@@ -751,6 +651,26 @@
    "url": "story/8ca8ad8d1113.html"
   },
   {
+   "id": "09ee05503634",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "summary": "",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "05 Dec 2026, 14:10 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/09ee05503634.html"
+  },
+  {
+   "id": "9507079e5dcb",
+   "title": "FRITZ patcht CVE-2026-98432 in ersten FRITZ!Boxen",
+   "summary": "Der Hersteller FRITZ rollt mit einem FRITZ!OS Update wohl einen Sicherheitsfix für die Remote Execution-Schwachstelle CVE-2026-98432 im Linux der mit FRITZ!OS erster…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "05 Dec 2026, 08:05 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/9507079e5dcb.html"
+  },
+  {
    "id": "bf5b1116b5d1",
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months…",
@@ -791,94 +711,94 @@
    "url": "story/3a60597f214b.html"
   },
   {
-   "id": "7609e1ac9654",
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting…",
+   "id": "4edf83fff5e5",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 16:16 UTC",
-   "sources": "The Hacker News",
-   "url": "story/7609e1ac9654.html"
+   "category": "Patch Radar",
+   "date": "04 Dec 2026, 15:13 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/4edf83fff5e5.html"
   },
   {
-   "id": "a16a22d07765",
-   "title": "Texas investigating cyberattack on state environmental agency",
-   "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+   "id": "23bfdd1f01f9",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
+   "category": "AI Risk Lab",
    "date": "04 Dec 2026, 15:00 UTC",
-   "sources": "The Record",
-   "url": "story/a16a22d07765.html"
+   "sources": "BleepingComputer",
+   "url": "story/23bfdd1f01f9.html"
   },
   {
-   "id": "1d8e19e4666e",
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered…",
+   "id": "7c0dc986abc4",
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "04 Dec 2026, 15:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/7c0dc986abc4.html"
+  },
+  {
+   "id": "04161675e605",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "04 Dec 2026, 14:14 UTC",
+   "sources": "Dark Reading",
+   "url": "story/04161675e605.html"
+  },
+  {
+   "id": "3d04164c61d0",
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "04 Dec 2026, 13:18 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/3d04164c61d0.html"
+  },
+  {
+   "id": "ee7a72690946",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 14:15 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/1d8e19e4666e.html"
-  },
-  {
-   "id": "fe635416898a",
-   "title": "Polish public health institute restricts IT access after cyber incident",
-   "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "04 Dec 2026, 14:13 UTC",
-   "sources": "The Record",
-   "url": "story/fe635416898a.html"
-  },
-  {
-   "id": "9632142edcad",
-   "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-   "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "04 Dec 2026, 14:00 UTC",
-   "sources": "The Record",
-   "url": "story/9632142edcad.html"
-  },
-  {
-   "id": "22ee6d5c65dd",
-   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-   "summary": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 13:15 UTC",
-   "sources": "The Record",
-   "url": "story/22ee6d5c65dd.html"
-  },
-  {
-   "id": "a2bf04cb1348",
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "04 Dec 2026, 13:05 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/a2bf04cb1348.html"
-  },
-  {
-   "id": "b15295eb6df2",
-   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-   "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information…",
-   "priority": "Standard",
-   "category": "Industry & Research",
    "date": "04 Dec 2026, 12:02 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/b15295eb6df2.html"
+   "sources": "The Hacker News",
+   "url": "story/ee7a72690946.html"
   },
   {
-   "id": "f1026d54089f",
-   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and…",
+   "id": "ccbeed83a0ad",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 09:44 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/f1026d54089f.html"
+   "category": "AI Risk Lab",
+   "date": "04 Dec 2026, 11:50 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/ccbeed83a0ad.html"
+  },
+  {
+   "id": "2bfe74fb19d5",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "04 Dec 2026, 11:01 UTC",
+   "sources": "The Hacker News",
+   "url": "story/2bfe74fb19d5.html"
+  },
+  {
+   "id": "3aae7f73c268",
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "04 Dec 2026, 08:54 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/3aae7f73c268.html"
   },
   {
    "id": "fd6efd20b3ef",
@@ -911,24 +831,64 @@
    "url": "story/8ec3d30069e3.html"
   },
   {
-   "id": "fb97b99f1785",
-   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants…",
+   "id": "aee3105fdb0a",
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "03 Dec 2026, 13:51 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/fb97b99f1785.html"
+   "category": "Microsoft",
+   "date": "03 Dec 2026, 14:14 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/aee3105fdb0a.html"
   },
   {
-   "id": "f4fccf13d75f",
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+   "id": "e3a15fa83a76",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "03 Dec 2026, 09:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/f4fccf13d75f.html"
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 12:34 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e3a15fa83a76.html"
+  },
+  {
+   "id": "ce0c4fb6008b",
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "03 Dec 2026, 12:03 UTC",
+   "sources": "The Hacker News",
+   "url": "story/ce0c4fb6008b.html"
+  },
+  {
+   "id": "f998a7d78b60",
+   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 12:01 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/f998a7d78b60.html"
+  },
+  {
+   "id": "7314e865e7f2",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "03 Dec 2026, 09:33 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7314e865e7f2.html"
+  },
+  {
+   "id": "1d57e0dd38fe",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 09:08 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/1d57e0dd38fe.html"
   },
   {
    "id": "363403d277e8",
@@ -1331,14 +1291,94 @@
    "url": "story/259243c742ec.html"
   },
   {
-   "id": "2607e0272e79",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access…",
+   "id": "7609e1ac9654",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting…",
    "priority": "Standard",
-   "category": "Microsoft",
-   "date": "28 Nov 2026, 15:32 UTC",
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 16:16 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7609e1ac9654.html"
+  },
+  {
+   "id": "a16a22d07765",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 15:00 UTC",
+   "sources": "The Record",
+   "url": "story/a16a22d07765.html"
+  },
+  {
+   "id": "1d8e19e4666e",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 14:15 UTC",
    "sources": "BleepingComputer",
-   "url": "story/2607e0272e79.html"
+   "url": "story/1d8e19e4666e.html"
+  },
+  {
+   "id": "fe635416898a",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "04 Dec 2026, 14:13 UTC",
+   "sources": "The Record",
+   "url": "story/fe635416898a.html"
+  },
+  {
+   "id": "9632142edcad",
+   "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+   "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "04 Dec 2026, 14:00 UTC",
+   "sources": "The Record",
+   "url": "story/9632142edcad.html"
+  },
+  {
+   "id": "22ee6d5c65dd",
+   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+   "summary": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 13:15 UTC",
+   "sources": "The Record",
+   "url": "story/22ee6d5c65dd.html"
+  },
+  {
+   "id": "a2bf04cb1348",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "04 Dec 2026, 13:05 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/a2bf04cb1348.html"
+  },
+  {
+   "id": "b15295eb6df2",
+   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "04 Dec 2026, 12:02 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/b15295eb6df2.html"
+  },
+  {
+   "id": "f1026d54089f",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 09:44 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/f1026d54089f.html"
   },
   {
    "id": "d90d73473f8a",
@@ -1431,124 +1471,24 @@
    "url": "story/a6e8cbd7c6ce.html"
   },
   {
-   "id": "a0af4d166778",
-   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-   "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 16:15 UTC",
-   "sources": "The Record",
-   "url": "story/a0af4d166778.html"
-  },
-  {
-   "id": "9b96157153da",
-   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 16:04 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/9b96157153da.html"
-  },
-  {
-   "id": "83a90eff1cba",
-   "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-   "summary": "RSA cracked! The internet broken! The end of days! Even Elon Musk was spreading the rumours over the Thanksgiving weekend. The truth turned out to be a lot stranger. The…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "03 Dec 2026, 15:36 UTC",
-   "sources": "Graham Cluley",
-   "url": "story/83a90eff1cba.html"
-  },
-  {
-   "id": "dbeb687fabb4",
-   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on…",
+   "id": "fb97b99f1785",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "03 Dec 2026, 15:15 UTC",
-   "sources": "The Record",
-   "url": "story/dbeb687fabb4.html"
-  },
-  {
-   "id": "47ce23f970db",
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 15:01 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/47ce23f970db.html"
-  },
-  {
-   "id": "91ce0a264489",
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 14:13 UTC",
-   "sources": "The Hacker News",
-   "url": "story/91ce0a264489.html"
-  },
-  {
-   "id": "384b94efe2a9",
-   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-   "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "03 Dec 2026, 12:25 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/384b94efe2a9.html"
-  },
-  {
-   "id": "40bad18be2db",
-   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-   "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "03 Dec 2026, 12:23 UTC",
+   "date": "03 Dec 2026, 13:51 UTC",
    "sources": "SecurityWeek",
-   "url": "story/40bad18be2db.html"
+   "url": "story/fb97b99f1785.html"
   },
   {
-   "id": "d2b526013312",
-   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-   "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared…",
+   "id": "f4fccf13d75f",
+   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "03 Dec 2026, 12:13 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/d2b526013312.html"
-  },
-  {
-   "id": "af05e056071f",
-   "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-   "summary": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "03 Dec 2026, 12:07 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/af05e056071f.html"
-  },
-  {
-   "id": "14c4b966b8dc",
-   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-   "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "03 Dec 2026, 10:32 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/14c4b966b8dc.html"
-  },
-  {
-   "id": "b67296f0dd90",
-   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-   "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "03 Dec 2026, 09:29 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/b67296f0dd90.html"
+   "category": "AI Risk Lab",
+   "date": "03 Dec 2026, 09:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/f4fccf13d75f.html"
   },
   {
    "id": "443d24a5841d",
@@ -2011,14 +1951,124 @@
    "url": "story/b9185c6623af.html"
   },
   {
-   "id": "ed56aac972a3",
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their…",
+   "id": "a0af4d166778",
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "28 Nov 2026, 08:08 UTC",
+   "date": "03 Dec 2026, 16:15 UTC",
+   "sources": "The Record",
+   "url": "story/a0af4d166778.html"
+  },
+  {
+   "id": "9b96157153da",
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 16:04 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/9b96157153da.html"
+  },
+  {
+   "id": "83a90eff1cba",
+   "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
+   "summary": "RSA cracked! The internet broken! The end of days! Even Elon Musk was spreading the rumours over the Thanksgiving weekend. The truth turned out to be a lot stranger. The…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "03 Dec 2026, 15:36 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/83a90eff1cba.html"
+  },
+  {
+   "id": "dbeb687fabb4",
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "03 Dec 2026, 15:15 UTC",
+   "sources": "The Record",
+   "url": "story/dbeb687fabb4.html"
+  },
+  {
+   "id": "47ce23f970db",
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 15:01 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/47ce23f970db.html"
+  },
+  {
+   "id": "91ce0a264489",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 14:13 UTC",
    "sources": "The Hacker News",
-   "url": "story/ed56aac972a3.html"
+   "url": "story/91ce0a264489.html"
+  },
+  {
+   "id": "384b94efe2a9",
+   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+   "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "03 Dec 2026, 12:25 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/384b94efe2a9.html"
+  },
+  {
+   "id": "40bad18be2db",
+   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "03 Dec 2026, 12:23 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/40bad18be2db.html"
+  },
+  {
+   "id": "d2b526013312",
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "03 Dec 2026, 12:13 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/d2b526013312.html"
+  },
+  {
+   "id": "af05e056071f",
+   "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+   "summary": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "03 Dec 2026, 12:07 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/af05e056071f.html"
+  },
+  {
+   "id": "14c4b966b8dc",
+   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "03 Dec 2026, 10:32 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/14c4b966b8dc.html"
+  },
+  {
+   "id": "b67296f0dd90",
+   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "03 Dec 2026, 09:29 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/b67296f0dd90.html"
   },
   {
    "id": "7713251e8a62",
