@@ -80,6 +80,27 @@
    "instructions_checked": true
   },
   {
+   "id": "91bd585cf664",
+   "source": "windows-blog",
+   "source_name": "Windows Experience Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Post-quantum certificate changes coming to Microsoft Edge",
+   "link": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+   "published": "2026-12-05T00:00:16+00:00",
+   "summary": "Recent developments, including the U.S. National Security Agency’s December 2 advisory, make it clear that moving the web to post-quantum cryptography (PQC) has become more urgent. To protect our customers and their data, we’re accelerating the PQC timeline for Microsoft Edge. By March 15, 2027, Edge plans to stop…",
+   "image": "https://winblogs.thesourcemediaassets.com/sites/33/2020/09/Edge-Hero-scaled.jpg",
+   "cves": [],
+   "first_seen": "2026-12-05T07:29:51.860688+00:00",
+   "image_checked": true,
+   "instructions": [
+    "National Security Agency’s December 2 advisory , make it clear that moving the web to post-quantum cryptography (PQC) has become more urgent.",
+    "We recommend sites choose a CA that complies with CNSA 1.0 .",
+    "Site owners should check the key of CA certificates in your site’s chain, including the root."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "3a25fd3e1840",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -211,9 +232,12 @@
    "link": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
    "published": "2026-12-03T15:36:31+00:00",
    "summary": "RSA cracked! The internet broken! The end of days! Even Elon Musk was spreading the rumours over the Thanksgiving weekend. The truth turned out to be a lot stranger. The attack would need a quantum computer so big there may not be enough matter in the universe to build it. Paul Ducklin gets up on his soapbox about…",
-   "image": null,
+   "image": "https://grahamcluley.com/wp-content/uploads/2026/12/soapbox-cirg-730.webp",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "74203c763715",
@@ -295,7 +319,10 @@
    "cves": [
     "CVE-2026-118743"
    ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "bce1be2fa930",
@@ -311,7 +338,10 @@
    "cves": [
     "CVE-2026-133300"
    ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "87935144672a",
@@ -327,7 +357,10 @@
    "cves": [
     "CVE-2026-139934"
    ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "3438de468092",
@@ -343,7 +376,10 @@
    "cves": [
     "CVE-2026-69515"
    ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "a29be9aba18e",
@@ -569,7 +605,12 @@
    "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "The stealer is designed to run once, either via GitHub Actions or during npm install using a postinstall hook, and is capable of stealing a repository's secrets and cloud credentials for the attacker.",
+    "Create an npm postinstall hook in package.json that runs it on npm install."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6b07480ef2f1",
@@ -644,6 +685,49 @@
    "instructions_checked": true
   },
   {
+   "id": "a1ce6eda0fee",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published": "2026-12-05T05:51:09+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+   "cves": [
+    "CVE-2026-80325"
+   ],
+   "first_seen": "2026-12-05T07:29:51.860688+00:00",
+   "instructions": [
+    "\"An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance,\" Microsoft said in an advisory released this week.",
+    "Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities ( KEV ) catalog, giving federal agencies time till December 7, 2026, to patch them.",
+    "\"For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM,\" it added."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "bf5b1116b5d1",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "published": "2026-12-05T05:55:22+00:00",
+   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+   "cves": [],
+   "first_seen": "2026-12-05T07:29:51.860688+00:00",
+   "instructions": [
+    "Every website is assessed to be a clone of the legitimate support page, incorporating two extra buttons that offer the ability to download or install a program named \"Smart Scan.\" Regardless of the button clicked, both actions lead to the download of an APK file containing the Android version of the spyware.",
+    "In at least one case, the phishing pages come with instructions that guide the victim to turn off Google Play Protect , an always-on security system built into Android that scans the device for harmful apps, enables the option to install apps from unknown sources, and ultimately grants it accessibility permissions.",
+    "The Android version of UltraMob employs a dropper (\"com.smart.scan.installer\") that's used to install the main payload (\"com.smart.scan\"), as well as update it.",
+    "\"The dropper-installation technique circumvents Google's Restricted Settings , which block sideloaded apps from obtaining Accessibility privileges.\""
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "bfc8b50758ad",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -678,7 +762,14 @@
    "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "Until updates land, the advisory recommends restricting online services with firewalls and network segmentation so that only trusted systems can reach them, and using a VPN with strong authentication for remote access.",
+    "The security advisory splits the affected products into two groups.",
+    "Four sit in the same advisory as the critical flaw, score between 4.3 and 7.1, and all need an authenticated account.",
+    "Four more affect CODESYS Visualization versions before 4.11.0.0, and were fixed in that release last week, per a separate visualization advisory ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1390fd428f67",
@@ -751,7 +842,9 @@
    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "8448104dc2b8",
@@ -1030,7 +1123,9 @@
    "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "3a51881186ac",
@@ -1527,9 +1622,12 @@
    "link": "https://therecord.media/france-cyberattack-bred-breach",
    "published": "2026-12-03T16:15:00+00:00",
    "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/BRED_France_69208d5ec9.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "b4ac4b641270",
@@ -1742,9 +1840,15 @@
    "link": "https://therecord.media/uk-cryptography-cyber-encryption",
    "published": "2026-12-03T15:15:00+00:00",
    "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/computer_chip_cbfae71fa7.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [
+    "He said he did not expect criminals to be able to exploit the threat, which would remain “the domain of national security,” and that generally members of the public “should not worry about their bank account security.”",
+    "Whitehouse said the discovery should put an end to any suggestion that those deadlines were optional, saying arguments that quantum computers capable of breaking encryption “may never turn up” weren’t an appropriate defense."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "ae177087e503",
@@ -2166,7 +2270,14 @@
    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "Huntress recommends that impacted organizations delete the rogue devices from Entra ID, revoke the user’s sessions, and reset their credentials.",
+    "If the rogue devices aren’t removed, the attacker’s Primary Refresh Token can survive a password reset, so device removal should be the first remediation step.",
+    "Users should enter device codes only when they started the sign-in process themselves or know that it was initiated by a trusted party.",
+    "Microsoft recommends blocking device-code authentication through Entra Conditional Access wherever it isn’t needed."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "b685aab28bc3",
@@ -2473,7 +2584,9 @@
    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "f7c4262e9548",
@@ -2527,7 +2640,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
    "published": "2026-12-04T09:44:22+00:00",
    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Meta-headpic.jpg",
    "cves": [],
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
    "instructions": [
@@ -2536,7 +2649,8 @@
     "Microsoft rolls out Entra ID MFA checks to block automated fraud",
     "CISA orders federal agencies to patch HFS servers by Thursday"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "00939d404eda",
@@ -2817,14 +2931,15 @@
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
    "published": "2026-12-04T08:38:40+00:00",
    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths-store.jpg",
    "cves": [],
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
    "instructions": [
     "Microsoft rolls out Entra ID MFA checks to block automated fraud",
     "CISA orders federal agencies to patch HFS servers by Thursday"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f39a9aa894ea",
@@ -3444,7 +3559,14 @@
    "summary": "Security teams need to turn findings into decisions they can defend: establish what happened across an attack, determine which vulnerabilities require immediate protection, and apply appropriate controls as AI agents interact with devices, data, and tools. Doing that work requires more than visibility. It requires…",
    "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/a-microsoft-defender-workflow-editor-screenshot-sh.webp",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "Security teams need to turn findings into decisions they can defend: establish what happened across an attack, determine which vulnerabilities require immediate protection, and apply appropriate controls as AI agents interact with devices, data, and tools.",
+    "Its report can bring together a timeline, observed scope and impact, investigation status, classification, and recommended response actions so analysts can decide what to do next.",
+    "Where it finds a gap, the agent proposes a KQL-based detection and a Detection Coverage Report explaining the query and recommended analyst actions.",
+    "Detection engineers can review the results, then open the recommendation in the custom detection wizard with key fields prefilled before deciding whether to save and activate it."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "b9185c6623af",
@@ -3915,11 +4037,12 @@
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
    "published": "2026-12-04T08:54:17+00:00",
    "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/10/F5-Vulnerability.jpg",
    "cves": [],
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bc8757e404d2",
@@ -3934,7 +4057,11 @@
    "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Foxconn.jpeg",
    "cves": [],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true
+   "image_checked": true,
+   "instructions": [
+    "SecurityWeek has reached out to Foxconn for more details and will update this article if the company responds."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9b96157153da",
@@ -3946,9 +4073,15 @@
    "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
    "published": "2026-12-03T16:04:12+00:00",
    "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/China-Chinese-hacker.jpg",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+    "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "fb97b99f1785",
@@ -3962,7 +4095,14 @@
    "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00"
+   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "instructions": [
+    "A joint statement signed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle endorses the government’s recommendations.",
+    "The NSA’s advisory outlines immediate measures to protect national security systems, including identifying systems that use vulnerable algorithms, enabling PQC through software and firmware updates, and addressing risks associated with legacy systems.",
+    "The UK’s National Cyber Security Centre (NCSC) issued its own advisory on Wednesday, reaffirming its existing PQC migration plan, which calls for the completion of the highest-priority work by 2031.",
+    "Cryptography engineer Filippo Valsorda believes the NSA’s advisory hints at a new, non-quantum attack against the most widely used elliptic curve cryptography, but sees no indication that existing PQC standards are affected."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1df0688043f6",

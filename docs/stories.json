@@ -1,14 +1,14 @@
 {
  "stories": [
   {
-   "id": "e5bffe57f495",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity…",
+   "id": "a1ce6eda0fee",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "04 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories, Microsoft Security Response Center",
-   "url": "story/e5bffe57f495.html"
+   "date": "05 Dec 2026, 05:51 UTC",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories, Microsoft Security Response Center",
+   "url": "story/a1ce6eda0fee.html"
   },
   {
    "id": "00eb51171ea8",
@@ -17,7 +17,7 @@
    "priority": "Critical",
    "category": "Patch Radar",
    "date": "04 Dec 2026, 04:19 UTC",
-   "sources": "The Hacker News",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories",
    "url": "story/00eb51171ea8.html"
   },
   {
@@ -29,6 +29,16 @@
    "date": "04 Dec 2026, 10:50 UTC",
    "sources": "BleepingComputer",
    "url": "story/05b2285dfdce.html"
+  },
+  {
+   "id": "a514f13b09a4",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "01 Dec 2026, 05:10 UTC",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories",
+   "url": "story/a514f13b09a4.html"
   },
   {
    "id": "53cd409a3d55",
@@ -74,31 +84,11 @@
    "id": "f826bc33c8c8",
    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to…",
-   "priority": "High",
+   "priority": "Standard",
    "category": "Attacks & Breaches",
    "date": "04 Dec 2026, 07:08 UTC",
    "sources": "The Hacker News",
    "url": "story/f826bc33c8c8.html"
-  },
-  {
-   "id": "a54ecd4c99e8",
-   "title": "Autodesk Desktop Connector Sync-Probleme nach Windows 11 Nov. 2026-Update",
-   "summary": "Nach der Installation des Windows-Sicherheitsupdates vom November 2026 (KB5132061) oder des Hotpatch-Updates vom November 2026 (KB5132043) kann es auf Rechnern mit…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "04 Dec 2026, 06:18 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/a54ecd4c99e8.html"
-  },
-  {
-   "id": "c7c62d4ce62d",
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "04 Dec 2026, 01:08 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/c7c62d4ce62d.html"
   },
   {
    "id": "db4a1e9cabb2",
@@ -161,14 +151,14 @@
    "url": "story/ce6b0e4dd120.html"
   },
   {
-   "id": "a514f13b09a4",
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "01 Dec 2026, 05:10 UTC",
-   "sources": "The Hacker News",
-   "url": "story/a514f13b09a4.html"
+   "id": "91bd585cf664",
+   "title": "Post-quantum certificate changes coming to Microsoft Edge",
+   "summary": "Recent developments, including the U.S. National Security Agency’s December 2 advisory, make it clear that moving the web to post-quantum cryptography (PQC) has become…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "05 Dec 2026, 00:00 UTC",
+   "sources": "Windows Experience Blog",
+   "url": "story/91bd585cf664.html"
   },
   {
    "id": "524e2ebfc037",
@@ -229,6 +219,26 @@
    "date": "04 Dec 2026, 08:38 UTC",
    "sources": "BleepingComputer",
    "url": "story/e4c28b463b9e.html"
+  },
+  {
+   "id": "a54ecd4c99e8",
+   "title": "Autodesk Desktop Connector Sync-Probleme nach Windows 11 Nov. 2026-Update",
+   "summary": "Nach der Installation des Windows-Sicherheitsupdates vom November 2026 (KB5132061) oder des Hotpatch-Updates vom November 2026 (KB5132043) kann es auf Rechnern mit…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "04 Dec 2026, 06:18 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/a54ecd4c99e8.html"
+  },
+  {
+   "id": "c7c62d4ce62d",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "04 Dec 2026, 01:08 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/c7c62d4ce62d.html"
   },
   {
    "id": "13f39e10910a",
@@ -601,26 +611,6 @@
    "url": "story/1d57e0dd38fe.html"
   },
   {
-   "id": "363403d277e8",
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers.",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "03 Dec 2026, 07:25 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/363403d277e8.html"
-  },
-  {
-   "id": "63a9d84153c9",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "summary": "As of November 9, 2026, Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir and DesktopOK, applications developed by…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 02:34 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/63a9d84153c9.html"
-  },
-  {
    "id": "a496ac4bfbd0",
    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
    "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP…",
@@ -761,6 +751,16 @@
    "url": "story/8ca8ad8d1113.html"
   },
   {
+   "id": "bf5b1116b5d1",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "05 Dec 2026, 05:55 UTC",
+   "sources": "The Hacker News",
+   "url": "story/bf5b1116b5d1.html"
+  },
+  {
    "id": "dbcdb3b97cf4",
    "title": "IONOS – 1&1-Phishing nach Ausfall?",
    "summary": "Derzeit kämpft IONOS ja mit den Folgen eines Cyberangriffs und es gab die Tage davor Störungen. Schlägt auch auf andere Brands von 1&1 durch (Leser haben mich über…",
@@ -881,16 +881,6 @@
    "url": "story/f1026d54089f.html"
   },
   {
-   "id": "d90d73473f8a",
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "04 Dec 2026, 07:26 UTC",
-   "sources": "The Hacker News",
-   "url": "story/d90d73473f8a.html"
-  },
-  {
    "id": "fd6efd20b3ef",
    "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
    "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to…",
@@ -941,14 +931,24 @@
    "url": "story/f4fccf13d75f.html"
   },
   {
-   "id": "443d24a5841d",
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum…",
+   "id": "363403d277e8",
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "03 Dec 2026, 07:03 UTC",
-   "sources": "The Hacker News",
-   "url": "story/443d24a5841d.html"
+   "category": "Microsoft",
+   "date": "03 Dec 2026, 07:25 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/363403d277e8.html"
+  },
+  {
+   "id": "63a9d84153c9",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "summary": "As of November 9, 2026, Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir and DesktopOK, applications developed by…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 02:34 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/63a9d84153c9.html"
   },
   {
    "id": "c9e38d710c48",
@@ -1341,6 +1341,16 @@
    "url": "story/2607e0272e79.html"
   },
   {
+   "id": "d90d73473f8a",
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "04 Dec 2026, 07:26 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d90d73473f8a.html"
+  },
+  {
    "id": "c304995626e0",
    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
    "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to…",
@@ -1541,24 +1551,14 @@
    "url": "story/b67296f0dd90.html"
   },
   {
-   "id": "7713251e8a62",
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy…",
+   "id": "443d24a5841d",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 05:44 UTC",
+   "category": "AI Risk Lab",
+   "date": "03 Dec 2026, 07:03 UTC",
    "sources": "The Hacker News",
-   "url": "story/7713251e8a62.html"
-  },
-  {
-   "id": "74203c763715",
-   "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee",
-   "summary": "You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "03 Dec 2026, 00:15 UTC",
-   "sources": "Graham Cluley",
-   "url": "story/74203c763715.html"
+   "url": "story/443d24a5841d.html"
   },
   {
    "id": "6ac03b793036",
@@ -2019,6 +2019,26 @@
    "date": "28 Nov 2026, 08:08 UTC",
    "sources": "The Hacker News",
    "url": "story/ed56aac972a3.html"
+  },
+  {
+   "id": "7713251e8a62",
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 05:44 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7713251e8a62.html"
+  },
+  {
+   "id": "74203c763715",
+   "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee",
+   "summary": "You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "03 Dec 2026, 00:15 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/74203c763715.html"
   },
   {
    "id": "8a8baed46bfa",
