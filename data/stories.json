@@ -333,6 +333,25 @@
    "instructions_checked": true
   },
   {
+   "id": "d730fe40f336",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+   "published": "2026-12-06T09:18:01+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2021-24112"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "da79188e3b11",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -352,6 +371,24 @@
    "instructions_checked": true
   },
   {
+   "id": "ca429aa527bf",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
+   "published": "2026-12-05T09:14:29+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2023-1531"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "e0c9cfcb2ef3",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -367,6 +404,116 @@
    ],
    "first_seen": "2026-12-01T11:58:14.493949+00:00",
    "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "4b6f1cc6802d",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+   "published": "2026-12-06T09:07:57+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2023-50387"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "86c02e90f015",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+   "published": "2026-12-06T09:10:05+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-21626"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "2e22adc27b6f",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+   "published": "2026-12-06T09:10:11+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-21907"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "e8d4641eb7cb",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+   "published": "2026-12-06T09:14:37+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-4058"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "92035e94244c",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+   "published": "2026-12-06T09:14:56+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-4558"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "c7433b924f3c",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
+   "published": "2026-12-05T09:17:09+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-7533"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -409,6 +556,42 @@
    "instructions_checked": true
   },
   {
+   "id": "c84faf9461ad",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
+   "published": "2026-12-06T09:07:01+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "3151827705a8",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
+   "published": "2026-12-02T16:00:00+00:00",
+   "summary": "Updated FAQ information. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-112732"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "db4a1e9cabb2",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -423,6 +606,25 @@
     "CVE-2026-118743"
    ],
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "8465c2945558",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium: CVE-2026-1220 Race in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+   "published": "2026-12-06T09:11:29+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-1220"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -466,6 +668,24 @@
    "instructions_checked": true
   },
   {
+   "id": "5e0071a48d98",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+   "published": "2026-12-06T09:06:57+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-21413"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "3438de468092",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -485,6 +705,44 @@
    "instructions_checked": true
   },
   {
+   "id": "de87e99040e6",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-87489: Memory corruption in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
+   "published": "2026-12-06T09:27:37+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87489"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "a31b79768783",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-87536: Use after free in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
+   "published": "2026-12-06T09:27:43+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87536"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "a29be9aba18e",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -499,6 +757,120 @@
     "CVE-2026-87564"
    ],
    "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "ef87039b45b7",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-87587: Use after free in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
+   "published": "2026-12-06T09:27:49+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87587"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "5a71fcf8b476",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-87601: Race condition in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
+   "published": "2026-12-06T09:27:55+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87601"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "78a450841f45",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-87612: Type confusion in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
+   "published": "2026-12-06T09:28:00+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87612"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "f2398aeee8de",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-87625: Use after free in V8",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
+   "published": "2026-12-06T09:28:06+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87625"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "f41dd1b49345",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-91728: Integer overflow",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
+   "published": "2026-12-06T09:31:54+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-91728"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "3eb6d8c75753",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "Chromium CVE-2026-91745: Use after free",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
+   "published": "2026-12-06T09:32:02+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2026-91745"
+   ],
+   "first_seen": "2026-12-06T13:16:32.272258+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -4575,27 +4947,6 @@
    "first_seen": "2026-12-01T11:58:14.493949+00:00",
    "image_checked": true,
    "instructions": [
-    "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "8ca8ad8d1113",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-   "published": "2026-11-29T08:30:58+00:00",
-   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
-   "cves": [],
-   "first_seen": "2026-11-29T10:45:52.533334+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The Pentagon’s Cyber Defense Command has mitigated the threat to the Air Force’s Cloud One platform and improved the military’s cybersecurity, the person said.",
-    "Trump Administration Moves to Block China From Indirect Access to American AI Technology",
     "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting"
    ],
    "instructions_checked": true
