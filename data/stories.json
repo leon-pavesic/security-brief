@@ -304,6 +304,29 @@
    "instructions_checked": true
   },
   {
+   "id": "0298565ceda7",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Warnung vor Angriffen auf Exchange Server 0-Day-Schwachstelle CVE-2026-145693",
+   "link": "https://borncity.com/blog/2026/12/07/warnung-vor-angriffen-auf-exchange-server-0-day-schwachstelle-cve-2026-145693/",
+   "published": "2026-12-07T08:03:03+00:00",
+   "summary": "In Exchange Server SE gibt es eine 0-Day-Spoofing-Schwachstelle CVE-2026-145693, die bisher ungepatcht ist. Nun gibt es ganz konkret Angriffe über Outlook for Web (OWA) auf diese Schwachstelle, bei der Informationen über E-Mail-Konten abgerufen werden können. Das Thema ist mir gerade … Weiterlesen → Quelle",
+   "image": null,
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "instructions": [
+    "If you see version 1.0.23, the mitigation should apply on servers.",
+    "Dezember 2026 um 11:20 Uhr Jetzt gibt es ein Kommentar von MS dazu (im Blog): The delay in applying mitigation could be because the mitigation XML file is still being deployed across our servers Please check following: Open this URL https://officeclient.microsoft.com/getexchangemitigations from the Exchange server.",
+    "Dezember 2026 um 10:48 Uhr Leider funktionieren die Mitigations seitens Microsoft bei uns nicht wie gewünscht. Über den EM Service kommt kein Update samt Mitigation und auch das EOMT Script erzeugt keine Änderung.",
+    "Dezember 2026 um 10:48 Uhr Das aktuelle \"Exchange on-premises Mitigation Tool\" (EOMT) ist buggy und spielt auf Servern mit aktuellem PatchStand die Mitigation (eine RewriteRule) nicht neu ein."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "83a90eff1cba",
    "source": "grahamcluley",
    "source_name": "Graham Cluley",
@@ -395,6 +418,25 @@
    "instructions_checked": true
   },
   {
+   "id": "cc12e364cce8",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464",
+   "published": "2026-12-07T09:14:23+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2023-0464"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "ca429aa527bf",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -428,6 +470,25 @@
     "CVE-2023-35373"
    ],
    "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "6ad3309e026e",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
+   "published": "2026-12-07T09:15:08+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2023-44487"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -488,6 +549,44 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "62edbeeada79",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
+   "published": "2026-12-07T09:19:43+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-38517"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "fcdc399563d4",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
+   "published": "2026-12-07T09:19:52+00:00",
+   "summary": "Information published.",
+   "image": null,
+   "cves": [
+    "CVE-2024-39684"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "e8d4641eb7cb",
@@ -908,45 +1007,6 @@
    "instructions_checked": true
   },
   {
-   "id": "53c93a9854fb",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "published": "2026-11-30T08:51:11+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
-   "cves": [],
-   "first_seen": "2026-11-30T10:05:14.976741+00:00",
-   "instructions": [
-    "Take steps to evade detection by hiding the app icon, resist efforts to uninstall the app, and issue a \"destroy\" command from the command-and-control (C2) panel to cover up the tracks"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "3d5994da4325",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "published": "2026-11-30T05:46:07+00:00",
-   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
-   "cves": [
-    "CVE-2026-124286"
-   ],
-   "first_seen": "2026-11-30T10:05:14.976741+00:00",
-   "instructions": [
-    "\"As a last resort, a client that must use TLS 1.2 and cannot yet take the fix can offer only static RSA key transport suites, which have no ServerKeyExchange and so are not subject to the unsigned-SKX bypass,\" Erlang said.",
-    "It's essential that users move to a patched release, or restrict the client to TLS 1.3."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "b831fe007cf6",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -964,27 +1024,6 @@
     "The management plugin includes a proxy that forwards token requests from the login flow to the identity provider, as detailed in the project's security advisory .",
     "The fixed release was shipped on November 16, 11 days before the advisory went public, per the project's release information .",
     "Operators who cannot upgrade yet have two interim options from the advisory: remove the management.oauth_client_secret setting, or place authentication in front of the management port."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "1a7aa26c3e91",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "published": "2026-11-30T10:43:14+00:00",
-   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg",
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an advisory last week.",
-    "A review of production telemetry and 29,100 gems published between October 5 and November 4 found \"no direct evidence of exploitation,\" the advisory says.",
-    "The advisory does not say which memory corruption bug the chain used.",
-    "On the hosted service, schema validation now rejects regexp-tagged gemspec fields with an HTTP 422 error, according to the registry's security advisory ."
    ],
    "instructions_checked": true
   },
@@ -1046,26 +1085,6 @@
    "instructions": [
     "CertiK recommends that organizations audit models in the exact environment where they will run to avoid such discrepancies.",
     "It's advised to run behavioral audits on the deployment stack, test agents together with their serving adapter and tool permissions, check generated tool requests against the client's execution log, and repeat these checks whenever the inference stack changes."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "f4a18e057393",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "published": "2026-11-30T12:04:14+00:00",
-   "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg",
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "\"Users should therefore be vigilant of forks that appear elsewhere and question their safety and reliability.\"",
-    "The resulting behaviors vary by campaign and should not be treated as a single fixed playbook.\"",
-    "The company said commercial versions of both ARTEX Pro and CyberStrikeAI Pro will be made available to verified enterprises via RedAgents.ai, its multi-AI-agent penetration testing platform, adding it \"reserves the right to immediately revoke access in the event of misuse.\""
    ],
    "instructions_checked": true
   },
@@ -1164,6 +1183,27 @@
     "Both the company and the group say the migration to post-quantum cryptography should continue.",
     "CIRG's recommendations are aimed at teams already making the switch:",
     "Standardize more public-key systems with diverse designs, a recommendation aimed at NIST and other bodies, even at some cost in efficiency."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a8d91b3007ea",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "published": "2026-12-07T05:42:14+00:00",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+   "cves": [
+    "CVE-2026-129817"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "instructions": [
+    "Users are recommended to restrict publicly accessible instances to trusted users, audit API logs for signs of suspicious activity, and consider moving to an alternative like Kubeflow, MLflow, Ray, or KServe.",
+    "Because the project has been fully retired and moved to the Apache Attic as of July 2024, there are no plans to release a patch to address the vulnerability."
    ],
    "instructions_checked": true
   },
@@ -1776,6 +1816,29 @@
    "instructions_checked": true
   },
   {
+   "id": "21cec637880a",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "published": "2026-12-07T06:16:21+00:00",
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "instructions": [
+    "The protection is the same mitigation the company used for CVE-2026-42897, a similar webmail flaw from May, and servers that still have it in place are already protected, according to its security advisory .",
+    "The July update guidance also described how to block the mitigation from being re-applied, and a blocked mitigation does not come back on its own.",
+    "Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked",
+    "On servers running the June 2026 update or later, the Exchange Emergency Mitigation (EM) Service applies the protection automatically."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "73a48b4594df",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1890,6 +1953,25 @@
     "Whether you validate the mitigation or have no mitigation at all.",
     "Mitigation lowers the risk in the days you control, remediation removes the weakness later, and validation tells you whether the mitigation is working.",
     "Mitigation reduces your risk, which means the weakness is still present."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a4330164b881",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "published": "2026-12-07T08:28:10+00:00",
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "instructions": [
+    "Persistence on the host is accomplished by means of a scheduled task that masquerades as Google and Microsoft update services (e.g., GoogleReport, MicrosoftEdgeUpdateTask, GoogleUpdateTask, and GoogleErrorReport).",
+    "\"Against network devices, the operators abused Cisco Smart Install."
    ],
    "instructions_checked": true
   },
@@ -2926,6 +3008,30 @@
    "instructions_checked": true
   },
   {
+   "id": "e7d777eff5f3",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "published": "2026-12-07T09:34:17+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Although the vulnerability has already been remediated, Azure customers are advised to rotate credentials that may have been exposed in attacks.",
+    "Over the weekend, Microsoft also released a mitigation for an Exchange Server zero-day (CVE-2026-145693) exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
+    "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
+    "CISA's warning comes after Microsoft notified customers in late November that it had mitigated an APIM security vulnerability exploited to steal secrets from Developer, Basic, Standard, and Premium tiers of Azure API Management (APIM) Classic instances."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "29001f8b8f49",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2945,22 +3051,6 @@
     "In a November FLASH advisory , the FBI also warned that threat actors have been using the ARTEX AI-powered penetration testing framework in cyberattacks against organizations worldwide.",
     "Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued.\""
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "8447ac01055b",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Com group leader gets 14.5 years for blackmailing young girls",
-   "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-   "published": "2026-11-30T11:24:10+00:00",
-   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3115,26 +3205,6 @@
     "Update 12/3/26: Added a statement from DoorDash and clarified the timeline of the attacks.",
     "Microsoft rolls out Entra ID MFA checks to block automated fraud",
     "CISA orders federal agencies to patch HFS servers by Thursday"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "5d885b0f565e",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "published": "2026-11-30T08:53:56+00:00",
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/easyDNS-headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-11-30T10:05:14.976741+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Customers who use easyMail are advised to change their passwords to avoid compromise if the attackers successfully crack their mailbox password hashes.",
-    "easyDNS is now forcing password resets on the next login to the control panel for all customers and warned them to rotate AWS keys stored in the control panel immediately, but said that the attackers didn't steal credit card numbers, easyDNS account passwords, or easyDNS REST API keys."
    ],
    "instructions_checked": true
   },
@@ -3531,6 +3601,28 @@
    "image_checked": true
   },
   {
+   "id": "db9c48056cd7",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "published": "2026-12-07T08:30:41+00:00",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/0_Microsoft_Exchange_Server.jpg",
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Admins who can't use EEMS or have servers in air-gapped environments can also mitigate CVE-2026-145693 by downloading the latest Exchange on-premises Mitigation Tool (EOMT) version and applying the mitigation by running the script via an elevated Exchange Management Shell (EMS) with one of the following commands:",
+    "Microsoft introduced it in September 2021 to provide automated protection for on-premises Exchange servers by applying interim mitigations for high-risk (and likely actively exploited) vulnerabilities.",
+    "However, applying the CVE-2026-145693 mitigation measures will cause issues, including:",
+    "As a workaround, users are advised to send images as email attachments or use the Outlook Desktop client."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "8483b137831a",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3584,6 +3676,23 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "615ac2f8fed8",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "published": "2026-12-07T11:18:27+00:00",
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/nrg--energy-headpic.jpg",
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "a2bf04cb1348",
@@ -3684,22 +3793,6 @@
     "\"We have mitigated the suspicious activity and are continuing to monitor.",
     "BleepingComputer contacted Principal with additional questions and will update the article if we receive a response."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a16c980f9535",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-   "published": "2026-11-30T10:10:14+00:00",
-   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3883,49 +3976,6 @@
    "first_seen": "2026-12-04T08:16:18.374209+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "abe2cb94c351",
-   "source": "cisa",
-   "source_name": "CISA Cybersecurity Advisories",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "published": "2026-11-30T12:00:00+00:00",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure…",
-   "image": null,
-   "cves": [
-    "CVE-2026-125160",
-    "CVE-2026-61500"
-   ],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "cf153f4c073b",
-   "source": "cisa",
-   "source_name": "CISA Cybersecurity Advisories",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "published": "2026-11-30T12:00:00+00:00",
-   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that…",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach.",
-    "Apply security updates promptly and prioritize the highest-risk vulnerabilities.",
-    "CISA urges network defenders to review the following resources and apply necessary updates:",
-    "Canadian Centre for Cyber Security (Cyber Centre) Cybersecurity Advisory: Cyber threat actors increasingly use automated and ai-enabled tools in cyber attacks"
-   ],
    "instructions_checked": true
   },
   {
@@ -4549,27 +4599,6 @@
    "instructions_checked": true
   },
   {
-   "id": "b9185c6623af",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "Reclaiming AI for the Public Good",
-   "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-   "published": "2026-11-30T12:03:29+00:00",
-   "summary": "This essay originally appeared as part of a round table discussion in The MIT Press. How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It…",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "If we would reclaim AI for the public good, we must first reclaim man for himself.",
-    "We must chain technology to the chariot of the soul and forbid it to run wild in the circus of greed.",
-    "For centuries, people have employed advisers in the hope of hearing something they did not already know.",
-    "For instance, politicians could enforce anti-trust legislation if they wanted."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "979b01f6c50a",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -4684,6 +4713,23 @@
     "The NSA wants you to move to PQC i n such a rush that it’s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it’s the most widely available solution.",
     "If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "6200219baf10",
+   "source": "schneier",
+   "source_name": "Schneier on Security",
+   "official": false,
+   "source_type": "news",
+   "title": "Privacy Violations in LLMs",
+   "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+   "published": "2026-12-07T12:03:20+00:00",
+   "summary": "Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July…",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -4889,25 +4935,6 @@
    "instructions_checked": true
   },
   {
-   "id": "4fbf34829f36",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Boston Scientific Data Breach Exposes 177,000 People",
-   "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-   "published": "2026-11-30T10:02:45+00:00",
-   "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-    "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "9926459b9adc",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4968,6 +4995,30 @@
    "instructions_checked": true
   },
   {
+   "id": "20a6c5ae21f5",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "published": "2026-12-07T11:03:36+00:00",
+   "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [
+    "On Friday, CISA added CVE-2026-139934 to KEV , urging federal agencies to apply the recommended mitigations within three days and hunt for potential signs of compromise.",
+    "On December 3, the tech giant published an advisory on CVE-2026-139934, noting that the flaw was patched.",
+    "Customers have been advised to rotate potentially exposed credentials that have not been rotated after the November notices. “For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM.",
+    "Organizations are advised to treat all secrets, tokens, and named values configured in APIM as compromised, rotate them, audit APIM accounts and remove unnecessary ones, disable the old management API, and hunt for potential compromise."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "40bad18be2db",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4986,6 +5037,28 @@
     "We build in deep redundancy so that the aircraft keeps flying safely regardless,” he explains, adding, “A modern security leader must adopt that exact mindset.",
     "A security leader must also have strategic empathy for the business. “If you are viewed merely as the ‘Department of No’, you have failed”.",
     "So, a true leader must possess the moral courage to deliver hard truths to the boardroom and stand absolutely on safety, even when it is financially or operationally inconvenient.” Advice received on the journey On any journey, a traveler is likely to receive advice from mentors who have trod the same path."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "ade8d39d12cc",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-07T10:49:47+00:00",
+   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Organizations are advised to review the KEV catalog and Ping Identity’s customer advisory (requires login), apply the necessary fixes, and perform the recommended configuration update.",
+    "PingIDM versions 7.3.x through 8.1.x are affected. “New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update,” reads an NVD entry.",
+    "CISA added both vulnerabilities to its Known Exploited Vulnerabilities ( KEV ) catalog on Friday, urging federal agencies to patch them within three days, as mandated by BOD 26-04.",
+    "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections"
    ],
    "instructions_checked": true
   },
@@ -5258,6 +5331,27 @@
    "instructions_checked": true
   },
   {
+   "id": "bd7c44a80819",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "published": "2026-12-07T07:48:45+00:00",
+   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "instructions": [
+    "The tech giant recommends using the Exchange Emergency Mitigation (EM) Service on Exchange Server Subscription Edition servers that run the June 2026 or later patches to check that the mitigation is in place.",
+    "The Exchange on-premises Mitigation Tool (EOMT) can be used to manually apply the mitigation, per Microsoft’s instructions.",
+    "Microsoft also warns that the CVE-2026-145693 mitigation causes several operational issues that should be resolved once a permanent fix is released.",
+    "However, the mitigations for CVE-2026-42897 , an Exchange zero-day disclosed in May and patched in June , are good for the new security hole as well."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "2b5083e27f04",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5274,6 +5368,47 @@
    "instructions": [
     "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
     "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d3d95ed5dab4",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "published": "2026-12-07T12:00:38+00:00",
+   "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Mixpanel has reset customer and internal credentials in response to unauthorized activity involving customer accounts.",
+    "In response to the attack, Mixpanel signed out users and reset their credentials, and published instructions for rotating them. “To restore access to our APIs, please create new credentials and update your integrations to use them.",
+    "By December 4, the company had addressed all authentication issues stemming from the credential reset.",
+    "SecurityWeek has emailed Mixpanel for additional information on the incident and will update this article if the company responds."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "32fe12d25744",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "published": "2026-12-07T09:35:00+00:00",
+   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/encryption-cryptography.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "image_checked": true,
+   "instructions": [
+    "In addition, Microsoft plans to remove trust in P-256 root certificates covered by its Trusted Root Program for Windows in February 2027."
    ],
    "instructions_checked": true
   },
@@ -5313,27 +5448,6 @@
    "first_seen": "2026-11-30T23:21:31.715260+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "ca4672140bbb",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-   "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-   "published": "2026-11-30T12:00:00+00:00",
-   "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00",
-   "instructions": [
-    "We have seen hard evidence of this in classified disclosures and defensive advisories,” says Chris Biele, head of operations and partnerships at OpenMatter Network. “The attack model is simple: capture now, store indefinitely, decrypt later when quantum capabilities mature.",
-    "Organizations protecting long-term sensitive data like healthcare records, financial transactions, and classified communications should assume their encrypted traffic is already being stockpiled.” “An adversary who steals data today doesn’t have to decrypt sensitive information for it to have value.",
-    "If a threat is perceived, it must be mitigated before the risk is manifested.",
-    "Potential mitigation has been provided via NIST in the form of post-quantum cryptography migration."
-   ],
    "instructions_checked": true
   },
   {
@@ -5429,41 +5543,6 @@
    "instructions": [
     "The original plans also included a mechanism that would enable the government to scrutinize and potentially block ransom payments before they were made."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "9413ce11cce4",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-   "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-   "published": "2026-11-30T08:22:53+00:00",
-   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg",
-   "cves": [],
-   "first_seen": "2026-11-30T10:05:14.976741+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Trump Administration Moves to Block China From Indirect Access to American AI Technology"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "62acd5eeafea",
-   "source": "troyhunt",
-   "source_name": "Troy Hunt",
-   "official": false,
-   "source_type": "news",
-   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-   "link": "https://www.troyhunt.com/weekly-update-532/",
-   "published": "2026-11-30T04:14:45+00:00",
-   "summary": "It's kinda freaky reading a blog post written about my own emails. It's so familiar, yet so foreign. But I do think Claude did a very impressive job of the readability and many other people have made comments to that effect. What a remarkable year we've had with AI, definitely a lot I didn't see coming for 2026!…",
-   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/maxresdefault--1-.jpg",
-   "cves": [],
-   "first_seen": "2026-11-30T10:05:14.976741+00:00",
-   "instructions": [],
    "instructions_checked": true
   }
  ]
