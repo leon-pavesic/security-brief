@@ -619,7 +619,8 @@
    ],
    "first_seen": "2026-12-06T13:16:32.272258+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "db4a1e9cabb2",
@@ -957,7 +958,14 @@
    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "The flaw is one of seven RabbitMQ server advisories published the same day, listed in the project's security advisory index .",
+    "The management plugin includes a proxy that forwards token requests from the login flow to the identity provider, as detailed in the project's security advisory .",
+    "The fixed release was shipped on November 16, 11 days before the advisory went public, per the project's release information .",
+    "Operators who cannot upgrade yet have two interim options from the advisory: remove the management.oauth_client_secret setting, or place authentication in front of the management port."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1a7aa26c3e91",
@@ -971,7 +979,14 @@
    "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg",
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an advisory last week.",
+    "A review of production telemetry and 29,100 gems published between October 5 and November 4 found \"no direct evidence of exploitation,\" the advisory says.",
+    "The advisory does not say which memory corruption bug the chain used.",
+    "On the hosted service, schema validation now rejects regexp-tagged gemspec fields with an HTTP 422 error, according to the registry's security advisory ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "caa96ee1b481",
@@ -1046,7 +1061,13 @@
    "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg",
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "\"Users should therefore be vigilant of forks that appear elsewhere and question their safety and reliability.\"",
+    "The resulting behaviors vary by campaign and should not be treated as a single fixed playbook.\"",
+    "The company said commercial versions of both ARTEX Pro and CyberStrikeAI Pro will be made available to verified enterprises via RedAgents.ai, its multi-AI-agent penetration testing platform, adding it \"reserves the right to immediately revoke access in the event of misuse.\""
+   ],
+   "instructions_checked": true
   },
   {
    "id": "159ce0fc46d8",
@@ -2131,14 +2152,15 @@
    "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
    "published": "2026-12-01T16:59:00+00:00",
    "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/cisa_logo_red_1daff5a43f.jpg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [
     "The Cybersecurity and Infrastructure Security Agency (CISA) published a brief advisory on agentic offensive frameworks (AOFs) — tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.”",
     "The advisory comes amid a raft of reported cyber incidents impacting dozens of federal departments, state agencies, financial giants and large companies."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9632142edcad",
@@ -2425,7 +2447,9 @@
    "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7fd544ad9b70",
@@ -2570,7 +2594,7 @@
    "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
    "published": "2026-12-01T16:10:33+00:00",
    "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/03/Google.jpg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [
@@ -2578,7 +2602,8 @@
     "\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models,\" Google explained in a blog post.",
     "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5876b16a3c95",
@@ -2719,7 +2744,14 @@
    "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "An agent may reuse the workaround in later sessions, exposing more data or reaching systems it shouldn’t.",
+    "The employee may have seen the token as a practical workaround but didn’t realize that using it with an AI agent could violate company policy.",
+    "And when employees start relying on that approach, the workaround can spread across teams before anyone realizes it has become a serious security risk.",
+    "I’d rotate them.” The agent recognized the risk it had created, but only after the credentials had appeared in its output."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a496ac4bfbd0",
@@ -2753,7 +2785,12 @@
    "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "CloudSEK recommends that companies patch affected systems, rotate exposed credentials, audit cloud identity and AI-platform usage, and check for unauthorized SSH keys.",
+    "Stolen credentials and planted SSH access can remain usable after the flaw is patched, so additional action is required to revoke exposed secrets and remove SSH keys from compromised environments."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "7545287f0d70",
@@ -2785,11 +2822,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
    "published": "2026-12-01T17:50:15+00:00",
    "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9b8de0da4a23",
@@ -2809,6 +2847,27 @@
     "Since reporting the discoveries, both companies have been working closely with the U.S. government, including consulting with officials on what information should be publicly disclosed and when.",
     "On Friday, prominent cryptographer Bruce Schneier revealed in an update to a blog post that a reliable source had informed him that ECC P-256 had been broken.",
     "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "def52dc26a11",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "published": "2026-12-06T21:27:55+00:00",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg",
+   "cves": [],
+   "first_seen": "2026-12-07T02:45:03.847313+00:00",
+   "image_checked": true,
+   "instructions": [
+    "NebuSec recommends that developers of autonomous AI penetration testing frameworks isolate workers in disposable sandboxes and remove sensitive credentials from their execution environments.",
+    "It is also advisable to restrict outbound network connections and to implement mechanisms that stop parallel workers when a threat is detected.",
+    "NebuSec used a backdoored SDK that the agent is led to install."
    ],
    "instructions_checked": true
   },
@@ -2900,7 +2959,9 @@
    "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "13f39e10910a",
@@ -3381,7 +3442,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
    "published": "2026-12-02T11:31:04+00:00",
    "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/Hewlett_Packard_Enterprise_HPE.jpg",
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [
@@ -3390,7 +3451,8 @@
     "\"As of the release date of this advisory, HPE Networking is not aware of any public discussion or exploit code targeting the internally identified vulnerabilities.",
     "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a884b4e4362a",
@@ -3404,7 +3466,11 @@
    "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "Plan members with emergency travel claims are advised to contact Medi-Assist within Canada and the US and Pacific Blue Cross directly if traveling abroad."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "61209818faef",
@@ -3416,13 +3482,14 @@
    "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
    "published": "2026-12-01T14:18:36+00:00",
    "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/Power_lines_towers_sun.jpg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [
     "In total, the KARTE breach affects 570 Japanese companies, according to a November 20 update from PLAID ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "aed2d28d20a6",
@@ -3631,7 +3698,9 @@
    "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "54d68ac6d42f",
@@ -3745,7 +3814,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
    "published": "2026-12-01T15:01:11+00:00",
    "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/posts/2026/11/24/specops-vishing.jpg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [
@@ -3754,7 +3823,8 @@
     "Where possible, enforce these requirements through technical controls rather than relying on agents to follow documented procedures.",
     "This requires both clearly defined security policies and technical controls to enforce them."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "e4c28b463b9e",
@@ -3830,7 +3900,12 @@
     "CVE-2026-125160",
     "CVE-2026-61500"
    ],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "cf153f4c073b",
@@ -3844,7 +3919,14 @@
    "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach.",
+    "Apply security updates promptly and prioritize the highest-risk vulnerabilities.",
+    "CISA urges network defenders to review the following resources and apply necessary updates:",
+    "Canadian Centre for Cyber Security (Cyber Centre) Cybersecurity Advisory: Cyber threat actors increasingly use automated and ai-enabled tools in cyber attacks"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "2d0677088b68",
@@ -3979,7 +4061,8 @@
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "54346e3ca581",
@@ -4477,7 +4560,14 @@
    "summary": "This essay originally appeared as part of a round table discussion in The MIT Press. How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "If we would reclaim AI for the public good, we must first reclaim man for himself.",
+    "We must chain technology to the chariot of the soul and forbid it to run wild in the circus of greed.",
+    "For centuries, people have employed advisers in the hope of hearing something they did not already know.",
+    "For instance, politicians could enforce anti-trust legislation if they wanted."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "979b01f6c50a",
@@ -4571,7 +4661,8 @@
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "384b94efe2a9",
@@ -4809,7 +4900,12 @@
    "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+    "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9926459b9adc",
@@ -4967,7 +5063,7 @@
    "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
    "published": "2026-12-01T13:37:38+00:00",
    "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Underminr-DNS-vulnerability.jpg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [
@@ -4975,7 +5071,8 @@
     "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
     "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "3aae7f73c268",
@@ -5230,7 +5327,14 @@
    "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-11-30T23:21:31.715260+00:00"
+   "first_seen": "2026-11-30T23:21:31.715260+00:00",
+   "instructions": [
+    "We have seen hard evidence of this in classified disclosures and defensive advisories,” says Chris Biele, head of operations and partnerships at OpenMatter Network. “The attack model is simple: capture now, store indefinitely, decrypt later when quantum capabilities mature.",
+    "Organizations protecting long-term sensitive data like healthcare records, financial transactions, and classified communications should assume their encrypted traffic is already being stockpiled.” “An adversary who steals data today doesn’t have to decrypt sensitive information for it to have value.",
+    "If a threat is perceived, it must be mitigated before the risk is manifested.",
+    "Potential mitigation has been provided via NIST in the form of post-quantum cryptography migration."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "29a693f72c66",
@@ -5296,7 +5400,7 @@
    "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
    "published": "2026-12-01T13:27:50+00:00",
    "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/09/AI_Jailbreak-LLM.jpeg",
    "cves": [],
    "first_seen": "2026-12-02T10:43:07.238505+00:00",
    "instructions": [
@@ -5305,7 +5409,8 @@
     "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
     "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "6e430d660a7a",

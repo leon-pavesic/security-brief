@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T21:24:17+00:00",
-  "sources_ok": 18,
+  "generated": "2026-12-07T02:45:03+00:00",
+  "sources_ok": 17,
   "sources_total": 19,
   "sources": [
     {
@@ -78,8 +78,9 @@
     {
       "id": "grahamcluley",
       "name": "Graham Cluley",
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0,
+      "error": "response is not an RSS/Atom feed"
     },
     {
       "id": "darkreading",
@@ -116,10 +117,10 @@
       "id": "borncity",
       "name": "Born's IT and Windows Blog",
       "ok": true,
-      "count": 5
+      "count": 4
     }
   ],
-  "stories": 254,
+  "stories": 255,
   "analysis_articles": 3,
   "critical": 5,
   "high": 1,
