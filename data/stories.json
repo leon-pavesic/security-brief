@@ -340,6 +340,51 @@
    "instructions_checked": true
   },
   {
+   "id": "8ab8178d74e0",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Hat HornetSecurity ATP heute bei jemandem \"angeschlagen\"? (8.12.2026)",
+   "link": "https://borncity.com/blog/2026/12/08/hat-hornetsecurity-atp-heute-bei-jemandem-angeschlagen-8-12-2026/",
+   "published": "2026-12-08T09:07:53+00:00",
+   "summary": "Kurze Frage an die Leserinnen und Leser, die HornetSecurity ATP bei sich einsetzen. Gab es die Nacht oder am frühen Morgen (8.12.2026) Alarme beim Anklicken von Links? Derzeit scheint sich das Problem wieder aufgelöst zu haben. Mir ist die Information … Weiterlesen → Quelle",
+   "image": "https://borncity.com/blog/wp-content/uploads/2025/10/bug05.jpg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Neueste Kommentare KlausSL zu FRITZ!OS 8.51: Scheitert das Update auf FRITZ!Powerline 1260 etc.?",
+    "KlausSL zu FRITZ!OS 8.51: Scheitert das Update auf FRITZ!Powerline 1260 etc.?",
+    "moinmoin zu FRITZ!OS 8.51: Scheitert das Update auf FRITZ!Powerline 1260 etc.?"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a98835efa62b",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Proof of Concept für Active Directory-Schwachstelle CVE-2026-118148",
+   "link": "https://borncity.com/blog/2026/12/08/proof-of-concept-fuer-active-directory-schwachstelle-cve-2026-118148/",
+   "published": "2026-12-08T11:12:37+00:00",
+   "summary": "Zum 10. November 2026 wurde von Microsoft die Active Directory-Schwachstelle CVE-2026-118148 durch Updates für Windows Server geschlossen. Nun ist ein Proof of Concept (PoC) zum Ausnutzen dieser Schwachstelle bekannt geworden. Administratoren, die die November 2026-Updates verzögert haben, müssen sich kümmern. ……",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [
+    "CVE-2026-118148"
+   ],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Ich hatte im Blog-Beitrag Microsoft Security Update Summary (10.",
+    "Für Administratoren bedeutet dies, sicherzustellen, dass alle AD-Teilnehmer gepatcht und auf dem Update-Stand 10.",
+    "Neueste Kommentare KlausSL zu FRITZ!OS 8.51: Scheitert das Update auf FRITZ!Powerline 1260 etc.?",
+    "KlausSL zu FRITZ!OS 8.51: Scheitert das Update auf FRITZ!Powerline 1260 etc.?"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "83a90eff1cba",
    "source": "grahamcluley",
    "source_name": "Graham Cluley",
@@ -412,25 +457,6 @@
    "instructions_checked": true
   },
   {
-   "id": "da79188e3b11",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
-   "published": "2026-12-01T09:06:39+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2022-35737"
-   ],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "cc12e364cce8",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -467,25 +493,6 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
-  },
-  {
-   "id": "e0c9cfcb2ef3",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
-   "published": "2026-12-01T09:12:07+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2023-35373"
-   ],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
   },
   {
    "id": "6ad3309e026e",
@@ -887,25 +894,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a29be9aba18e",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87564: Type confusion in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
-   "published": "2026-12-01T09:30:30+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87564"
-   ],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "ef87039b45b7",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -1020,20 +1008,21 @@
    "instructions_checked": true
   },
   {
-   "id": "ed5681c5ccc0",
+   "id": "6e42c3d280e3",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "published": "2026-12-01T11:33:30+00:00",
-   "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "published": "2026-12-08T11:39:46+00:00",
+   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
    "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
    "instructions": [
-    "MSSPs can use these findings to inform proactive defense strategies and provide customers with more valuable, relevant security recommendations."
+    "Why it matters: Patch releases can give attackers useful clues.",
+    "What to test: Patch exposed software promptly, confirm that the updated version is deployed, and retest the affected functionality."
    ],
    "instructions_checked": true
   },
@@ -1095,26 +1084,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2f015bd83c61",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "published": "2026-12-01T02:29:47+00:00",
-   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [
-    "Both the company and the group say the migration to post-quantum cryptography should continue.",
-    "CIRG's recommendations are aimed at teams already making the switch:",
-    "Standardize more public-key systems with diverse designs, a recommendation aimed at NIST and other bodies, even at some cost in efficiency."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "a8d91b3007ea",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1132,24 +1101,6 @@
    "instructions": [
     "Users are recommended to restrict publicly accessible instances to trusted users, audit API logs for signs of suspicious activity, and consider moving to an alternative like Kubeflow, MLflow, Ray, or KServe.",
     "Because the project has been fully retired and moved to the Apache Attic as of July 2024, there are no plans to release a patch to address the vulnerability."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "2f2c25cf8928",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "published": "2026-12-01T10:23:27+00:00",
-   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [
-    "The documented weaknesses point to specific fixes: isolate the worker that touches targets from the console and the secrets, run it with least privilege and in a throwaway environment, and enforce scope outside the model rather than trusting the agent to stay in bounds."
    ],
    "instructions_checked": true
   },
@@ -1194,6 +1145,22 @@
     "\"For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM,\" it added."
    ],
    "instructions_checked": true
+  },
+  {
+   "id": "3da0b34c8060",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "published": "2026-12-08T06:10:57+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00"
   },
   {
    "id": "bf5b1116b5d1",
@@ -1465,39 +1432,21 @@
    "instructions_checked": true
   },
   {
-   "id": "8efba2c14378",
+   "id": "ef865790853a",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "published": "2026-12-01T05:27:31+00:00",
-   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "published": "2026-12-08T10:49:13+00:00",
+   "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
    "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
    "instructions": [
-    "\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models,\" Google said in a terse announcement.",
-    "The latest update aims to decouple search history from allowing the data to be used for AI model training, meaning users can leave their search history enabled without surrendering that data to let Google train its models."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "2319b562f8e8",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "published": "2026-12-01T06:26:48+00:00",
-   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [
-    "Account holders use it to submit and track applications and to request advisory opinions."
+    "Specifically, it's a one-time setup that requires users to enable developer mode in system settings, confirm they are doing so out of their own volition, and restart the phone and enable it after a 24-hour waiting period.",
+    "\"We built an advanced flow that allows experienced users to install unregistered apps when they choose to accept the risk, while keeping critical guardrails in place against social engineering scams for everyday users,\" said Matthew Forsythe, Google's director of product management for Android app safety."
    ],
    "instructions_checked": true
   },
@@ -1524,49 +1473,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a514f13b09a4",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "published": "2026-12-01T05:10:24+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3)…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png",
-   "cves": [
-    "CVE-2026-61500"
-   ],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [
-    "In light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies are recommended to apply the fixes for CVE-2026-61500 by December 3, 2026, and for CVE-2026-125160 by December 14, 2026.",
-    "As for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability \"is known to be actively exploited\" but did not reveal any additional specifics about the nature of the attacks or if it was weaponized as a zero-day.",
-    "\"Installations are advised to ensure that files in the form upload target folder are delivered with a restrictive Content-Security-Policy,\" TYPO3 said ."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "31d74a7dcc44",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "published": "2026-12-01T12:36:27+00:00",
-   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
-   "cves": [],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "Anyone who has already run one of the installers or commands should disconnect the machine, seek incident response help, and revoke sessions and change passwords and tokens from a clean device, the researchers advise.",
-    "In the attack chain the researchers analyzed, the theft starts only when a visitor runs a downloaded installer or pastes a supplied install command into Windows.",
-    "That page tells visitors to copy an install command, press Win+R, paste it, and hit Enter, which passes the command to PowerShell to fetch and run remote code.",
-    "Never paste an install command from a download page into Win+R, PowerShell, or a terminal."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "00eb51171ea8",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1589,27 +1495,6 @@
    "instructions_checked": true
   },
   {
-   "id": "ce6b0e4dd120",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "published": "2026-12-01T06:20:22+00:00",
-   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png",
-   "cves": [
-    "CVE-2026-125812"
-   ],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [
-    "Wordfence, in its own advisory, said it has blocked 135 attacks targeting this vulnerability in the past 24 hours.",
-    "\"The update stops new attacks, but it does not remove files an attacker already planted,\" Patchstack said."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "7609e1ac9654",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1626,6 +1511,26 @@
     "\"That said, the overlaps with CoughingDown apply only to certain HelloNet episodes and are insufficient to extend this attribution to the entire campaign.",
     "These commands, most of which have three or four sub-commands of their own, enable -",
     "\"We found that ShadowRelay was used to install EAGERBEE, and that in some HelloNet episodes, the EAGERBEE and ShadowRelay pair appeared on compromised systems after PhantomNet had been used,\" the Russian security vendor concluded."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "8ca80c056943",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "published": "2026-12-08T08:48:17+00:00",
+   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "instructions": [
+    "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform , Vault , and its other products.",
+    "It is investigating potential unauthorized access to credentials used to build, sign, and distribute its software, and will update its assessment as that work continues.",
+    "Terraform records checksums for each selected provider and refuses to install a package that matches none of them, its lock file documentation explains."
    ],
    "instructions_checked": true
   },
@@ -1681,6 +1586,27 @@
    "cves": [],
    "first_seen": "2026-12-03T12:55:01.759489+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "053de5e9cbbe",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "published": "2026-12-08T11:20:18+00:00",
+   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
+   "cves": [
+    "CVE-2026-143532"
+   ],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "instructions": [
+    "The kernel's CVE team assigns an ID automatically once a fix reaches a stable tree, and its documentation calls the approach \"overly cautious,\" noting that many entries will not apply to any given system.",
+    "Debian accepted a kernel based on 6.1.194, the upstream release that includes the fix for the port flaw, into its bookworm security update channel yesterday."
+   ],
    "instructions_checked": true
   },
   {
@@ -1764,22 +1690,6 @@
     "Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked",
     "On servers running the June 2026 update or later, the Exchange Emergency Mitigation (EM) Service applies the protection automatically."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "73a48b4594df",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "published": "2026-12-01T09:37:01+00:00",
-   "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2027,27 +1937,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a9d6daf829dc",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "published": "2026-12-01T07:38:25+00:00",
-   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "instructions": [
-    "The device is already talking to privileged kernel code before any of those protections apply.",
-    "A device that lies about those lengths can read up to 64 bytes of kernel stack memory and change a single byte of it, according to the kernel advisory .",
-    "Update to a kernel that includes the fix, or backport the upstream fix commit .",
-    "It was fixed in the kernel in September and published as CVE-2026-98232 in October, so only machines that have not taken the update are exposed."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "2859342fb0ce",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2065,6 +1954,26 @@
     "Join this webinar to learn how to identify AI agent security risks, evaluate access controls, and apply a practical checklist for securing AI agents, skills, and MCP connections.",
     "Even the software we use to get work done can turn against us through an automatic update.",
     "WhatsApp to Force iPhone Users to Update iOS — Meta-owned WhatsApp urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "00a61c71635b",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "published": "2026-12-08T07:44:42+00:00",
+   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "instructions": [
+    "Upon receiving the alert, users are in complete control of what happens next: either they can block and report the chat, or mark it as a chat to continue the conversation.",
+    "Users can enable the feature by navigating to Settings > Account > Scam Alert.",
+    "The development comes a week after WhatsApp urged Apple iOS users to update their devices to the latest version to counter threats posed by iOS exploit kits like Coruna and DarkSword that are being used to infect vulnerable iPhones running older versions of the mobile operating system with malware."
    ],
    "instructions_checked": true
   },
@@ -2160,25 +2069,6 @@
    "image_checked": true,
    "instructions": [
     "“Understanding age online is not a one-off check,” the blog post said. “We’ve continued to innovate and improve the tools and methods we use to identify and remove under-16 accounts.”"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "2e7254246ecf",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
-   "link": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
-   "published": "2026-12-01T09:00:00+00:00",
-   "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows- based malware.",
-   "image": "https://cms.therecord.media/uploads/azerbaijan_protest_2023_pexels_fakhri_Baghirov_3c4144967f.jpg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [
-    "“Those engaged in public activities in Azerbaijan are well aware that they live under an authoritarian regime, where the principle of the inviolability of private life does not apply,” she said."
    ],
    "instructions_checked": true
   },
@@ -2514,6 +2404,20 @@
    "instructions_checked": true
   },
   {
+   "id": "b528e656b0ea",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "State Department confirms cyberattack on diplomat payment system",
+   "link": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+   "published": "2026-12-08T00:00:00+00:00",
+   "summary": "The State Department said it recently discovered a cyberattack on the SHIFTS system used by U.S. embassies to distribute funds for housing, transportation and pay.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00"
+  },
+  {
    "id": "888ac6df2541",
    "source": "therecord",
    "source_name": "The Record",
@@ -2630,6 +2534,23 @@
    "instructions_checked": true
   },
   {
+   "id": "9835bd683d98",
+   "source": "grahamcluley",
+   "source_name": "Graham Cluley",
+   "official": false,
+   "source_type": "news",
+   "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
+   "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail",
+   "published": "2026-12-08T11:18:25+00:00",
+   "summary": "An Iran-linked hacking group has displayed bomb threats on inmates' tablets in US jails, and handed over 130GB of allegedly stolen data, including private calls, text messages and body-camera footage. Read more in my article on the Hot for Security blog.",
+   "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/prison-tablet-bomb.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "e7cc222a91a1",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2669,28 +2590,6 @@
     "Once toggled on, they will disable auto-connect for unsecured Wi-Fi networks (Wi-Fi protection), require an unlocked screen to connect new USB devices (USB protection), and save encrypted device activity logs for forensic analysis (Intrusion logging).",
     "Google has also added a pause feature that lets users disable Advanced Protection for three hours, after which it turns back on automatically.",
     "After the December updates, organizations will also be able to enable Advanced Protection through security policies on managed Android devices."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "bb161343e765",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "published": "2026-12-01T11:56:28+00:00",
-   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/25/Microsoft-headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [
-    "To work around that and allow Arkose Labs authentication verification challenges to complete, administrators must allow outbound HTTPS traffic on TCP port 443 from user devices to required arkoselabs.com endpoints .",
-    "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).",
-    "\"Starting mid-November 2026, Microsoft Entra ID will add risk-based CAPTCHA verification for SMS and voice MFA to prevent automated fraud,\" it noted in a recent Microsoft 365 Message Center update ."
    ],
    "instructions_checked": true
   },
@@ -2896,6 +2795,25 @@
    "instructions_checked": true
   },
   {
+   "id": "1163ce3ad3d7",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "published": "2026-12-08T09:57:06+00:00",
+   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/Australia_Post.jpg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [
+    "\"As a precaution, make sure you're using strong, unique passwords for important accounts, particularly email and banking, and enable multifactor authentication where available."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "7505260436ac",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2930,22 +2848,24 @@
    "instructions_checked": true
   },
   {
-   "id": "574375ba0b11",
+   "id": "85e6e5cbc307",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "published": "2026-12-01T13:08:08+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild.",
-   "image": null,
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "published": "2026-12-08T11:35:20+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/CISA.jpg",
    "cves": [],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
    "instructions": [
-    "CISA orders federal agencies to patch HFS servers by Thursday",
-    "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild.",
-    "While BOD 26-04 targets only federal agencies, CISA has urged all security teams, including those in the private sector, to patch this flaw to defend their networks against ongoing attacks."
+    "Admins with servers in air-gapped environments or who can't use EEMS can mitigate CVE-2026-145693 by downloading the latest Exchange on-premises Mitigation Tool (EOMT) version and applying the mitigation via an elevated Exchange Management Shell (EMS) with one of the following commands:",
+    "While Microsoft has not released security updates to address this flaw, it said in a security advisory published over the weekend that the Exchange Emergency Mitigation Service (EEMS) will automatically mitigate the vulnerability on Exchange SE servers.",
+    "Although BOD 26-04 targets only federal agencies, CISA has urged all security teams, including those in the private sector, to defend their networks against ongoing attacks by applying Microsoft's mitigation for CVE-2026-145693.",
+    "According to Microsoft, this emergency mitigation is identical to the one used for CVE-2026-42897 , another XSS vulnerability exploited in zero-day attacks and patched in June ."
    ],
    "instructions_checked": true
   },
@@ -2970,28 +2890,6 @@
     "Over the weekend, Microsoft also released a mitigation for an Exchange Server zero-day (CVE-2026-145693) exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
     "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
     "CISA's warning comes after Microsoft notified customers in late November that it had mitigated an APIM security vulnerability exploited to steal secrets from Developer, Basic, Standard, and Premium tiers of Azure API Management (APIM) Classic instances."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "29001f8b8f49",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA warns of hackers using AI tools to target federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "published": "2026-12-01T10:47:28+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/CISA.jpg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [
-    "CISA advised federal agencies to immediately take measures to defend their systems against such attacks, starting with securing Internet-exposed devices and prioritizing patches for the highest-risk security flaws or removing them if patches aren't available.",
-    "This follows advisories and reports from the Canadian Centre for Cyber Security (Cyber Centre) , the United Kingdom National Cyber Security Centre’s (NCSC-UK) , the Google Threat Intelligence Group , and Microsoft regarding a surge of AI-enabled cyberattacks.",
-    "In a November FLASH advisory , the FBI also warned that threat actors have been using the ARTEX AI-powered penetration testing framework in cyberattacks against organizations worldwide.",
-    "Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued.\""
    ],
    "instructions_checked": true
   },
@@ -3268,6 +3166,26 @@
     "The FBI also advised against providing private keys or transferring cryptocurrency to prove the company has funds, and recommended being suspicious of investors who accept only cryptocurrency as a payment method, or whose proposed investment does not follow normal business practices or is too generous.",
     "New Google Authenticator update locks iOS 27 users out of accounts",
     "Microsoft rolls out Entra ID MFA checks to block automated fraud"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "b2fc4fa53f79",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "published": "2026-12-08T07:36:09+00:00",
+   "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\"",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "instructions": [
+    "The FBI also said in a November FLASH advisory that attackers have been using ARTEX in cyberattacks against organizations worldwide.",
+    "The United Kingdom National Cyber Security Center (NCSC-UK) , the Canadian Center for Cyber Security (Cyber Center) , the Google Threat Intelligence Group , and Microsoft have also published reports and advisories on a surge in AI-enabled cyberattacks in recent months.",
+    "Please migrate towards 4.13.1 at your earliest convenience,\" it added."
    ],
    "instructions_checked": true
   },
@@ -3924,25 +3842,19 @@
    "image_checked": true
   },
   {
-   "id": "f39a9aa894ea",
+   "id": "dc67830f2927",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "published": "2026-12-01T07:00:00+00:00",
-   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Xerox_Red_Wave_Printer_Showcase.jpg",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "published": "2026-12-08T08:38:40+00:00",
+   "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.",
+   "image": null,
    "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The reader said their organisation had been advised to remove the labels from its printers and claimed the issue could affect Xerox devices nationwide, including printers deployed in schools.",
-    "We are advising affected customers not to use the QR code on these legacy labels and have initiated a replacement-label program.",
-    "Organisations with printers previously serviced by Arena should check their labels and use Xerox's standard support channels until replacements arrive.",
-    "Microsoft Teams will let admins block custom file extensions"
-   ],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -4023,79 +3935,6 @@
     "CVE-2026-145693"
    ],
    "first_seen": "2026-12-08T02:24:27.371717+00:00"
-  },
-  {
-   "id": "9cd64834af79",
-   "source": "cisa",
-   "source_name": "CISA Cybersecurity Advisories",
-   "official": true,
-   "source_type": "advisory",
-   "title": "WAGO OS Linux",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "published": "2026-12-01T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom…",
-   "image": null,
-   "cves": [
-    "CVE-2026-80466",
-    "CVE-2026-88850"
-   ],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
-    "Vendor fix Update to firmware Version 4.10.0 (FW32) or higher.",
-    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
-    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "9620fa574c60",
-   "source": "cisa",
-   "source_name": "CISA Cybersecurity Advisories",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Nextgen Healthcare Mirth Connect",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-   "published": "2026-12-01T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1…",
-   "image": null,
-   "cves": [
-    "CVE-2026-128050",
-    "CVE-2026-128061",
-    "CVE-2026-128062"
-   ],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "Vendor fix Open Integration Engine recommends users update to version 4.6.1.",
-    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
-    "Mitigation Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0.",
-    "Mitigation BridgeLink has addressed the issue in version 26.3.1 and later."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a46c3832b060",
-   "source": "cisa",
-   "source_name": "CISA Cybersecurity Advisories",
-   "official": true,
-   "source_type": "advisory",
-   "title": "OFFIS DCMTK (DICOM Toolkit)",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-   "published": "2026-12-01T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS…",
-   "image": null,
-   "cves": [
-    "CVE-2026-125130",
-    "CVE-2026-126500"
-   ],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
-    "Mitigation OFFIS DCMTK was notified of these vulnerabilities and has provided a fix.",
-    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
-    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
-   ],
-   "instructions_checked": true
   },
   {
    "id": "22432daf0991",
@@ -4567,27 +4406,6 @@
    "instructions_checked": true
   },
   {
-   "id": "5b541b438604",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "A Three-Point Plan for AI Regulation",
-   "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-   "published": "2026-12-01T12:02:04+00:00",
-   "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian. This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compelling plan around AI. This is important…",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "Here’s how it should work: Congress should curtail the power of corporate owners to use AI to exploit, and expand the power of workers to exercise control over how AI is used against them.",
-    "If software causes real world harms, vendors should be responsible for harms caused by defects and companies deploying software should be responsible for any harms their deployment caused (including any time it gets out of the sandbox, for any reason).",
-    "But there are other critical aspects of AI that have not yet made it on to the public agenda, where political leaders should be putting forward powerful ideas.",
-    "To be successful in the 2028 presidential campaign, Democrats must align around an AI policy agenda that shows they are willing to fight for the change voters are demanding."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "b15295eb6df2",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -4699,6 +4517,23 @@
    "instructions_checked": true
   },
   {
+   "id": "ecb5439fd5d3",
+   "source": "schneier",
+   "source_name": "Schneier on Security",
+   "official": false,
+   "source_type": "news",
+   "title": "What Apple Knows About Its Users",
+   "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+   "published": "2026-12-08T12:07:27+00:00",
+   "summary": "Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when…",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "0a4af33cd424",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4716,6 +4551,25 @@
     "This shouldn’t be impossible since a failure in AI will almost certainly result in a security failure – but the report demonstrates that the absorption of AI should be full rather than partial.",
     "The link is modest, and company size still matters more, but AI ownership is one of the few pay factors a CISO can influence directly.” Ambitious CISOs looking for a sizable salary increase should attempt to move to a bigger company.",
     "Being a CISO already attracts a high incidence of burnout – so any CISO going for higher compensation should make sure it adequately covers the cost of increased medication."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "c3fe628fed1f",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "published": "2026-12-08T08:57:35+00:00",
+   "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [
+    "It should be noted that the company has 56 million monthly active users, most of them in the US."
    ],
    "instructions_checked": true
   },
@@ -4781,24 +4635,6 @@
    "instructions_checked": true
   },
   {
-   "id": "eb16e172a261",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-   "published": "2026-12-01T13:17:08+00:00",
-   "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "It also recommends using the strongest security level each application can handle, combining algorithms based on different types of math, and designing systems that can swap out a scheme quickly if one is weakened."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "14c4b966b8dc",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4843,25 +4679,6 @@
    "instructions_checked": true
   },
   {
-   "id": "788cf6f110d4",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-   "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-   "published": "2026-12-01T06:56:20+00:00",
-   "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/02/Anthropic-AI_Military.jpg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Trump Administration Moves to Block China From Indirect Access to American AI Technology"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "9926459b9adc",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4877,25 +4694,6 @@
    "image_checked": true,
    "instructions": [
     "And the peril is real.” Metreweli said MI6 is focused on AI’s “unprecedented leaps” in capability. “With imminent recursive self-improvement, we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them,” she said."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "6c6175be1a8d",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "published": "2026-12-01T11:11:46+00:00",
-   "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/10/Canada.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Trump Administration Moves to Block China From Indirect Access to American AI Technology"
    ],
    "instructions_checked": true
   },
@@ -4990,24 +4788,21 @@
    "instructions_checked": true
   },
   {
-   "id": "8704d1021947",
+   "id": "a64ad851e654",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-   "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-   "published": "2026-12-01T10:59:57+00:00",
-   "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/08/WordPress.jpeg",
+   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+   "published": "2026-12-08T11:53:13+00:00",
+   "summary": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/02/MA-mergers-and-acquisitions.jpeg",
    "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
    "image_checked": true,
    "instructions": [
-    "WordPress website owners and administrators are advised to update their WP Rocket installations to the latest version and then check for potential exploitation attempts.",
-    "On sites with expired WP Rocket licenses or that cannot be updated immediately, administrators should disable the LazyLoad for CSS background images and Self-host Google Fonts features, which mitigates the attack paths.",
-    "A mitigation helper plugin is available for organizations managing multiple sites.",
-    "The update does not remove the files or accounts the attackers created on sites compromised before patching."
+    "Pillar’s technology helps organizations test AI agents, monitor their behavior and block unauthorized actions in real time."
    ],
    "instructions_checked": true
   },
@@ -5173,21 +4968,22 @@
    "image_checked": true
   },
   {
-   "id": "1df0688043f6",
+   "id": "b31430f5926e",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-   "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-   "published": "2026-12-01T09:01:01+00:00",
-   "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2021/01/Powerplant.jpg",
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "published": "2026-12-08T13:29:32+00:00",
+   "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Hashicorp.jpeg",
    "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
    "image_checked": true,
    "instructions": [
-    "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting"
+    "HashiCorp has advised users to temporarily avoid automated software upgrades, pin Terraform dependencies to specific versions, and review activity logs for signs of compromise.",
+    "They also stole a token that could enable them to manipulate download links and installation instructions on HashiCorp’s website."
    ],
    "instructions_checked": true
   },
@@ -5362,6 +5158,25 @@
    "instructions_checked": true
   },
   {
+   "id": "00032581ffb5",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "published": "2026-12-08T10:30:19+00:00",
+   "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Nestle.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [
+    "SecurityWeek has emailed Nestle for a statement on the cyberattack and the hackers’ claims and will update this article if the company responds."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "32fe12d25744",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5402,20 +5217,22 @@
    "instructions_checked": true
   },
   {
-   "id": "29a693f72c66",
+   "id": "d17ec65392a2",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-   "published": "2026-12-01T11:22:16+00:00",
-   "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/12/React.jpg",
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "published": "2026-12-08T10:40:24+00:00",
+   "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg",
    "cves": [],
-   "first_seen": "2026-12-01T11:58:14.493949+00:00",
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
    "image_checked": true,
-   "instructions": [],
+   "instructions": [
+    "After the patch, Formbox treats form answers as plain text, and the first step of the exploitation chain is closed."
+   ],
    "instructions_checked": true
   },
   {
@@ -5436,26 +5253,21 @@
    "instructions_checked": true
   },
   {
-   "id": "8113a7be409b",
+   "id": "723b6ba42dcb",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-01T13:27:50+00:00",
-   "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/09/AI_Jailbreak-LLM.jpeg",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "published": "2026-12-08T10:50:20+00:00",
+   "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/LG-Energy-Solution.jpeg",
    "cves": [],
-   "first_seen": "2026-12-02T10:43:07.238505+00:00",
-   "instructions": [
-    "This includes the sub-folder the files should be stored in (typically unguessable) and the server’s temporary upload directory.",
-    "CISA also urged federal agencies to immediately patch CVE-2026-61500, a critical-severity flaw in Rejetto HTTP File Server (HFS) patched in July and flagged as exploited in early October.",
-    "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-    "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
-   ],
-   "instructions_checked": true,
-   "image_checked": true
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "6e430d660a7a",
@@ -5489,6 +5301,22 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-08T02:24:27.371717+00:00"
+  },
+  {
+   "id": "e8b37d47f56a",
+   "source": "troyhunt",
+   "source_name": "Troy Hunt",
+   "official": false,
+   "source_type": "news",
+   "title": "Weekly Update 533: The LifeStance Breach",
+   "link": "https://www.troyhunt.com/weekly-update-533/",
+   "published": "2026-12-08T07:33:31+00:00",
+   "summary": "It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the details of that LifeStance breach are already a little hazy. Things have gone nuts in data breach land just since then, and I won't delve into that now as it's awesome material for my next vid, but yeah, just crazy times. But…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/maxresdefault--1-.jpg",
+   "cves": [],
+   "first_seen": "2026-12-08T13:32:18.387833+00:00",
+   "instructions": [],
+   "instructions_checked": true
   }
  ]
 }

@@ -1,6 +1,111 @@
 {
  "items": [
   {
+   "id": "7f0eae5f3d20",
+   "title": "MC1449180: Microsoft Purview: Data Loss Prevention and auto-labeling support for non-Microsoft applications",
+   "link": "https://mc.merill.net/message/MC1449180",
+   "summary": "Microsoft Purview will support Data Loss Prevention and auto-labeling for non-Microsoft applications like Google Workspace, Box, and Salesforce via Microsoft Defender for Cloud Apps connectors. Administrators can create and manage related policies starting public preview in mid-March 2027, with general availability by…",
+   "published": "2026-12-08T00:46:44+00:00"
+  },
+  {
+   "id": "30d546ce1111",
+   "title": "MC1583201: Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
+   "link": "https://mc.merill.net/message/MC1583201",
+   "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Chats with only MTO users remain blocked. Rollout starts December 2026 (preview) and January 2027 (general). No admin action needed; inform users accordingly.",
+   "published": "2026-12-07T23:02:06+00:00"
+  },
+  {
+   "id": "712fcbbf5a93",
+   "title": "MC1583200: Microsoft 365 Copilot: Improved validation feedback for custom people connectors",
+   "link": "https://mc.merill.net/message/MC1583200",
+   "summary": "Microsoft 365 Copilot will improve validation feedback for custom people connectors starting January 2027, providing earlier, clearer error reporting for data issues without changing data requirements. This helps developers identify and fix data quality problems during ingestion, enhancing visibility and control. No…",
+   "published": "2026-12-07T23:01:02+00:00"
+  },
+  {
+   "id": "555673ddc417",
+   "title": "MC1583198: External bot detection and activity reports in Admin Center",
+   "link": "https://mc.merill.net/message/MC1583198",
+   "summary": "Microsoft Teams will introduce new admin reports and enhanced audit logs to monitor external meeting bots, providing visibility into bot detection, access outcomes, and activity trends. These tools support security, compliance, and governance by helping administrators investigate and manage external bot participation…",
+   "published": "2026-12-07T22:59:19+00:00"
+  },
+  {
+   "id": "78c75f7af8f0",
+   "title": "MC1583195: Restrict External Email sharing for Copilot",
+   "link": "https://mc.merill.net/message/MC1583195",
+   "summary": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026.",
+   "published": "2026-12-07T22:57:43+00:00"
+  },
+  {
+   "id": "e107cf4e6c4e",
+   "title": "MC1488841: Microsoft Outlook: Update to default blocked file types in OwaMailboxPolicy",
+   "link": "https://mc.merill.net/message/MC1488841",
+   "summary": "Starting January 2027, Outlook on the web and new Outlook for Windows will block.msix and.msixbundle file types by default in OwaMailboxPolicy to enhance security. Organizations using these file types should whitelist them before rollout; no action is needed otherwise.",
+   "published": "2026-12-07T22:30:37+00:00"
+  },
+  {
+   "id": "5303abb5565f",
+   "title": "MC1574656: Sign in Improvements for Entra accounts using Authenticator App",
+   "link": "https://mc.merill.net/message/MC1574656",
+   "summary": "Starting December 2026, iOS sign-in with Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names but not credentials. Users should keep their old phone during setup. Update help-desk guidance accordingly; no compliance issues noted.",
+   "published": "2026-12-07T22:23:17+00:00"
+  },
+  {
+   "id": "99dcab7c4e31",
+   "title": "MC1488844: Updated My Task experience in Planner",
+   "link": "https://mc.merill.net/message/MC1488844",
+   "summary": "Microsoft Planner's My Tasks experience will be redesigned for clearer navigation, better task organization, and streamlined task creation. The update rolls out worldwide from late December 2026 to mid-January 2027, requires no user action, and preserves existing tasks and settings.",
+   "published": "2026-12-07T22:15:55+00:00"
+  },
+  {
+   "id": "25569a3519e9",
+   "title": "MC1488845: Private tasks now stored in your private plan in Planner",
+   "link": "https://mc.merill.net/message/MC1488845",
+   "summary": "Starting late December 2026, private tasks in Microsoft Planner will be stored in users' private Planner plans instead of Microsoft To Do, enabling richer Planner features while keeping tasks private. Existing tasks remain visible, no admin action is needed, and compliance processes may require review.",
+   "published": "2026-12-07T22:13:01+00:00"
+  },
+  {
+   "id": "d42a910fa8a4",
+   "title": "MC1222978: Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
+   "link": "https://mc.merill.net/message/MC1222978",
+   "summary": "Microsoft 365 Copilot dashboard adds a public preview of user-day export for de-identified daily usage metrics over 28 days, requiring 50+ licenses and company-level access. Available mid-May 2026 (Preview) and end-January 2027 (General Availability), it aids short-term adoption analysis with no new access controls…",
+   "published": "2026-12-07T19:54:08+00:00"
+  },
+  {
+   "id": "2e301b552c61",
+   "title": "MC1583027: New guidance for running AI at the edge on Windows IoT Enterprise",
+   "link": "https://mc.merill.net/message/MC1583027",
+   "summary": "What and why:Microsoft has published new guidance to help organizations build and deploy local AI experiences on Windows IoT Enterprise. The guidance covers Windows ML, Foundry Local, and Windows AI APIs, helping organizations choose an approach based on their models, hardware, performance, and deployment…",
+   "published": "2026-12-07T18:07:28+00:00"
+  },
+  {
+   "id": "6688929609f9",
+   "title": "MC1485054: Microsoft Entra App Gallery: Self-service onboarding for new applications",
+   "link": "https://mc.merill.net/message/MC1485054",
+   "summary": "Microsoft Entra App Gallery introduces self-service onboarding for new applications, enabling ISVs to validate SSO and provisioning integrations, manage submissions, and track status via the Microsoft Entra admin center. Public preview is available now; general availability begins February 2027. No action required for…",
+   "published": "2026-12-07T17:49:04+00:00"
+  },
+  {
+   "id": "1f339c2726d4",
+   "title": "MC1519866: Microsoft Teams: Phishing detection for messaging",
+   "link": "https://mc.merill.net/message/MC1519866",
+   "summary": "Microsoft Teams' AI-powered phishing detection rollout, paused as of December 7, 2026, analyzes conversation context to identify phishing and deceptive behavior without retaining message content. No admin action is needed; warnings may appear after validation. Additional protections apply for Teams mobile users in…",
+   "published": "2026-12-07T17:35:09+00:00"
+  },
+  {
+   "id": "11785f4ed9bf",
+   "title": "MC1536065: Microsoft 365 Copilot: Suggestions to continue in another Copilot experience",
+   "link": "https://mc.merill.net/message/MC1536065",
+   "summary": "Microsoft 365 Copilot Chat will suggest switching to a better-fit Copilot mode (e.g., Cowork) based on user prompts, attaching chat context to the new mode. Rollout starts mid-November 2026. No admin action is required, but informing users and reviewing access policies is recommended.",
+   "published": "2026-12-07T17:24:43+00:00"
+  },
+  {
+   "id": "85804857f502",
+   "title": "MC1582995: Dynamics 365 Customer Insights - Journeys – Unable to apply security update",
+   "link": "https://mc.merill.net/message/MC1582995",
+   "summary": "Our monitoring detected that an important security update could not be applied to your environment(s) because they are either not running the latest Customer Insights - Journeys release or are in administration mode. What action do I need to take? Please update to the latest release of Customer Insights - Journeys and…",
+   "published": "2026-12-07T17:18:45+00:00"
+  },
+  {
    "id": "8bb63f3aace2",
    "title": "MC1582730: Power Platform - Planned maintenance",
    "link": "https://mc.merill.net/message/MC1582730",
@@ -314,111 +419,6 @@
    "link": "https://mc.merill.net/message/MC1523076",
    "summary": "Starting mid-November 2026, Loop meeting notes for non-channel Microsoft Teams meetings will be stored in the meeting organizer’s OneDrive for Business, ensuring consistent ownership. Existing notes remain unchanged. No configuration is needed, but organizations should update governance and review compliance policies…",
    "published": "2026-12-01T17:56:55+00:00"
-  },
-  {
-   "id": "9a75c0ac8bd3",
-   "title": "MC1519857: Microsoft Teams: Chat for organizers and presenters in structured meetings and webinars on Teams Rooms on Android",
-   "link": "https://mc.merill.net/message/MC1519857",
-   "summary": "Teams Rooms on Android with Pro licenses will gain access to a private presenters' chat (\"Event group\" or \"Planning group\") during green room-enabled meetings or events when joined as organizers. Rollout begins August 2025 (preview) and completes December 2026 (general availability). No admin action needed.",
-   "published": "2026-12-01T17:54:58+00:00"
-  },
-  {
-   "id": "9169dc9bfc8f",
-   "title": "MC1484013: Microsoft Teams: Multi-line call history tabs in the Calls app",
-   "link": "https://mc.merill.net/message/MC1484013",
-   "summary": "Microsoft Teams is updating the Calls app for multi-line calling users by adding dedicated tabs for each phone line to organize call history, voicemails, and recordings. The rollout begins early November 2026, with no action required. Users without multi-line calling are unaffected.",
-   "published": "2026-12-01T17:51:37+00:00"
-  },
-  {
-   "id": "459aaf0d3ce8",
-   "title": "MC1485056: Upgraded call history in Teams Calls app",
-   "link": "https://mc.merill.net/message/MC1485056",
-   "summary": "The Teams Calls app call history is upgraded to consolidate missed calls and voicemails into single entries and expand history from 100 to 3,000 records or 6 months. Rollout begins mid-November 2026, requiring no admin action but user communication is recommended.",
-   "published": "2026-12-01T17:49:46+00:00"
-  },
-  {
-   "id": "c85447206794",
-   "title": "MC1523090: Microsoft Teams: Initiate side conversations within the meeting chat window",
-   "link": "https://mc.merill.net/message/MC1523090",
-   "summary": "Microsoft Teams will allow users to start one-to-one or small-group side conversations within the meeting chat window, preserving chat history. Public preview begins early December 2026; general availability starts January 2027. No admin action is needed, and users can disable the feature if desired.",
-   "published": "2026-12-01T17:36:14+00:00"
-  },
-  {
-   "id": "ec578178cc42",
-   "title": "MC1574655: Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
-   "link": "https://mc.merill.net/message/MC1574655",
-   "summary": "Microsoft Purview will support version trimming for retained data in OneDrive and SharePoint, allowing admins to reduce storage bloat while maintaining compliance. Public preview starts January 2026, general availability by March 2027. Admins should review the version trimming guide to implement this feature.",
-   "published": "2026-12-01T17:34:52+00:00"
-  },
-  {
-   "id": "5303abb5565f",
-   "title": "MC1574656: Sign in Improvements for Entra accounts using Authenticator App",
-   "link": "https://mc.merill.net/message/MC1574656",
-   "summary": "Starting December 2026, iOS sign-in for Entra accounts using Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names. Users should keep their old phone during setup; help-desk updates are recommended. No compliance issues noted.",
-   "published": "2026-12-01T16:48:06+00:00"
-  },
-  {
-   "id": "d5306af93c9f",
-   "title": "MC1575232: Power Platform - Export Monitor metrics via Power Platform API or PAC CLI",
-   "link": "https://mc.merill.net/message/MC1575232",
-   "summary": "We are announcing the ability for tenant admins to export Monitor metrics from the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). This feature reached public preview by November 30, 2026. How does this affect me? This export…",
-   "published": "2026-12-01T13:30:18+00:00"
-  },
-  {
-   "id": "a0b80a0c4f1b",
-   "title": "MC1575196: Copilot Studio - Share workflows with co-owners for collaborative editing",
-   "link": "https://mc.merill.net/message/MC1575196",
-   "summary": "We are announcing the ability to share workflows with co-owners for collaborative editing in Copilot Studio. This feature will reach general availability by December 18, 2026. How does this affect me? With this feature, makers will be able to share a workflow with other users as co-owners so they can view, edit, and…",
-   "published": "2026-12-01T12:33:01+00:00"
-  },
-  {
-   "id": "c6c2c3f700b5",
-   "title": "MC1574674: Notice - Availability of Microsoft (no Teams) Suites in the EEA",
-   "link": "https://mc.merill.net/message/MC1574674",
-   "summary": "Customers in the EEA can purchase Microsoft suites without Teams at a lower price, with applicable discounts, through commercial licensing. Multi-year agreement customers may switch at their next annual order. These “no Teams” Suites can be used with competing collaboration solutions.",
-   "published": "2026-12-01T02:39:27+00:00"
-  },
-  {
-   "id": "a22ab7a62f16",
-   "title": "MC1574673: Microsoft Viva Engage: New conversation analytics engagement insights",
-   "link": "https://mc.merill.net/message/MC1574673",
-   "summary": "Microsoft Viva Engage will introduce enhanced conversation analytics by December 2026, including click-through rate, open rate, dwell time, and video performance insights. These metrics help communicators understand employee engagement with posts and videos. The rollout is automatic, requiring no admin action.",
-   "published": "2026-12-01T01:12:02+00:00"
-  },
-  {
-   "id": "be6ccc6d1491",
-   "title": "MC1574670: Microsoft Viva Glint: Enhanced multi-attribute report exports",
-   "link": "https://mc.merill.net/message/MC1574670",
-   "summary": "Microsoft Viva Glint is enhancing multi-attribute report exports by expanding access to non-admin roles, increasing export capacity to about one million rows, and allowing more control over survey questions and attributes. Rollout begins mid-January 2027. Admins must enable access for non-admin users.",
-   "published": "2026-12-01T01:10:37+00:00"
-  },
-  {
-   "id": "4db9982ee87c",
-   "title": "MC1574669: New tab for Copilot desktop app's built-in browser",
-   "link": "https://mc.merill.net/message/MC1574669",
-   "summary": "The Copilot desktop app's built-in browser now has a New Tab feature for direct website or search navigation, enhancing browsing speed and flexibility. It will roll out globally from mid-December 2026 to early January 2027. No action is required, but organizations should confirm browser settings and review governance.",
-   "published": "2026-12-01T01:10:10+00:00"
-  },
-  {
-   "id": "8e880f508365",
-   "title": "MC1574667: Microsoft Word for iPhone and iPad: App update required to access the latest supported Copilot capabilities",
-   "link": "https://mc.merill.net/message/MC1574667",
-   "summary": "Microsoft Word for iPhone and iPad requires an update to access the latest Copilot features via the Dynamic Action Button (DAB), replacing legacy experiences by September 2026. Users must update to version 2.114.26100837+ (Public Cloud) or 2.115.1023.1+ (Sovereign Cloud) to maintain access, including CoScribe on…",
-   "published": "2026-12-01T01:09:48+00:00"
-  },
-  {
-   "id": "a4fecb0ce193",
-   "title": "MC1574664: eSignature for Microsoft 365 - Recipient groups",
-   "link": "https://mc.merill.net/message/MC1574664",
-   "summary": "Microsoft 365 eSignature introduces recipient groups for signing requests initiated only from the Word desktop app, allowing up to 10 people per recipient slot with the first signer fulfilling the requirement. Public Preview starts November 16, 2026, and General Availability in December 2026. No admin action needed.",
-   "published": "2026-12-01T01:07:33+00:00"
-  },
-  {
-   "id": "d77b86ba7c04",
-   "title": "MC1574663: Facilitator followup mode",
-   "link": "https://mc.merill.net/message/MC1574663",
-   "summary": "Facilitator followup mode lets users chat naturally in Teams meeting chats without repeatedly tagging it. It uses recent context to identify follow-ups and remains silent if uncertain. Rolling out worldwide from mid-December 2026 to late January 2027 for Copilot-licensed users. No action required.",
-   "published": "2026-12-01T01:07:07+00:00"
   }
  ]
 }
