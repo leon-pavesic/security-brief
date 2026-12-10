@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "f8f45bd95d62",
+   "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+   "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
+   "published": "2026-12-09T16:00:00+00:00"
+  },
+  {
+   "id": "dfda7a508010",
+   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "summary": "Removed incorrectly added rows from the Security Updates table. This is an informational change only.",
+   "published": "2026-12-09T16:00:00+00:00"
+  },
+  {
+   "id": "cc81c25b1530",
+   "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
+   "summary": "Added FAQ information. This is an informational change only.",
+   "published": "2026-12-09T16:00:00+00:00"
+  },
+  {
    "id": "7e68001c6ba4",
    "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
@@ -152,27 +173,6 @@
    "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
    "summary": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "5264bc2d0338",
-   "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
-   "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "7c1efbb29b6a",
-   "title": "CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153",
-   "summary": "Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "844de74fceb3",
-   "title": "CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155",
-   "summary": "Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
    "published": "2026-12-08T16:00:00+00:00"
   }
  ]

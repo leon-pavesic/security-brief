@@ -1,6 +1,79 @@
 {
  "items": [
   {
+   "id": "e1c9f15da52f",
+   "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
+   "summary": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and…",
+   "published": "2026-12-10T00:09:47+00:00",
+   "products": [
+    "SharePoint",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "ea2778bddec7",
+   "title": "Microsoft 365 Apps: Cloud Update – Improvements to update delivery and rollout scheduling",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582983",
+   "summary": "Cloud Update is introducing improvements to policy delivery and update scheduling, making rollouts more predictable and giving IT admins more control over timing. Here is what this means for you: Updates start sooner: Each device will receive its update schedule in advance, so updates can start immediately on the…",
+   "published": "2026-12-10T00:09:47+00:00",
+   "products": [
+    "Microsoft 365 Apps"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "1c31dde794c9",
+   "title": "Microsoft Edge: Skills Recorder",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
+   "summary": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later. GA date: March CY2027 Preview date: December CY2026",
+   "published": "2026-12-10T00:09:47+00:00",
+   "products": [
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "5206f452ab67",
+   "title": "Microsoft Teams: Drag and Drop Video Participants in a meeting",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582831",
+   "summary": "Meeting participants can now drag and drop video tiles on the main meeting stage to rearrange the order in which people appear. This lets you keep the people who matter most to the conversation in view. Changes apply only to your view and don't affect what other attendees see.\" GA date: March CY2027",
+   "published": "2026-12-10T00:09:47+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "e6820d0e87f5",
+   "title": "Dynamics 365 Finance: Recipient generated electronic self-billed invoices in India",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582699",
+   "summary": "Starting from 01 January 2027, taxpayers in India must submit electronic invoices on behalf of their vendors for any acquisitions from unregistered Indian suppliers or when ordering services from foreign suppliers. GA date: December CY2026",
+   "published": "2026-12-10T00:09:47+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "5490de2a98aa",
+   "title": "Dynamics 365 Project Operations: Expense Agent using MCP & business skills",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581897",
+   "summary": "The Expense Agent in Dynamics 365 Project Operations takes the manual work out of expense reporting by automatically creating, itemizing and matching expenses. With MCP and business skills, you can also manage your expenses by chatting with an assistant on Microsoft Teams. Employees can now spend less time managing…",
+   "published": "2026-12-10T00:09:47+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "49020b62c4a7",
    "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581796",
@@ -182,6 +255,18 @@
    "feature_id": null
   },
   {
+   "id": "138eb418bd9d",
+   "title": "Microsoft Teams: Multiple screen shares in Teams Rooms on Windows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579184",
+   "summary": "You can now view up to two shared screens side by side during meetings, reducing interruptions from screen hand-offs. Participants can switch between side-by-side and expanded views, identify presenters for each screen, and benefit from layouts optimized for single or dual displays. Available with Teams Rooms Pro. GA…",
+   "published": "2026-11-04T23:59:50+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "fcce7ddc1b02",
    "title": "Microsoft Purview: Information Protection-Auto-labeling for legacy Office files",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=578872",
@@ -330,6 +415,19 @@
    "feature_id": null
   },
   {
+   "id": "554d138912e8",
+   "title": "PowerPoint: Skills in Brand Kit",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569018",
+   "summary": "Upload skill (.md file) in Brand Kit and use within PPT Copilot GA date: October CY2026",
+   "published": "2026-09-23T22:59:12+00:00",
+   "products": [
+    "Copilot",
+    "Microsoft 365 Apps"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "126f59ff5d41",
    "title": "Microsoft Copilot (Microsoft 365): Copilot Cowork for GCC",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571637",
@@ -354,84 +452,11 @@
    "feature_id": null
   },
   {
-   "id": "4e1a2acaecaa",
-   "title": "Microsoft Teams: Meeting Shared Files",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570427",
-   "summary": "The new Meeting Shared Files feature allows users to add relevant files and links to their meeting for easy access and to automatically share that content with all meeting participants. AI in the meeting, like the Facilitator agent, uses these files for targeted grounding to answer questions and enhance skill…",
-   "published": "2026-09-08T22:57:21+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "f8370045f318",
-   "title": "Outlook: Manage Multiple Inbox Rules at Once",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569430",
-   "summary": "You will soon be able to manage multiple inbox rules at the same time. Select every rule or choose only the ones you want to update. You can then delete, enable, or disable the selected rules in one action. This makes it faster and easier to keep your rules organized. #newoutlookforwindows GA date: November CY2026",
-   "published": "2026-08-24T22:41:12+00:00",
-   "products": [
-    "Outlook"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "0b56f3a95fd3",
-   "title": "Microsoft Teams: Coordinated meetings support on Teams Rooms on Android",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569420",
-   "summary": "Teams Rooms on Android now supports coordinated meetings, enabling paired Teams Rooms on Android devices and Android-based touch boards to work together in the same hybrid meeting experience. This feature enables coordinated join and leave, and collaboration across front-of-room displays and touch boards. This creates…",
-   "published": "2026-08-21T22:00:23+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "5dcf6da26096",
-   "title": "Microsoft Purview: Insider Risk Management - DS Triage Agent for IRM available in Defender",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=567472",
-   "summary": "We’re introducing support for Insider Risk Management (IRM) alert agent summaries within Microsoft Defender, enabling investigators to access key triage insights directly in the Defender alert queue. When the IRM Triage Agent is active, IRM alerts surfaced in Microsoft Defender will now include the agent summary—such…",
-   "published": "2026-07-09T23:00:39+00:00",
-   "products": [
-    "Defender",
-    "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "aba745891ac8",
-   "title": "OneNote: Multimodal capture in Copilot Notebooks (Windows)",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566322",
-   "summary": "Capture on Windows helps you bring conversations and ideas from meetings, brainstorming sessions, and everyday work into Copilot Notebooks. Capture audio, images, and notes in one experience, then let Copilot turn them into structured notes with key insights, decisions, and action items, in a Copilot Notebook of your…",
-   "published": "2026-06-18T23:00:06+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "d484aee59f25",
-   "title": "Outlook: Navigate Your Favorite Folders Without Expanding the Folder Pane",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=563810",
-   "summary": "You can now quickly switch between your favorite folders without opening the full folder pane. When the pane is collapsed, your favorite folders appear as a vertical list, giving you one-click access to the folders you use most. Each folder shows unread or total counts so you always know what needs attention…",
-   "published": "2026-05-21T23:15:57+00:00",
-   "products": [
-    "Outlook"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "10115e38d1c5",
-   "title": "Microsoft Purview: Data Loss Prevention - Reduce policy sync status SLA on the Purview UI from 2 hours to 30 mins",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562994",
-   "summary": "Policy updates in Microsoft Purview now sync faster, reducing wait times from up to 2 hours to just 30 minutes, so your protections stay up to date and take effect more quickly across your organization. GA date: December CY2026",
-   "published": "2026-05-21T23:15:57+00:00",
+   "id": "d30c04b10d1f",
+   "title": "Microsoft Purview: Adaptive Scope evaluation control with recipient and site owner lifecycle status",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=568785",
+   "summary": "Microsoft Purview Adaptive Scopes will provide administrators with explicit control over lifecycle-state evaluation for recipients and site owners, helping ensure policy targeting and scope membership remain aligned with organizational requirements. GA date: January CY2027 Preview date: December CY2026",
+   "published": "2026-08-04T22:45:42+00:00",
    "products": [
     "Purview"
    ],
@@ -439,51 +464,26 @@
    "feature_id": null
   },
   {
-   "id": "774fb01ad79c",
-   "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560538",
-   "summary": "Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed. #copilotcontrolsystem GA date: November CY2026 Preview date: May CY2026",
-   "published": "2026-04-21T23:00:01+00:00",
+   "id": "2a1d81c80f3d",
+   "title": "Microsoft Purview: Information Protection - Rights Management connector – Certificate-based authentication",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=564617",
+   "summary": "The Microsoft Rights Management (RMS) connector is moving from shared-secret authentication to certificate-based authentication, improving its security posture. With this update, administrators configure their own Microsoft Entra app registration and certificate, then use the new PowerShell module to configure the…",
+   "published": "2026-06-03T23:00:57+00:00",
    "products": [
-    "Copilot"
+    "Entra",
+    "Purview"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "1139461b910d",
-   "title": "Microsoft Teams: AI-generated meeting memory for knowledge retention (formerly AI-generated meeting archive)",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=558933",
-   "summary": "Teams will store AI-generated meeting memory files for meetings where Intelligent Recap was turned on, allowing Copilot (and Facilitator) to retain key insights from meetings beyond transcript retention periods and when a transcript was not saved. This enables Copilot to continue answering questions about past…",
-   "published": "2026-04-08T23:00:03+00:00",
+   "id": "11e11672049e",
+   "title": "SharePoint: eSignature for Microsoft 365 - Recipient groups",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560822",
+   "summary": "Recipient groups in eSignature allow a recipient slot to be assigned to multiple people, such that any one of those people can fulfil the signing requirement on behalf of the group. GA date: December CY2026",
+   "published": "2026-04-22T23:30:25+00:00",
    "products": [
-    "Teams",
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "f1955c2524f8",
-   "title": "Microsoft Edge: Auto-open Copilot side pane for Outlook links",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=557561",
-   "summary": "When users open links from Outlook, Microsoft Edge can automatically open the Copilot side pane to provide contextual insights and actionable suggestion chips based on email and destination content - such as highlighting key points, and recommending next actions - without disrupting the browsing flow. This experience…",
-   "published": "2026-02-25T00:15:23+00:00",
-   "products": [
-    "Copilot",
-    "Outlook"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "a7dcdcba537e",
-   "title": "Microsoft Copilot (Microsoft 365): Export Copilot metrics in the Copilot Dashboard",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=500872",
-   "summary": "This enables users to export row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis. GA date: November CY2026 Preview date: October CY2026",
-   "published": "2025-10-16T23:15:52+00:00",
-   "products": [
-    "Copilot"
+    "SharePoint"
    ],
    "stage": null,
    "feature_id": null
