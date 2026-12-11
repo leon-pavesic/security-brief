@@ -1,6 +1,153 @@
 {
  "items": [
   {
+   "id": "4b6f1cc6802d",
+   "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+   "summary": "Information published.",
+   "published": "2026-12-11T09:06:13+00:00"
+  },
+  {
+   "id": "c242a591b248",
+   "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+   "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "45221d509e84",
+   "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+   "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "0ed5802afa6c",
+   "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+   "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "edd817dd5f75",
+   "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+   "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "952ecf923075",
+   "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+   "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector configurations, these messages could pass…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "bf2d1b15824d",
+   "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+   "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "dbf0a418f3a0",
+   "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "203ecc60e677",
+   "title": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "2eb7bd0fb6f2",
+   "title": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "0623ae1b6987",
+   "title": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "918332d4a03a",
+   "title": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "153989050e41",
+   "title": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "137980120626",
+   "title": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "a61b88d90bf3",
+   "title": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "51804a5a4aff",
+   "title": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "ab52124bca9f",
+   "title": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "ba62066d45f7",
+   "title": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "41601733b8ee",
+   "title": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "ee04530921ff",
+   "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "id": "d4bd0eedf87b",
+   "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "published": "2026-12-10T16:00:00+00:00"
+  },
+  {
    "id": "f8f45bd95d62",
    "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
@@ -26,153 +173,6 @@
    "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
    "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "d6c82bf8bcc3",
-   "title": "CVE-2026-145697 Windows Storage Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
-   "summary": "Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "359bbad9ab94",
-   "title": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
-   "summary": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "7ecc6e01b624",
-   "title": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
-   "summary": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "0518206ee9b8",
-   "title": "CVE-2026-139913 Windows Workstation Service Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
-   "summary": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "f53f5d1d8b02",
-   "title": "CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
-   "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "c430f886b833",
-   "title": "CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061",
-   "summary": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "294fc65b3915",
-   "title": "CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
-   "summary": "Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "9e0bf0f4ddec",
-   "title": "CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "92e80075cb22",
-   "title": "CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "ef954700dd11",
-   "title": "CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
-   "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "cedb4a7474e3",
-   "title": "CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
-   "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "24650a49a96b",
-   "title": "CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709",
-   "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "c91c94511c08",
-   "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
-   "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "aaf44a6f8d46",
-   "title": "CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362",
-   "summary": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "f6706e71624a",
-   "title": "CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363",
-   "summary": "Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "c3dbe13e86b3",
-   "title": "CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145",
-   "summary": "Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "08ce491631a4",
-   "title": "CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146",
-   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "e010f17eae87",
-   "title": "CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
-   "summary": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "09f920d8f441",
-   "title": "CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
-   "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "c7aaeab9d107",
-   "title": "CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150",
-   "summary": "Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "id": "ac0a605ac55d",
-   "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
-   "summary": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
    "published": "2026-12-08T16:00:00+00:00"
   }
  ]

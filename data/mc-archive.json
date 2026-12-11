@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "id": "cb134e907b25",
+   "title": "MC1587361: Microsoft Copilot Code is now rolling out",
+   "link": "https://mc.merill.net/message/MC1587361",
+   "summary": "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility, and plugin…",
+   "published": "2026-12-10T23:18:25+00:00"
+  },
+  {
+   "id": "d6d030176dc8",
+   "title": "MC1587349: Microsoft 365 Copilot usage report: New feature to export a single day of user-level data",
+   "link": "https://mc.merill.net/message/MC1587349",
+   "summary": "Microsoft 365 Copilot usage reports now allow admins to export user-level data for a single day within the last 7 days. This feature, rolling out mid-December 2026, adds a \"By day\" export option without changing existing reports or licenses. No action is required, but updates to guides are recommended.",
+   "published": "2026-12-10T22:57:37+00:00"
+  },
+  {
+   "id": "512640bbe331",
+   "title": "MC1586949: Power Platform - Information regarding the deprecation of cross-environment comment import and export",
+   "link": "https://mc.merill.net/message/MC1586949",
+   "summary": "Starting January 11, 2027, the explicit actions to import and export comments on components will no longer be available in the following design experiences: Canvas app designer Model-driven app designer Cloud flow designer (classic designer only) Topics and nodes for agents in Copilot Studio Power Pages designer How…",
+   "published": "2026-12-10T22:00:32+00:00"
+  },
+  {
+   "id": "002b029c4cf9",
+   "title": "MC1502773: Dynamics 365 Sales - Information regarding the retirement of the Dynamics 365 Sales Insights standalone add-on",
+   "link": "https://mc.merill.net/message/MC1502773",
+   "summary": "Effective November 1, 2026, the reservation option for Dynamics 365 Sales Insights standalone add-on licenses through Volume Licensing (VL) was discontinued. Customers using licenses obtained through reservations may have experienced an immediate loss of service, even before the end of their current contract term…",
+   "published": "2026-12-10T20:15:40+00:00"
+  },
+  {
+   "id": "1f7e0cca4cf2",
+   "title": "MC1587046: Take Action: Out-of-band update to address Internet Information Services (IIS) vulnerability",
+   "link": "https://mc.merill.net/message/MC1587046",
+   "summary": "Microsoft has released a Windows out-of-band (OOB) security update to address a security vulnerability tracked as CVE-2026-105519 in Internet Information Services (IIS) that could allow an unauthenticated attacker to bypass certain application access restrictions. To learn more about this vulnerability and recommended…",
+   "published": "2026-12-10T19:15:15+00:00"
+  },
+  {
+   "id": "d03f7ebb2710",
+   "title": "MC1585902: Browser on by default in Copilot Cowork",
+   "link": "https://mc.merill.net/message/MC1585902",
+   "summary": "Browser use is now enabled by default in Copilot Cowork, allowing web tasks without manual activation. Rollout starts December 15, 2026 (Frontier) and January 21, 2027 (worldwide). Existing security policies apply, with user consent required. Admins can manage or restrict browser use via Microsoft 365 settings and…",
+   "published": "2026-12-10T18:31:35+00:00"
+  },
+  {
+   "id": "bf7a2b8310a0",
+   "title": "MC1557760: Microsoft Teams: Registration capacity for town halls and webinars increases to 20,000",
+   "link": "https://mc.merill.net/message/MC1557760",
+   "summary": "Microsoft Teams town halls and webinars registration capacity will scale with attendee capacity, up to 20,000 registrations per event starting early 2027. Teams Enterprise allows up to 3,000; Attendee Capacity Packs enable up to 20,000. No policy changes required; organizers should ensure proper licenses.",
+   "published": "2026-12-10T18:16:42+00:00"
+  },
+  {
+   "id": "9538cfa13504",
+   "title": "MC1575962: Microsoft 365 Copilot: New language preference setting for Voice conversations",
+   "link": "https://mc.merill.net/message/MC1575962",
+   "summary": "Microsoft 365 Copilot will introduce a new voice language preference setting, allowing users to select their preferred spoken language. The rollout will occur worldwide from mid to late December 2026. No admin action or compliance concerns are required.",
+   "published": "2026-12-10T17:10:33+00:00"
+  },
+  {
+   "id": "61d611643b11",
+   "title": "MC1479514: Microsoft Teams: Improved file sharing experience in external chats",
+   "link": "https://mc.merill.net/message/MC1479514",
+   "summary": "Microsoft Teams will enable Attach file and drag-and-drop for external chats by default starting January 2027, improving file sharing while respecting existing OneDrive and SharePoint sharing policies. Admins can disable this via Teams PowerShell. Files are stored in the sender’s OneDrive with permissions…",
+   "published": "2026-12-10T17:06:39+00:00"
+  },
+  {
    "id": "782d33802809",
    "title": "MC1585921: Update a shared deck without restarting PowerPoint Live in Microsoft Teams",
    "link": "https://mc.merill.net/message/MC1585921",
@@ -48,13 +111,6 @@
    "link": "https://mc.merill.net/message/MC1585908",
    "summary": "Microsoft will roll back Microsoft 365 Apps on Windows 10, Server 2019, and 2022 devices to version 2608 starting December 2026, as it's the last version receiving feature updates. Security updates continue until October 10, 2028. Upgrading to supported OS versions is strongly recommended.",
    "published": "2026-12-09T23:16:55+00:00"
-  },
-  {
-   "id": "d03f7ebb2710",
-   "title": "MC1585902: Browser on by default in Copilot Cowork",
-   "link": "https://mc.merill.net/message/MC1585902",
-   "summary": "Browser use is now enabled by default in Copilot Cowork, allowing web tasks without manual activation. Rollout starts December 15, 2026 (Frontier) and January 21, 2027 (worldwide). Existing security policies apply, with user consent required. Admins can manage or restrict browser use via Microsoft 365 settings and…",
-   "published": "2026-12-09T23:12:48+00:00"
   },
   {
    "id": "d9c13cdcd19f",
@@ -363,62 +419,6 @@
    "link": "https://mc.merill.net/message/MC1222978",
    "summary": "Microsoft 365 Copilot dashboard adds a public preview of user-day export for de-identified daily usage metrics over 28 days, requiring 50+ licenses and company-level access. Available mid-May 2026 (Preview) and end-January 2027 (General Availability), it aids short-term adoption analysis with no new access controls…",
    "published": "2026-12-07T19:54:08+00:00"
-  },
-  {
-   "id": "2e301b552c61",
-   "title": "MC1583027: New guidance for running AI at the edge on Windows IoT Enterprise",
-   "link": "https://mc.merill.net/message/MC1583027",
-   "summary": "What and why:Microsoft has published new guidance to help organizations build and deploy local AI experiences on Windows IoT Enterprise. The guidance covers Windows ML, Foundry Local, and Windows AI APIs, helping organizations choose an approach based on their models, hardware, performance, and deployment…",
-   "published": "2026-12-07T18:07:28+00:00"
-  },
-  {
-   "id": "6688929609f9",
-   "title": "MC1485054: Microsoft Entra App Gallery: Self-service onboarding for new applications",
-   "link": "https://mc.merill.net/message/MC1485054",
-   "summary": "Microsoft Entra App Gallery introduces self-service onboarding for new applications, enabling ISVs to validate SSO and provisioning integrations, manage submissions, and track status via the Microsoft Entra admin center. Public preview is available now; general availability begins February 2027. No action required for…",
-   "published": "2026-12-07T17:49:04+00:00"
-  },
-  {
-   "id": "1f339c2726d4",
-   "title": "MC1519866: Microsoft Teams: Phishing detection for messaging",
-   "link": "https://mc.merill.net/message/MC1519866",
-   "summary": "Microsoft Teams' AI-powered phishing detection rollout, paused as of December 7, 2026, analyzes conversation context to identify phishing and deceptive behavior without retaining message content. No admin action is needed; warnings may appear after validation. Additional protections apply for Teams mobile users in…",
-   "published": "2026-12-07T17:35:09+00:00"
-  },
-  {
-   "id": "11785f4ed9bf",
-   "title": "MC1536065: Microsoft 365 Copilot: Suggestions to continue in another Copilot experience",
-   "link": "https://mc.merill.net/message/MC1536065",
-   "summary": "Microsoft 365 Copilot Chat will suggest switching to a better-fit Copilot mode (e.g., Cowork) based on user prompts, attaching chat context to the new mode. Rollout starts mid-November 2026. No admin action is required, but informing users and reviewing access policies is recommended.",
-   "published": "2026-12-07T17:24:43+00:00"
-  },
-  {
-   "id": "8bb63f3aace2",
-   "title": "MC1582730: Power Platform - Planned maintenance",
-   "link": "https://mc.merill.net/message/MC1582730",
-   "summary": "We have scheduled your Power Platform environment for planned service maintenance. This maintenance is intended to provide increased stability, reliability, and performance for your business-critical applications and environments. Maintenance downtime duration: Up to 10 minutes Maintenance window start: December 10…",
-   "published": "2026-12-07T14:51:55+00:00"
-  },
-  {
-   "id": "d176d6fcc5b3",
-   "title": "MC1582700: Power Apps - Information regarding the end of availability for Test Studio",
-   "link": "https://mc.merill.net/message/MC1582700",
-   "summary": "On April 2, 2027, Test Studio will no longer be available. How does this affect me? Makers and administrators will no longer be able to create, edit, manage, or run tests in Test Studio. We will have a phased deprecation for this feature:February 5, 2027 - Tests cannot be created or edited. Tests can still run and…",
-   "published": "2026-12-07T14:20:11+00:00"
-  },
-  {
-   "id": "e88fef8d34b5",
-   "title": "MC1470884: Microsoft Purview eDiscovery: Select user-owned SharePoint Embedded containers as a data source",
-   "link": "https://mc.merill.net/message/MC1470884",
-   "summary": "Microsoft Purview eDiscovery will support selecting user-owned SharePoint Embedded containers as data sources for cases, searches, and holds starting mid-December 2026. This enables discovery of content from Microsoft Loop, Copilot Pages, and Notebooks, enhancing compliance investigations without granting extra…",
-   "published": "2026-12-05T00:22:28+00:00"
-  },
-  {
-   "id": "f5b52aa2da3d",
-   "title": "MC1579701: Copilot Cowork: Create on-brand documents and decks with your Brand Kits",
-   "link": "https://mc.merill.net/message/MC1579701",
-   "summary": "Microsoft Copilot Cowork will enable users to create documents and decks using brand kits that apply colors, fonts, and brand voice automatically. Rolling out worldwide by December 2026, this feature requires no admin action and uses existing brand kit access and governance settings.",
-   "published": "2026-12-04T18:52:39+00:00"
   }
  ]
 }

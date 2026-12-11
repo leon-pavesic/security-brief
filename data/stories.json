@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "1574aa8c14c3",
-   "source": "ars",
-   "source_name": "Ars Technica Security",
-   "official": false,
-   "source_type": "news",
-   "title": "The NSA's six steps to prepare for post-quantum cryptography",
-   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-   "published": "2026-12-03T22:46:16+00:00",
-   "summary": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars' Dan Goodin covered what's behind the announcement, what remains unclear, and whether there's cause for alarm. For administrators on the front lines who need to act, a…",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [
-    "For systems that cannot receive the needed updates immediately, steps should be taken to isolate the systems and create a mitigation plan to either get them updated or upgrade to compatible hardware.",
-    "Hybrid key exchanges should follow the IETF’s RFC 10024 specifications as needed, and all weaker elliptic-curve and deprecated Diffie-Hellman (DH) options should be removed.",
-    "Firmware, software, and update packages should be re-signed with new algorithms, and configurations should be stripped of references to obsolete certificate chains and trust anchors.",
-    "Anything that cannot be updated should be logged in the mitigation plan as a potential risk."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3a60597f214b",
    "source": "ars",
    "source_name": "Ars Technica Security",
@@ -39,6 +18,29 @@
     "The company recommends moving to one that is compliant with the Commercial National Security Algorithm Suite (CNSA) 1.0 system.",
     "Certificate authorities have just over three months to issue new keys, after which website operators will have to update their certificates.",
     "However, if a site uses HTTP Strict Transport Security and for some reason doesn’t update its certificates, it would not be accessible via Chrome at all after the cutoff."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "bd9b3d478c77",
+   "source": "ars",
+   "source_name": "Ars Technica Security",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "published": "2026-12-10T21:02:53+00:00",
+   "summary": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as…",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "If a system wasn’t patched on the 8th, it should probably be considered already compromised.”",
+    "This is notable because even if organizations apply Microsoft’s patches for CVE-2026-142748, threat actors would remain on their systems.",
+    "Administrators should ensure all machines are patched and carefully inspect their infrastructure for signs NemesIIS was exploited.",
+    "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware."
    ],
    "instructions_checked": true
   },
@@ -62,27 +64,6 @@
    "instructions_checked": true
   },
   {
-   "id": "8a75a1e1860b",
-   "source": "ars",
-   "source_name": "Ars Technica Security",
-   "official": false,
-   "source_type": "news",
-   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-   "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-   "published": "2026-12-03T19:28:02+00:00",
-   "summary": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form the linchpin for…",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [
-    "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography.",
-    "A: The NSA is directing agencies to “immediately accelerate the transition to post-quantum cryptography (PQC).” Strictly speaking, the advisory is directed at owners, operators, and vendors of national security systems .",
-    "The NSA is vague on the reason for the advisory other than saying that “Frontier [AI] companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use.",
-    "Q: So are there any new recommendations or changes from previous statements?"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "91bd585cf664",
    "source": "windows-blog",
    "source_name": "Windows Experience Blog",
@@ -100,50 +81,6 @@
     "National Security Agency’s December 2 advisory , make it clear that moving the web to post-quantum cryptography (PQC) has become more urgent.",
     "We recommend sites choose a CA that complies with CNSA 1.0 .",
     "Site owners should check the key of CA certificates in your site’s chain, including the root."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a54ecd4c99e8",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Autodesk Desktop Connector Sync-Probleme nach Windows 11 Nov. 2026-Update",
-   "link": "https://borncity.com/blog/2026/12/04/autodesk-desktop-connector-probleme-nach-windows-11-nov-2026-update/",
-   "published": "2026-12-04T06:18:56+00:00",
-   "summary": "Nach der Installation des Windows-Sicherheitsupdates vom November 2026 (KB5132061) oder des Hotpatch-Updates vom November 2026 (KB5132043) kann es auf Rechnern mit Windows 11 zu Problemen mit dem Autodesk Desktop Connector kommen. Dann scheitert die Synchronisierung aktualisierter Dateien aus der Cloud, … Weiterlesen…",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "November 2026 das kumulative Update KB5132061 sowie das Hotpatch Update KB5132043 für Windows 11 24H2 – 26H2 veröffentlicht.",
-    "Produkt: Windows SDK für Windows 11 Problemtyp: Entwicklung von Systemdiensten Problemuntertyp: Cloud Filter API Anfrage: Workaround aus dem internen KB5138279",
-    "Für Unternehmensgeräte steht laut Microsoft eine Abhilfemaßnahme (Workaround) zur Verfügung.",
-    "peter0815 zu Windows 11 Update KB5127936: Boot-Probleme durch PxHlpa64.sys bestätigt"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "869a217c5655",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Windows 11 Update KB5127936: Boot-Probleme durch PxHlpa64.sys bestätigt",
-   "link": "https://borncity.com/blog/2026/12/04/windows-11-update-kb5127936-boot-probleme-durch-pxhlpa64-sys-bestaetigt/",
-   "published": "2026-12-03T23:01:00+00:00",
-   "summary": "Das Update KB5127936 von Ende Oktober 2026 (oder spätere Updates) können bei Windows 11 24H2-26H2 zu Boot-Problemen führen. Ursache ist eine Treiberdatei PxHlpa64.sys, die in bestimmten Versionen mit der unter Windows 11 aktualisierten Virtual Based Security (VBS) kollidiert. Nun hat … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "2026 Update KB5132061 Windows 11: Preview-Update KB5127936 fixt Remote Desktop-Probleme (Fehler 0xC000000D)",
-    "Das Update KB5127936 von Ende Oktober 2026 (oder spätere Updates) können bei Windows 11 24H2-26H2 zu Boot-Problemen führen.",
-    "Einige Nutzer von Windows 11 25H2 oder 26H2 gerieten nach der Installation des kumulativen Update KB5132061 vom 10.",
-    "Ist Windows 11 durch das installierte Update in einer Boot-Schleife gefangen und startet nicht mehr, schlägt Microsoft im Support-Beitrag einen Workaround über das Windows Recovery Environment vor."
    ],
    "instructions_checked": true
   },
@@ -531,6 +468,70 @@
    "instructions_checked": true
   },
   {
+   "id": "4c37fac6a543",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Inoffizielle Windows 0patch Fixes für NemesIIS-Schwachstelle (CVE-2026-142748)",
+   "link": "https://borncity.com/blog/2026/12/11/inoffizielle-windows-0patch-fixes-fuer-nemesiis-schwachstelle-cve-2026-142748/",
+   "published": "2026-12-11T05:06:00+00:00",
+   "summary": "Microsoft hat zum 10. Dezember 2026 einige Out-of-Band-Updates für die.NET Schwachstelle CVE-2026-142748 (NemesIIS) veröffentlicht, denn es gibt massive Angriffe auf den IIS. Alte Windows-Versionen bekommen keine Updates mehr. ACROS Security hat daher Micropatches für seinen 0patch-Agenten zum Schließen von ……",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Die Windows-Updates vom Dezember 2026 brachten auch einen Patch für CVE-2026-142748, die oben erwähnte, kritische Sicherheitslücke im .NET Framework.",
+    "Allerdings fallen viele ältere Windows-Systeme, die nicht mehr im Support sind, aus dem Microsoft Patch-Zyklus. Ältere Systeme wie Windows Server 2008 R2, 2012 und 2012 R2 erhalten keine .NET Framework-Updates und sind weiterhin gefährdet.",
+    "Der Micropatch fängt daher eine böswillige Anfrage in der Datei nativerd.dll (Native Code Configuration Reader) ab, sodass ein einziger Patch pro Windows-Build alle installierten .NET-Versionen abdeckt.",
+    "Dezember 2026 einige Out-of-Band-Updates für die .NET Schwachstelle CVE-2026-142748 (NemesIIS) veröffentlicht\" — Das Out-of-Band Update vom 10.Dezember war gegen CVE-2026-105519."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "57a2e214836a",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Windows Out-of-Band-Updates für IIS-Schwachstelle CVE-2026-105519 (10.12.2026)",
+   "link": "https://borncity.com/blog/2026/12/11/windows-out-of-band-updates-fuer-iis-schwachstelle-cve-2026-105519-10-12-2026/",
+   "published": "2026-12-10T23:02:30+00:00",
+   "summary": "Nur zwei Tage nach dem Dezember 2026-Patchday (8. Dezember 2026) hat Microsoft sogenannte Out-of-Band-Updates für verschiedene Windows-Versionen freigegeben. Diese sollen die Schwachstelle CVE-2026-105519 im Internet Information Server (IIS) schließen. Es ist ein separates Update zu den Updates vom 8.10.2026. Die ……",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Microsoft weist in nachfolgendem Tweet sowie dem Beitrag Customer guidance for the out-of-band IIS security update CVE-2026-105519 auf das außerplanmäßige Update hin.",
+    "Redmond empfiehlt Kunden dringend, das Update umgehend, beginnend mit IIS-Servern, die mit dem Internet verbunden sind, und/oder auf denen sensible oder geschäftskritische Anwendungen gehostet werden, zu installieren.",
+    "[Internet Information Services (IIS)] Sicherheit: Dieses außerplanmäßige Update behebt CVE-2026-105519, eine Sicherheitslücke in IIS, die es einem nicht authentifizierten Angreifer ermöglichen könnte, bestimmte Zugriffsbeschränkungen für Anwendungen zu umgehen.",
+    "Dezember 2026 veröffentlichten kumulativen Update für das .NET Framework, das die Sicherheitslücke CVE-2026-142748 behebt."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "70cdbce553f2",
+   "source": "google-threat-intel",
+   "source_name": "Google Threat Intelligence",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+   "published": "2026-12-10T10:00:00+00:00",
+   "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s…",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/unc6851_attack_pathways.max-1000x1000.png",
+   "cves": [
+    "CVE-2026-56164"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
    "id": "dd1a2b99b743",
    "source": "grahamcluley",
    "source_name": "Graham Cluley",
@@ -570,6 +571,20 @@
     "As always, please don’t neglect to back up your system and or data (ideally, before installing 1,300+ patches), and please leave a note in the comments about any difficulties applying updates from December’s Patch Tuesday."
    ],
    "instructions_checked": true
+  },
+  {
+   "id": "952ecf923075",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector configurations, these messages could pass…",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "d730fe40f336",
@@ -655,7 +670,7 @@
    "source_type": "advisory",
    "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
-   "published": "2026-12-06T09:07:57+00:00",
+   "published": "2026-12-11T09:06:13+00:00",
    "summary": "Information published.",
    "image": null,
    "cves": [
@@ -838,6 +853,22 @@
    "instructions_checked": true
   },
   {
+   "id": "bf2d1b15824d",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
    "id": "7ecc6e01b624",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -871,6 +902,38 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "203ecc60e677",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-118155"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "2eb7bd0fb6f2",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-118158"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "8465c2945558",
@@ -941,6 +1004,150 @@
     "CVE-2026-128173"
    ],
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
+  },
+  {
+   "id": "0623ae1b6987",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132569"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "918332d4a03a",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132570"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "153989050e41",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132571"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "137980120626",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132572"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "a61b88d90bf3",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132573"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "51804a5a4aff",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132575"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "ab52124bca9f",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132576"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "ba62066d45f7",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132577"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "41601733b8ee",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-132578"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "c3dbe13e86b3",
@@ -1217,6 +1424,54 @@
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
   },
   {
+   "id": "ee04530921ff",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-139917"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "d4bd0eedf87b",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-139921"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "edd817dd5f75",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-139933"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
    "id": "dfda7a508010",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -1265,6 +1520,22 @@
     "CVE-2026-144363"
    ],
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
+  },
+  {
+   "id": "dbf0a418f3a0",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
+   "image": null,
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "7e68001c6ba4",
@@ -1329,6 +1600,54 @@
     "CVE-2026-145709"
    ],
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
+  },
+  {
+   "id": "0ed5802afa6c",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-145711"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "45221d509e84",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+   "image": null,
+   "cves": [
+    "CVE-2026-145712"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
+   "id": "c242a591b248",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+   "image": null,
+   "cves": [
+    "CVE-2026-145713"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "5e0071a48d98",
@@ -1582,6 +1901,27 @@
    "instructions_checked": true
   },
   {
+   "id": "901aa98df3c5",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "published": "2026-12-10T20:37:18+00:00",
+   "summary": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control. In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by…",
+   "image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LUFiTlMxVg?image-dimensions=999x560&amp;revision=5",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "The Attack Investigation Agent reconstructs the full attack story, including Classification, Confidence level, timeline, affected entities, scope, and impact, and recommends next steps.",
+    "Run Extract threat intelligence on a relevant threat article to assess its relevance and get hunting queries and defensive recommendations.",
+    "These playbooks produce findings and ranked recommendations.",
+    "These milestones below provide a recommended adoption cadence, with actual timing dependent on your environment."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "948d6f5b32c2",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1797,6 +2137,26 @@
    "first_seen": "2026-12-08T13:32:18.387833+00:00"
   },
   {
+   "id": "a51ebae2e51f",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "published": "2026-12-11T07:06:30+00:00",
+   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "(Requires a specific feature must be configured: Large Scale NAT (LSN), stateful NAT64, an IP-in-IP/GRE/VXLAN/Geneve tunnel, the DHCP client (OFF by default), LLDP, SASP / LB Workload Manager, HA, or a cluster netprofile with IPv6 source IP)",
+    "However, with Citrix devices being an attractive target for attackers in the past, it's essential that users move quickly to apply the updates.",
+    "\"Citrix strongly recommends upgrading because the released software contains additional security fixes designed to enhance the security posture of NetScaler,\" the company said."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "a4097a314387",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1828,29 +2188,6 @@
     "In at least one case, the phishing pages come with instructions that guide the victim to turn off Google Play Protect , an always-on security system built into Android that scans the device for harmful apps, enables the option to install apps from unknown sources, and ultimately grants it accessibility permissions.",
     "The Android version of UltraMob employs a dropper (\"com.smart.scan.installer\") that's used to install the main payload (\"com.smart.scan\"), as well as update it.",
     "\"The dropper-installation technique circumvents Google's Restricted Settings , which block sideloaded apps from obtaining Accessibility privileges.\""
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "bfc8b50758ad",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "published": "2026-12-03T18:23:43+00:00",
-   "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
-   "cves": [
-    "CVE-2026-139281"
-   ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [
-    "The one-line upstream fix reached mainline Linux in 7.4-rc1 on November 1, and Red Hat's security advisory rates the flaw Critical.",
-    "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.",
-    "A kernel erratum for Red Hat Enterprise Linux 8 shipped today, and AlmaLinux published the matching update.",
-    "The technical details have been public since August 22, when Jérémy Jean, the researcher who wrote the fix, posted it to the Linux kernel mailing list ( patch submission )."
    ],
    "instructions_checked": true
   },
@@ -1892,6 +2229,22 @@
     "\"For example, temporarily disable access to the service with upstream firewalls, disable the vulnerable component(s) or restrict access to only the organization's IP range.\""
    ],
    "instructions_checked": true
+  },
+  {
+   "id": "e05dc292a20c",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "published": "2026-12-10T18:44:25+00:00",
+   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287]…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "134cf6f58fbc",
@@ -1982,6 +2335,27 @@
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
    "instructions": [
     "(The story was updated after publication to rectify the links used by the operators to probe the reachability of GitHub and GitLab and remove the researcher’s name at their request.)"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a10399d12c89",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "published": "2026-12-11T08:13:21+00:00",
+   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "Donald Cook, an engineering manager at GitLab, opened a wording change yesterday titled \"Updated AI context to recommend instead of require\".",
+    "The researcher published a workaround that rewrites server responses to strip the lines; it was tested on a single container and is not a supported fix.",
+    "The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time.",
+    "A researcher who writes under the name Mubelotix and runs a self-managed instance disclosed the block yesterday."
    ],
    "instructions_checked": true
   },
@@ -2078,28 +2452,6 @@
    "first_seen": "2026-12-10T02:52:44.112822+00:00"
   },
   {
-   "id": "00eb51171ea8",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "published": "2026-12-04T04:19:14+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
-   "cves": [
-    "CVE-2026-87887"
-   ],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [
-    "Customers who are on version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix, while a fixed build is being prepared.",
-    "\"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel and WHM deployments,\" Acronis said in its advisory.",
-    "In light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies are required to apply fixes for the flaw by December 17, 2026."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "7609e1ac9654",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2132,6 +2484,25 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhko0z3lSrYJ4YOdLxJpTCcgvHnXGUVshQnkJXRa9xKe9dRG3ZhmCMaoLCuYEL1Xz3iM3VI5uLR30GmgO8ZQ_GR173PdlV9aBlkHtWOZnkQurFAwMvyXbZp2sBEz-Ze_HHqHGvhwd-nWTunvMa-jHDdwt7mKLG2y1STGoYCdXTjtRe70d45FlYHZPd1gVEE/s1600/opencode.png",
    "cves": [],
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
+  },
+  {
+   "id": "7a2c7fe020c7",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "published": "2026-12-11T06:35:13+00:00",
+   "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "The company's technical analysis calls the campaign \"a meaningful shift\" from the phishing and SIM-swap fraud that has long dominated Italian online banking, because it needs no help from the victim beyond the initial install.",
+    "A companion program installed with it can run commands on the whole computer, so the safest fix is to wipe the device and reset banking passwords from a clean one."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8ca80c056943",
@@ -2238,6 +2609,29 @@
    "instructions_checked": true
   },
   {
+   "id": "9675ffafb6da",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "published": "2026-12-11T05:03:54+00:00",
+   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "\"Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint,\" Microsoft said in an advisory.",
+    "\"We're aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts,\" Microsoft said.",
+    "Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by December 13, 2026.",
+    "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "21cec637880a",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2275,27 +2669,6 @@
    "first_seen": "2026-12-10T02:52:44.112822+00:00"
   },
   {
-   "id": "d90d73473f8a",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "published": "2026-12-04T07:26:58+00:00",
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [
-    "Zimbra released version 10.1.22 the same day, but the update covers five flaws in the bundled NGINX proxy and, according to the researchers, none of the outstanding findings.",
-    "The vendor blocked the main path for such grants in the 10.1.20 release on July 20, which its advisories describe as fixing an authorization issue in mailbox delegation.",
-    "Creating the grant takes an account that already has authority over the target mailbox, and the recipient must be a local account on the same server.",
-    "Zimbra's security advisories page does not list the newer CVE identifiers, and it cautions that older unsupported versions often carry the same vulnerabilities."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "50afcaf81d82",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2312,6 +2685,22 @@
     "Chrome and Mozilla both recommend that server operators turn on hybrid key agreement with X25519MLKEM768, and any site whose certificate chain includes a P-256 CA key needs a replacement to stay trusted in Chrome after March 15."
    ],
    "instructions_checked": true
+  },
+  {
+   "id": "781c85401a2d",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "published": "2026-12-10T18:18:28+00:00",
+   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "a4330164b881",
@@ -2345,6 +2734,20 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg",
    "cves": [],
    "first_seen": "2026-12-08T02:24:27.371717+00:00"
+  },
+  {
+   "id": "5788999d8be2",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "published": "2026-12-10T17:43:18+00:00",
+   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "5c89b66aa0e5",
@@ -2391,6 +2794,25 @@
     "CVE-2026-125690"
    ],
    "first_seen": "2026-12-08T02:24:27.371717+00:00"
+  },
+  {
+   "id": "b8d2019336fb",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "published": "2026-12-11T07:19:57+00:00",
+   "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "That attack used a zero-click flaw in Apple's Messages app, fixed in iOS 18.3.1, and the report described no way to survive a restart or an update.",
+    "The lab assesses that the February access came through an Apple service, which the report does not name, and that changes Apple has made since then mitigate those entry points."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "138887a2efe2",
@@ -2459,6 +2881,20 @@
    "first_seen": "2026-12-10T02:52:44.112822+00:00"
   },
   {
+   "id": "2871dee3b193",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "published": "2026-12-10T18:07:02+00:00",
+   "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
    "id": "7e2d51d3e332",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2476,24 +2912,6 @@
     "The 5.10 and 5.15 long-term branches were retired last week, so anyone still on them should move to a supported branch or a vendor kernel that backports the fix.",
     "On its advisory pages , the company rates each flaw Moderate and calls the effect a denial of service, saying neither one grants higher privileges.",
     "Update to a fixed kernel on each affected branch, check both CVEs separately, and confirm the running kernel after rebooting."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "f826bc33c8c8",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "published": "2026-12-04T07:08:57+00:00",
-   "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [
-    "Other organizations not covered by the ban should notify the government within 24 hours of making a ransom payment."
    ],
    "instructions_checked": true
   },
@@ -2728,25 +3146,6 @@
    "instructions_checked": true
   },
   {
-   "id": "af273c212a77",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "European Commission: Meta likely broke the law by allowing scam ads",
-   "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-   "published": "2026-12-03T20:18:00+00:00",
-   "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-   "image": "https://cms.therecord.media/uploads/dole777_g_Pet7_Pdx_I1_Q_unsplash_aa1f5e15fc.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The investigation indicates the fraudulent ads have garnered billions of impressions inside the EU, according to a commission press release , which focused on risk assessment and mitigation shortcomings by Meta."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "e8a306d3c5fd",
    "source": "therecord",
    "source_name": "The Record",
@@ -2867,6 +3266,20 @@
    "instructions_checked": true
   },
   {
+   "id": "fd233be8ebdc",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "link": "https://therecord.media/national-cyber-director-trump",
+   "published": "2026-12-10T18:45:00+00:00",
+   "summary": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+  },
+  {
    "id": "e4915617cbe5",
    "source": "therecord",
    "source_name": "The Record",
@@ -2938,6 +3351,25 @@
    "first_seen": "2026-12-08T02:24:27.371717+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "7206042e032f",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+   "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+   "published": "2026-12-10T22:01:00+00:00",
+   "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
+   "image": "https://cms.therecord.media/uploads/iphone_1_5b8ae2e305.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "“Citizen Lab’s findings indicate that these measures may not be enough to get rid of Paragon’s spyware,” she said via text. “Not only can it silently attack your phone, but you may not be able to remove it easily… This makes Paragon’s spyware extremely dangerous.”"
+   ],
    "instructions_checked": true
   },
   {
@@ -3154,6 +3586,28 @@
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
+   "id": "432a74b117e6",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "published": "2026-12-11T08:23:15+00:00",
+   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Windows_Hello-error.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.",
+    "Microsoft blames the sign-in problems on a recent Windows Enhanced Sign-in Security (ESS) requirements update that causes authentication issues with some biometric devices, and it is working on a temporary workaround until a fix is available.",
+    "\"We've identified that a recent update to Windows Enhanced Sign-in Security (ESS) requirements has resulted in some previously supported devices not allowing users to sign in using facial recognition, fingerprint, or a PIN code,\" it added.",
+    "\"As we work to create a fix for this issue, we're validating a potential workaround with a portion of impacted users.\""
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "2ce83e887d1b",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3283,28 +3737,6 @@
    "instructions_checked": true
   },
   {
-   "id": "924e41f241bd",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "published": "2026-12-04T07:37:14+00:00",
-   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Acronis.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "However, while a hotfix is already available for Acronis Backup 1.9.3 for cPanel & WHM, users of version 1.9.4 are advised to downgrade to the previous version and upgrade to Acronis Backup 1.9.3.1031 using the following command:",
-    "According to an advisory issued by Acronis on Thursday, threat actors are now abusing the security issue in attacks targeting the cPanel and WHM backup plugin.",
-    "Acronis also advised customers to check for unexpected changes to protection plans and unknown pre/post commands configured in Backup Options as signs of potential compromise.",
-    "The company urged users of the Acronis Backup extension for Plesk to upgrade their plugin to build 1.8.12-659 as soon as possible."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "22e2fb28a2b5",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3341,26 +3773,6 @@
     "System administrators are recommended to update Apereo CAS to 7.3.8.3 or later, restrict outbound access from CAS instances, and monitor for anomalous child processes spawned by the Java CAS process.",
     "“The likely initial vector was an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo CAS with no assigned CVE, which made it harder for vulnerability scanners and patch management programs to detect or prioritize,” CrowdStrike explains .",
     "Still, the theft of authentication secrets, especially in the second case, is particularly damaging as it could enable the attackers to bypass MFA protections, impersonate users, and gain access to federated applications."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "7545287f0d70",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "published": "2026-12-03T21:39:06+00:00",
-   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/aba-attack.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "CISA orders federal agencies to patch HFS servers by Thursday"
    ],
    "instructions_checked": true
   },
@@ -3568,28 +3980,6 @@
    "instructions_checked": true
   },
   {
-   "id": "13f39e10910a",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "published": "2026-12-03T19:21:39+00:00",
-   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "\"A remote attacker can exploit this vulnerability by sending specially crafted IPv6 packet fragments with long extension headers, causing an internal byte offset calculation to overflow and truncate,\" a Red Hat advisory reads .",
-    "According to the CVE record, the vulnerability was introduced in Linux kernel version 2.6.15, released in January 2006, with technical details of the flaw publicly disclosed in a kernel patch submission in August.",
-    "Linux administrators are advised to install security updates as they become available for their distributions.",
-    "Until patches can be installed, Red Hat recommends mitigating the vulnerability by disabling IPv6 on systems that do not require it."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "53cd409a3d55",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3628,28 +4018,6 @@
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
-   "id": "9f890f579048",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "published": "2026-12-03T21:04:26+00:00",
-   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/07/28/vbulletin.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Forum administrators should apply the security updates as soon as possible.",
-    "Santos also advises admins who cannot install the patch immediately to use a web application firewall (WAF) to block POST requests to /ajax/render/contententry_editor.",
-    "The rule should also block routestring=ajax/render/contententry_editor in both the query string and the request body because vBulletin accepts that alternate routing format.",
-    "The vulnerability has been dubbed vBulletin2Shell and impacts vBulletin versions before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level 1."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "09ee05503634",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3668,27 +4036,6 @@
     "The PWA does not install malware or steal passwords; instead it steers victims to unlicensed offshore casinos, where withdrawals stay blocked until they deposit more.",
     "If you installed one by mistake, delete its icon from your home screen and turn off its notifications in your browser settings (Site settings › Notifications).",
     "Only install apps from the real Google Play or App Store app, never from a link in an ad, and treat any celebrity “casino launch” as a scam."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "c7c62d4ce62d",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "published": "2026-12-04T01:08:48+00:00",
-   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/doordash.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Update 12/3/26: Added a statement from DoorDash and clarified the timeline of the attacks.",
-    "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "CISA orders federal agencies to patch HFS servers by Thursday"
    ],
    "instructions_checked": true
   },
@@ -3734,6 +4081,28 @@
    "instructions_checked": true
   },
   {
+   "id": "2a67482d8c89",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "published": "2026-12-10T23:15:51+00:00",
+   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "SOCRadar recommends that FortiGate administrators audit their devices for unauthorized administrator accounts, suspicious configuration exports, and malicious automation rules, particularly those named \"Automatically Syncing\" or \"Forticloud-Sync.\"",
+    "Organizations that discover any evidence of a compromise are advised to rebuild affected devices, rotate administrator, VPN, and LDAP credentials, reissue VPN certificates, and restrict access to management interfaces.",
+    "The exposed server contained tools to steal additional credentials, access VMware vCenter servers, exploit Veeam backup infrastructure, and disable endpoint security software.",
+    "Emperador ransomware uses new SystemKiller tool to disable security"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "2bc4ae3d49c2",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3749,28 +4118,6 @@
    "image_checked": true,
    "instructions": [
     "Although all of the above plugins should be treated as potentially compromised, Wordfence confirmed actual exploitation only for Kubio."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "8d874a183ff4",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "published": "2026-12-03T22:14:03+00:00",
-   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The general recommendation to keep safe from fake apps is to download business tools only from the vendor’s official page, and avoid products from unknown publishers or those with few reviews.",
-    "Saleh spotted the campaign and tested some of the apps to find that the malicious behavior was built into the apps and required no post-install updates.",
-    "“Their answer was that malicious apps are out of scope and that the App Store team has other mitigating procedures to remove repeating offenders.”",
-    "Microsoft rolls out Entra ID MFA checks to block automated fraud"
    ],
    "instructions_checked": true
   },
@@ -3985,6 +4332,27 @@
    "instructions_checked": true
   },
   {
+   "id": "f905860283a3",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "published": "2026-12-11T07:04:46+00:00",
+   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/USCYBERCOM-headpic.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "\"As the department continually develops and executes plans to upgrade our systems, we are currently instituting planned, highly coordinated upgrades to modernize and strengthen different Department of War unclassified information networks,\" a Defense Department spokesperson told the NBC.",
+    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "1d8e19e4666e",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4126,6 +4494,28 @@
    "image_checked": true
   },
   {
+   "id": "df5ee73f28a9",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "published": "2026-12-10T20:18:19+00:00",
+   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2024/01/26/microsoft-red-header.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "We accelerated the development and release of an out-of-band security update to address this issue and help protect customers,\" a Microsoft spokesperson told BleepingComputer.",
+    "\"We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.\"",
+    "Microsoft is also advising administrators to investigate potentially compromised IIS servers running classic ASP.NET on .NET Framework for the theft of ASP.NET machine keys.",
+    "While administrators should rotate compromised machine keys, doing so alone will not mitigate any existing breaches, and compromised systems need to be investigated."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "db9c48056cd7",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4265,6 +4655,50 @@
    "instructions_checked": true
   },
   {
+   "id": "1b4ba6ffeb55",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "published": "2026-12-10T22:37:40+00:00",
+   "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Palo Alto Networks says it is aware of attempts to exploit unpatched PAN-OS devices that lacked the recommended mitigations.",
+    "For users of the older releases or anyone who cannot apply the available updates immediately, the vendor recommends replacing SAML authentication with alternative authentication methods across affected services.",
+    "\"Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode,\" Palo Alto Networks says in a security advisory .",
+    "Palo Alto Networks also noted that a partial mitigation would be to restrict access to management interfaces and Captive Portal to trusted internal IP addresses."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "5e68968e1c4f",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "published": "2026-12-10T21:38:10+00:00",
+   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "One impacted water utility went offline, others lost system pressure and switched to manual operations, and some issued advisories instructing the public to boil the water for safety.",
+    "On July 30, CISA issued an advisory alerting the water sector to cyberattacks targeting exposed Rockwell Automation PLCs.",
+    "I think life in prison should be mandatory for these bad actors once convicted.",
+    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "615ac2f8fed8",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4339,6 +4773,21 @@
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
+  },
+  {
+   "id": "a5106e5cf597",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "published": "2026-12-10T19:39:59+00:00",
+   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true
   },
   {
    "id": "09617e01f3be",
@@ -4482,26 +4931,6 @@
    "instructions_checked": true
   },
   {
-   "id": "e4c28b463b9e",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "published": "2026-12-04T08:38:40+00:00",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths-store.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00",
-   "instructions": [
-    "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "CISA orders federal agencies to patch HFS servers by Thursday"
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "dc67830f2927",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4577,6 +5006,25 @@
     "CVE-2026-52910"
    ],
    "first_seen": "2026-12-10T02:52:44.112822+00:00"
+  },
+  {
+   "id": "2ab185040f37",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability…",
+   "image": null,
+   "cves": [
+    "CVE-2026-0342",
+    "CVE-2026-105519",
+    "CVE-2026-136858",
+    "CVE-2026-147577"
+   ],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "9330b5f9d1cc",
@@ -4926,22 +5374,6 @@
    "instructions_checked": true
   },
   {
-   "id": "fd6efd20b3ef",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "published": "2026-12-03T21:47:22+00:00",
-   "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "a6a8896269f9",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -4972,6 +5404,20 @@
    "first_seen": "2026-12-04T17:11:58.144241+00:00",
    "instructions": [],
    "instructions_checked": true
+  },
+  {
+   "id": "ec1a682247b7",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+   "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+   "published": "2026-12-10T19:38:50+00:00",
+   "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
    "id": "19945d1a6ce4",
@@ -5054,22 +5500,6 @@
    "instructions_checked": true
   },
   {
-   "id": "b6b9a3276aa8",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "published": "2026-12-03T20:50:06+00:00",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "ac8b0746c5c2",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5102,18 +5532,18 @@
    "instructions_checked": true
   },
   {
-   "id": "6107bed1cb4b",
+   "id": "0588752629ed",
    "source": "darkreading",
    "source_name": "Dark Reading",
    "official": false,
    "source_type": "news",
-   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "published": "2026-12-03T21:23:04+00:00",
-   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=720&quality=80&disable=upscale",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "published": "2026-12-10T21:43:49+00:00",
+   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5134,18 +5564,18 @@
    "instructions_checked": true
   },
   {
-   "id": "ef77bd9e0205",
+   "id": "7d6af53ad999",
    "source": "darkreading",
    "source_name": "Dark Reading",
    "official": false,
    "source_type": "news",
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "published": "2026-12-03T22:27:31+00:00",
-   "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "title": "Who Knew DNA Could Secure Data Storage?",
+   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+   "published": "2026-12-10T20:38:29+00:00",
+   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5178,22 +5608,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8808aab5acecc1e4/6b17f8c088818e8633833b0f/iot-nils-ackermann-alamy.png?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
-  },
-  {
-   "id": "c304995626e0",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "published": "2026-12-03T22:51:31+00:00",
-   "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb0f38534a7fbde65/6b09fb329a352d89bff89079/industrial-water-system-Contributor_4045-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "instructions": [],
-   "instructions_checked": true
   },
   {
    "id": "167a8a0811fe",
@@ -5559,28 +5973,6 @@
    "instructions_checked": true
   },
   {
-   "id": "1e6bab83f990",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "published": "2026-12-04T08:02:45+00:00",
-   "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-04T08:16:18.374209+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Until they are released, users are advised to downgrade to 1.9.3 to apply the available fixes as soon as possible.",
-    "Per the advisory, the zero-day can be exploited by remote, unprivileged attackers.",
-    "Plesk users should install the update manually if it does not show in the Plesk Extension Catalog yet.",
-    "According to the company, users should also check for unexpected changes to protection plans and for unknown commands configured in Backup Options."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "ced844d08b70",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5848,23 +6240,6 @@
    "instructions_checked": true
   },
   {
-   "id": "3aae7f73c268",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "published": "2026-12-04T08:54:17+00:00",
-   "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2023/10/F5-Vulnerability.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "5e146d23aaed",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5893,6 +6268,23 @@
     "CVE-2026-147577"
    ],
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
+  },
+  {
+   "id": "3ca338a17dba",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "published": "2026-12-11T08:15:39+00:00",
+   "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2024/04/FBI-Surveillance.jpg",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "406fce11dab4",
@@ -6088,6 +6480,28 @@
     "We recommend that organizations patch internet-facing IIS servers as quickly as possible, restart them as Microsoft advises, and implement mitigating controls for any systems that can’t be patched immediately,” he added.",
     "Ahead of disclosure, Searchlight Cyber and OpenAI deployed coordinated mitigations with Cloudflare and Akamai, and Microsoft published interim Azure WAF rules for organizations that cannot patch and restart their servers immediately.",
     "Just hours after Microsoft published its December 2026 Patch Tuesday advisories, WatchTowr warned that threat actors had already started exploiting CVE-2026-142748 in the wild. “It’s hard to overstate just how large the attack surface is for a vulnerability like this."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "4682b140e99c",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "published": "2026-12-11T08:56:38+00:00",
+   "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
+   "cves": [],
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Microsoft also recommends configuring recommended custom Azure WAF rules for Azure Front Door, Azure Application Gateway, or Azure Application Gateway for Containers as a mitigation until deploying the security update.",
+    "These are administrator-controlled settings that are not present in every deployment. “An unauthenticated attacker could exploit this vulnerability without user interaction by sending a specially crafted network request to an affected IIS application,” Microsoft explains in its advisory .",
+    "The tech giant urges customers to apply the security update as soon as possible, prioritizing internet-facing IIS servers and systems running sensitive or business-critical applications.",
+    "Rotate any compromised machine keys using Microsoft-supported guidance,” Microsoft notes."
    ],
    "instructions_checked": true
   },
