@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "bf2d1b15824d",
+   "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+   "summary": "In the Security Updates table, added Microsoft Visual Studio 2017 version 15.9, Microsoft Visual Studio 2019 version 16.11, Microsoft Visual Studio 2022 version 17.14, and Microsoft Visual Studio 2026 versions 18.11 and 18.13 because these products are also affected by this vulnerability. Microsoft strongly recommends…",
+   "published": "2026-12-11T16:00:00+00:00"
+  },
+  {
+   "id": "9971c216f084",
+   "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+   "summary": "Affected software updated with new package information.",
+   "published": "2026-12-11T16:00:00+00:00"
+  },
+  {
+   "id": "e5b1d3878f59",
+   "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+   "summary": "Corrected security updates table. This is an informational change only.",
+   "published": "2026-12-11T16:00:00+00:00"
+  },
+  {
+   "id": "377bf5d26cd5",
+   "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+   "summary": "Corrected security updates table. This is an informational change only.",
+   "published": "2026-12-11T16:00:00+00:00"
+  },
+  {
    "id": "4b6f1cc6802d",
    "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
@@ -146,34 +174,6 @@
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
    "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog…",
    "published": "2026-12-10T16:00:00+00:00"
-  },
-  {
-   "id": "f8f45bd95d62",
-   "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
-   "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
-   "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
-   "id": "dfda7a508010",
-   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-   "summary": "Removed incorrectly added rows from the Security Updates table. This is an informational change only.",
-   "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
-   "id": "cc81c25b1530",
-   "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
-   "summary": "Added FAQ information. This is an informational change only.",
-   "published": "2026-12-09T16:00:00+00:00"
-  },
-  {
-   "id": "7e68001c6ba4",
-   "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
-   "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
-   "published": "2026-12-08T16:00:00+00:00"
   }
  ]
 }
