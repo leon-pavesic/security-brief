@@ -57,30 +57,6 @@
    "first_seen": "2026-12-12T02:24:25.827890+00:00"
   },
   {
-   "id": "9507079e5dcb",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "FRITZ patcht CVE-2026-98432 in ersten FRITZ!Boxen",
-   "link": "https://borncity.com/blog/2026/12/05/fritz-patcht-cve-2026-98432-in-fritzboxen/",
-   "published": "2026-12-05T08:05:30+00:00",
-   "summary": "Der Hersteller FRITZ rollt mit einem FRITZ!OS Update wohl einen Sicherheitsfix für die Remote Execution-Schwachstelle CVE-2026-98432 im Linux der mit FRITZ!OS erster FRITZ!Boxen aus. Mir ist seit Tagen FRITZ!OS 8.51 für die FRITZ!Box 7590 angeboten worden, enthält aber keinen Fix. … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2024/01/image-8.png",
-   "cves": [
-    "CVE-2026-98432"
-   ],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Mitigation – Routerseitig – Vorweg : Das derzeit technisch sauberste ist ein Update durch Hersteller.",
-    "Der Hersteller FRITZ rollt mit einem FRITZ!OS Update wohl einen Sicherheitsfix für die Remote Execution-Schwachstelle CVE-2026-98432 im Linux der mit FRITZ!OS erster FRITZ!Boxen aus.",
-    "Für die mögliche Nutzung durch eine Fritzbox spricht das angekündigte Update durch Fritz selbst.",
-    "Anfang des Monats hat mir die hier verwendet FRITZ!Box 7590 signalisiert, dass ein Update auf FRITZ!OS 8.51 anstehen würde – was ich dann auch installieren ließ."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "81a6e1ff88c8",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -454,9 +430,15 @@
    "link": "https://borncity.com/blog/2026/12/11/sicherheits-news-zum-11-12-2026/",
    "published": "2026-12-11T15:57:29+00:00",
    "summary": "Hier noch eine Sammlung kurzer Sicherheits-News zum 11. Dezember 2026, die mir die letzten Stunden untergekommen sind. So gab es am 9. Dezember 2026 Sicherheitsupdates von Apache und NGINX. Eine Cisco Secure Email Gateway RCE-Schwachstelle wird angegriffen. Cloud-Anbieter HashiCorp und … Weiterlesen → Quelle",
-   "image": null,
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Cisco has already deployed mitigations that are within Cisco's management.\" Antworten",
+    "IIS-Schwachstelle CVE-2026-105519: Microsoft veröffentlicht Notfall-Update News 12."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "57a2e214836a",
@@ -573,7 +555,9 @@
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “…",
    "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/cryptomus-heleket-appeal.png",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "952ecf923075",
@@ -626,25 +610,6 @@
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
-  },
-  {
-   "id": "ca429aa527bf",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-   "published": "2026-12-05T09:14:29+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2023-1531"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "6ad3309e026e",
@@ -799,63 +764,6 @@
    "instructions_checked": true
   },
   {
-   "id": "c7433b924f3c",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-   "published": "2026-12-05T09:17:09+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-7533"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "00217aaa8123",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
-   "published": "2026-12-05T09:17:18+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2025-10502"
-   ],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "9a47de3b1767",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
-   "published": "2026-12-05T09:14:58+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2025-6558"
-   ],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "bf2d1b15824d",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -973,7 +881,8 @@
    ],
    "first_seen": "2026-12-12T02:24:25.827890+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f8f45bd95d62",
@@ -1024,7 +933,10 @@
    "cves": [
     "CVE-2026-125590"
    ],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "377bf5d26cd5",
@@ -1040,7 +952,10 @@
    "cves": [
     "CVE-2026-126522"
    ],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "f53f5d1d8b02",
@@ -2112,28 +2027,6 @@
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
-   "id": "a1ce6eda0fee",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "published": "2026-12-05T05:51:09+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
-   "cves": [
-    "CVE-2026-80325"
-   ],
-   "first_seen": "2026-12-05T07:29:51.860688+00:00",
-   "instructions": [
-    "\"An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance,\" Microsoft said in an advisory released this week.",
-    "Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities ( KEV ) catalog, giving federal agencies time till December 7, 2026, to patch them.",
-    "\"For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM,\" it added."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3da0b34c8060",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2182,27 +2075,6 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg",
    "cves": [],
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
-  },
-  {
-   "id": "bf5b1116b5d1",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "published": "2026-12-05T05:55:22+00:00",
-   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
-   "cves": [],
-   "first_seen": "2026-12-05T07:29:51.860688+00:00",
-   "instructions": [
-    "Every website is assessed to be a clone of the legitimate support page, incorporating two extra buttons that offer the ability to download or install a program named \"Smart Scan.\" Regardless of the button clicked, both actions lead to the download of an APK file containing the Android version of the spyware.",
-    "In at least one case, the phishing pages come with instructions that guide the victim to turn off Google Play Protect , an always-on security system built into Android that scans the device for harmful apps, enables the option to install apps from unknown sources, and ultimately grants it accessibility permissions.",
-    "The Android version of UltraMob employs a dropper (\"com.smart.scan.installer\") that's used to install the main payload (\"com.smart.scan\"), as well as update it.",
-    "\"The dropper-installation technique circumvents Google's Restricted Settings , which block sideloaded apps from obtaining Accessibility privileges.\""
-   ],
-   "instructions_checked": true
   },
   {
    "id": "738d16ee7a81",
@@ -2369,27 +2241,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2ce1bfce29ed",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published": "2026-12-05T11:17:01+00:00",
-   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
-   "cves": [],
-   "first_seen": "2026-12-04T17:11:58.144241+00:00",
-   "instructions": [
-    "Let's Encrypt, citing the advisory, published its own algorithm recommendations yesterday.",
-    "Two further recommendations are separate tasks: moving a site's own server keys off P-256 and enabling hybrid key agreement with X25519MLKEM768 to protect the traffic itself.",
-    "In an incident notice published yesterday, it said it highly discourages intermediates that chain up to its GTSR4 root and the GlobalSign ECC Root CA - R4, and it recommends moving to RSA certificates under GTS R1.",
-    "National Security Agency advised an immediate move to post-quantum cryptography for national security systems, citing private disclosures of discoveries that affect the security of some cryptographic systems in use."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "ef865790853a",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2422,27 +2273,11 @@
    "cves": [
     "CVE-2026-145705"
    ],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
-  },
-  {
-   "id": "d4d78b40951e",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "published": "2026-12-05T11:04:59+00:00",
-   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
-   "cves": [
-    "CVE-2026-58072"
-   ],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
    "instructions": [
-    "To defend against the threat, users are advised to update to version 8.5.0 , released on October 26, 2026.",
-    "For vulnerable instances that are publicly accessible, users are recommended to check for web shells and SSH keys.",
-    "If immediate patching is not an option, it's essential to restrict direct internet access to the affected systems."
+    "In light of probing attempts targeting the flaw, organizations are advised to prioritize applying Microsoft's December Windows security updates, specifically on internet-facing IIS servers.",
+    "HTTP/2 or HTTP/3 must be enabled (HTTP/2 is the default for HTTPS sites on IIS 10)",
+    "It was patched by Microsoft as part of its December 2026 Patch Tuesday updates."
    ],
    "instructions_checked": true
   },
@@ -2531,6 +2366,27 @@
    "instructions_checked": true
   },
   {
+   "id": "9fa454409913",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "published": "2026-12-12T10:53:27+00:00",
+   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "instructions": [
+    "Yesterday's update to its security bulletin is the first to report that customers were affected.",
+    "They advise making a list of the credentials stored in workspace variables and variable sets, looking for secrets in Terraform state, and noting which user, team, organization, and agent tokens are in use.",
+    "Before yesterday's update, the Aikido researchers published readiness steps for HCP Terraform customers.",
+    "The steps are preparation: they let a customer rotate credentials quickly if the company confirms that customer secrets were taken."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "8ca80c056943",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2583,7 +2439,14 @@
    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "instructions": [
+    "A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.",
+    "Together, these sources connect what the application does with what each user should be allowed to do.",
+    "In the store, the agent forged an unsigned JSON Web Token (JWT) claiming merchant-admin permissions and sent it to /orders/ready-to-ship, an endpoint that should verify a token before trusting the identity it claims.",
+    "The next test was whether checkout would enforce that price or accept a different amount from the buyer."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "31259a415776",
@@ -2607,6 +2470,27 @@
    "instructions_checked": true
   },
   {
+   "id": "eb9f99f2e292",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published": "2026-12-12T11:48:35+00:00",
+   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "instructions": [
+    "The recommended destination is a new recovery phrase generated on the device running version 2.6.0.",
+    "Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected.",
+    "They should move Taproot funds now to a Native SegWit (bc1q) account, with a fee high enough to confirm quickly, and not use Taproot on the old account again.",
+    "Holders of Ordinals, inscriptions, or Runes should first move those to a new recovery phrase with a wallet that supports Ordinals, and then move the remaining bitcoin."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "053de5e9cbbe",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2624,6 +2508,26 @@
    "instructions": [
     "The kernel's CVE team assigns an ID automatically once a fix reaches a stable tree, and its documentation calls the approach \"overly cautious,\" noting that many entries will not apply to any given system.",
     "Debian accepted a kernel based on 6.1.194, the upstream release that includes the fix for the port flaw, into its bookworm security update channel yesterday."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d304b035c868",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "published": "2026-12-12T09:44:28+00:00",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "instructions": [
+    "The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse.",
+    "Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine.",
+    "The rest of the report's hardening advice consists of Defender product settings and a firewall rule to block or restrict outbound RDP connections to public networks."
    ],
    "instructions_checked": true
   },
@@ -2668,6 +2572,27 @@
     "\"We're aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts,\" Microsoft said.",
     "Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by December 13, 2026.",
     "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a998381d83f7",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "published": "2026-12-12T10:10:06+00:00",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "instructions": [
+    "\"Key generation alone is not completed rotation,\" the guidance says: every node must use the new keys, and users may need to sign in again.",
+    "If you cannot install the updates yet, restrict access to the servers, apply the Azure WAF rules published by the company, and, for NemesIIS, turn off legacy path handling in .NET Framework 4.x applications.",
+    "The company's advice is to apply those temporary controls while planning an upgrade.",
+    "The provider advises taking the sites offline or removing them from the internet."
    ],
    "instructions_checked": true
   },
@@ -2901,24 +2826,6 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBEHOZVVRowm3KL29EyL4s-jmWUdig5nBgaXhxA9pyGTvrSMfXntIirVVPGXc4zY510rxObz1I9Cl7FlzwLm2FZ99zxlxlYW1adfG7wRABzJ4fYJAxlrCNqfDHqlDpeOBpYEetPUqPYJfjfcd70BmP1AFoWY5Zi_P6jokT8T0JNYXowJlXyxWN5FFx4JI/s1600/powershell-bit.jpg",
    "cves": [],
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
-  },
-  {
-   "id": "615036abdf2c",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "The State of Cybersecurity in the Age of AI",
-   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "published": "2026-12-05T11:16:48+00:00",
-   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
-   "cves": [],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "instructions": [
-    "BARR Advisory helps organizations establish, manage, and assess cybersecurity and compliance programs through advisory services, managed services, security assessments, and GRC engineering."
-   ],
-   "instructions_checked": true
   },
   {
    "id": "e1edf236ba72",
@@ -3324,11 +3231,12 @@
    "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
    "published": "2026-12-11T16:28:00+00:00",
    "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/passport_kit_formerly_convertkit_unsplash_5b58a920c0.jpg",
    "cves": [],
    "first_seen": "2026-12-12T02:24:25.827890+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "8df47c6e1f14",
@@ -3510,25 +3418,6 @@
    "first_seen": "2026-12-08T02:24:27.371717+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "e9582ce9b08c",
-   "source": "grahamcluley",
-   "source_name": "Graham Cluley",
-   "official": false,
-   "source_type": "news",
-   "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
-   "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
-   "published": "2026-12-05T12:11:20+00:00",
-   "summary": "Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.",
-   "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/woolworths.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "image_checked": true,
-   "instructions": [
-    "As such, all Everyday Rewards members should be on high alert for suspicious emails or text messages they receive."
-   ],
    "instructions_checked": true
   },
   {
@@ -3790,6 +3679,25 @@
    "instructions_checked": true
   },
   {
+   "id": "eb2a7f886e20",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "published": "2026-12-12T15:16:54+00:00",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "d889040e2603",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4007,28 +3915,6 @@
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
-   "id": "09ee05503634",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "published": "2026-12-05T14:10:19+00:00",
-   "summary": "",
-   "image": "https://www.bleepstatic.com/content/posts/2026/12/04/ctm360-famebait.jpg",
-   "cves": [],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The operators have switched to PWAs: websites that install like apps, with a home-screen icon, a full-screen view and push notifications.",
-    "The PWA does not install malware or steal passwords; instead it steers victims to unlicensed offshore casinos, where withdrawals stay blocked until they deposit more.",
-    "If you installed one by mistake, delete its icon from your home screen and turn off its notifications in your browser settings (Site settings › Notifications).",
-    "Only install apps from the real Google Play or App Store app, never from a link in an ad, and treat any celebrity “casino launch” as a scam."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3e6a960f865f",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4239,28 +4125,6 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-12T02:24:25.827890+00:00"
-  },
-  {
-   "id": "3a40f2d15c4d",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "published": "2026-12-05T15:05:15+00:00",
-   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg",
-   "cves": [],
-   "first_seen": "2026-12-05T16:36:30.466936+00:00",
-   "image_checked": true,
-   "instructions": [
-    "We should have communicated this information earlier,\" the company said.",
-    "In the meantime, GL.iNet has released security firmware updates for affected routers and KVM devices and recommends that customers update their firmware and change potentially exposed credentials.",
-    "Those who suspect their devices were compromised should reinstall the firmware without retaining existing settings.",
-    "However, in a December 4 incident update , GL.iNet acknowledged that connections to 170.39.226.219 between November 20 and November 21, including reverse shells, were part of its own investigation and remediation efforts."
-   ],
-   "instructions_checked": true
   },
   {
    "id": "cfee0fa1eeb2",
@@ -4498,6 +4362,25 @@
    "image_checked": true,
    "instructions": [
     "In a security update published Friday, Mixpanel said the incident began earlier this week and impacted a subset of its customers."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "45b7d51f5c3c",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "published": "2026-12-12T14:10:19+00:00",
+   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps.",
+   "image": "https://www.bleepstatic.com/content/posts/2026/12/09/mobile-app-attack.jpg",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
    ],
    "instructions_checked": true
   },
@@ -4774,9 +4657,17 @@
    "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
    "published": "2026-12-11T15:01:11+00:00",
    "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/posts/2026/12/09/cell-towers-cape.jpg",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Telecom should be no different, and the report should cover the network itself, not just a billing portal.",
+    "SIM and number changes must be initiated by authorized company administrators.",
+    "On Android, connectivity checks leave the VPN tunnel even with \"Block connections without VPN\" on.",
+    "Employees will tend to disable any VPN that breaks their hotel Wi-Fi."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "081b0cf5ae6e",
@@ -5712,6 +5603,20 @@
    "instructions_checked": true
   },
   {
+   "id": "4431184d0b9b",
+   "source": "grahamcluley",
+   "source_name": "Graham Cluley",
+   "official": false,
+   "source_type": "news",
+   "title": "Emperador ransomware: What you need to know",
+   "link": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
+   "published": "2026-12-11T07:22:31+00:00",
+   "summary": "Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00"
+  },
+  {
    "id": "dedb8d5ba319",
    "source": "msblog",
    "source_name": "Microsoft Security Blog",
@@ -5729,6 +5634,30 @@
     "Microsoft recommends the following actions to contain this threat and reduce opportunities for similar intrusions.",
     "CAPTCHA pages should not require opening Run, Windows Terminal, or PowerShell and pasting commands.",
     "Validate generated summaries and recommended actions against the underlying telemetry before taking response actions."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "48aed1f145d6",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "published": "2026-12-12T03:20:24+00:00",
+   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-24.webp",
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748"
+   ],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "instructions": [
+    "Reduce exposure while updating: Restrict network access and apply Azure Web Application Firewall mitigations where applicable.",
+    "Apply these requirements to supported managed client applications, as recommended by the original ARTEX article.",
+    "Apply both security updates now, and don’t stop at the patch.",
+    "Apply both updates, restart affected servers, and verify deployment."
    ],
    "instructions_checked": true
   },
@@ -5929,6 +5858,23 @@
    "instructions_checked": true
   },
   {
+   "id": "0bfc6bbd4394",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "published": "2026-12-12T10:06:50+00:00",
+   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-12T17:08:49.463970+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "a52a5978c310",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5974,7 +5920,9 @@
    "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "4939b7216228",
@@ -6263,7 +6211,13 @@
    "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "instructions": [
+    "The breach began on May 18, when an employee’s Nx Console extension for Visual Studio Code received a malicious automatic update in a supply chain attack.",
+    "It also replaced a compromised GitHub Enterprise Server software update signing key in response to the incident.",
+    "GitHub is strengthening restrictions on employee software extensions, developing mechanisms to automatically disable suspicious access tokens, and improving protection for workflow audit records."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "3ca338a17dba",
@@ -6326,9 +6280,15 @@
    "link": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
    "published": "2026-12-11T14:00:00+00:00",
    "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/IBM-Quantum.jpg",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The NSA’s advisory followed disclosures from AI companies regarding discoveries affecting the security of some cryptographic systems currently in use.",
+    "AI advances add urgency to post-quantum migration IBM’s update comes just over a week after the US National Security Agency (NSA) urged owners, operators and vendors of national security systems to immediately accelerate their transition to post-quantum cryptography."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "0ceda0ab8370",
@@ -6354,9 +6314,12 @@
    "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
    "published": "2026-12-11T15:25:18+00:00",
    "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "b002b83678ac",
@@ -6736,9 +6699,17 @@
    "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
    "published": "2026-12-11T14:15:00+00:00",
    "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
    "cves": [],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "image_checked": true,
+   "instructions": [
+    "And boards should be asking them before an incident, not during one.",
+    "Any time you introduce something new into a critical area, you should review and rehearse again.",
+    "Boards should ask management to identify the operations the business cannot afford to lose, how long each can remain unavailable, and when recovery was last tested.",
+    "The same scrutiny should extend to contractors and suppliers because they’re the adjacent insiders who may sit outside your organization but inside your systems."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e8b37d47f56a",

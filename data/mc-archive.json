@@ -1,6 +1,111 @@
 {
  "items": [
   {
+   "id": "c3404f593c1d",
+   "title": "MC1588807: Microsoft SharePoint: Create sites with Copilot using Site Builder",
+   "link": "https://mc.merill.net/message/MC1588807",
+   "summary": "Microsoft SharePoint introduces Site Builder with Copilot, allowing users to create sites by describing their needs and confirming AI-generated plans. Rollout starts mid-October 2026 (public preview) and completes late December 2026 (general availability). No admin action is required; existing site creation settings…",
+   "published": "2026-12-12T00:50:37+00:00"
+  },
+  {
+   "id": "48e514220923",
+   "title": "MC1588801: Microsoft Purview: Introducing a new role and role group to support long-running operations",
+   "link": "https://mc.merill.net/message/MC1588801",
+   "summary": "Microsoft Purview introduces the Data Classification Contributor role and role group for long-running operations, assigned only to a Purview-managed agent after Global Administrator consent. Rollout starts January 2027. Administrators should not assign this role manually but update documentation and monitor related…",
+   "published": "2026-12-12T00:43:22+00:00"
+  },
+  {
+   "id": "abcde14921f4",
+   "title": "MC1532253: Enhanced Copilot and AI controls for meetings",
+   "link": "https://mc.merill.net/message/MC1532253",
+   "summary": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. Rollout begins January 2027. Existing settings will be auto-mapped; admins should update scripts and inform teams accordingly. No data…",
+   "published": "2026-12-11T22:26:28+00:00"
+  },
+  {
+   "id": "a8eccacd0058",
+   "title": "MC1588616: Out-of-band update released to address an issue affecting applications using Bluetooth hands-free calling",
+   "link": "https://mc.merill.net/message/MC1588616",
+   "summary": "Microsoft has released a Windows out-of-band (OOB) update to address an issue affecting applications using Bluetooth hands-free calling. After installing the December 2026 Windows security update, devices which use Bluetooth Hands-Free Profile (HFP) might be unable to make or receive calls. This includes Microsoft…",
+   "published": "2026-12-11T22:12:30+00:00"
+  },
+  {
+   "id": "389de3ade84e",
+   "title": "MC1450133: Microsoft Entra: Users can register a passkey or passwordless sign-in as their first multifactor authentication method",
+   "link": "https://mc.merill.net/message/MC1450133",
+   "summary": "Microsoft Entra will allow users to register passkeys or passwordless sign-in as their first multifactor authentication method, removing the need to register weaker methods first. The rollout begins mid-December 2026, improving phishing-resistant authentication adoption with admin controls via existing policies.",
+   "published": "2026-12-11T21:59:18+00:00"
+  },
+  {
+   "id": "2ebc511291ba",
+   "title": "MC1450134: Microsoft Entra: Windows Hello for Business and macOS Platform SSO as standalone MFA factors",
+   "link": "https://mc.merill.net/message/MC1450134",
+   "summary": "Microsoft Entra will recognize Windows Hello for Business and macOS Platform SSO as standalone MFA factors starting December 2026, allowing these methods to satisfy MFA requirements without additional passkeys. Users’ credentials will auto-register as passkeys, enhancing phishing resistance. No configuration changes…",
+   "published": "2026-12-11T21:56:11+00:00"
+  },
+  {
+   "id": "7d54ad2a8a88",
+   "title": "MC1588605: Dynamics 365 Contact Center - Configure agent non-response timeout rules",
+   "link": "https://mc.merill.net/message/MC1588605",
+   "summary": "We are announcing the ability to configure agent non-response timeout rules in Dynamics 365 Contact Center. This feature will reach public preview on January 11, 2027. How does this affect me? With this feature, administrators can configure a timer for an agent's unanswered turn and automatically send informational…",
+   "published": "2026-12-11T21:46:58+00:00"
+  },
+  {
+   "id": "5861e6fc258c",
+   "title": "MC1166852: Microsoft Viva Copilot Analytics launches new agent dashboard",
+   "link": "https://mc.merill.net/message/MC1166852",
+   "summary": "The Microsoft Viva Copilot Agent Dashboard preview ends January 15, 2027, and will not reach general availability. After this date, the dashboard and its export features will be unavailable. Users should export data before then. Agent reporting continues via the Agent 365 Dashboard in Viva Insights.",
+   "published": "2026-12-11T21:35:26+00:00"
+  },
+  {
+   "id": "583ea368a072",
+   "title": "MC1288531: Microsoft Viva - Copilot Analytics: Export agent data from the Agent Dashboard",
+   "link": "https://mc.merill.net/message/MC1288531",
+   "summary": "The Microsoft Viva Copilot Agent Dashboard export feature remains in preview until January 15, 2027, after which it will be discontinued and not move to general availability. Eligible users should export historical de-identified agent data before this date. The Agent 365 export remains available.",
+   "published": "2026-12-11T21:34:30+00:00"
+  },
+  {
+   "id": "a7d888e07711",
+   "title": "MC1588533: VBScript deprecation: Frequently asked questions",
+   "link": "https://mc.merill.net/message/MC1588533",
+   "summary": "What and why:If you use Visual Basic Scripting Edition (VBScript), prepare for phase 2 of its deprecation. Phase 2 will begin in 2027 with the next annual feature update for Windows 11. At that point, VBScript will be available as a feature on demand (FOD) disabled by default. A new article with frequently asked…",
+   "published": "2026-12-11T20:03:03+00:00"
+  },
+  {
+   "id": "28801fa45900",
+   "title": "MC1221453: Microsoft Purview | eDiscovery – Advanced review set explorer",
+   "link": "https://mc.merill.net/message/MC1221453",
+   "summary": "Microsoft Purview eDiscovery (Premium) introduces the Advanced Review Set Explorer with Kusto Query Language (KQL) for advanced data analysis alongside existing KeyQL. Public preview starts February 2026; general availability in July 2027. The feature is enabled by default without affecting current workflows or…",
+   "published": "2026-12-11T19:15:47+00:00"
+  },
+  {
+   "id": "0f21655e1e78",
+   "title": "MC1588463: 30-Day Reminder: Windows Server 2016 reaches the end of extended support on January 13, 2027",
+   "link": "https://mc.merill.net/message/MC1588463",
+   "summary": "On January 13, 2027, all editions of Windows Server 2016 will reach the end of extended support. The January 2027 Windows security update will be the last update provided during extended support. After that date, monthly security updates will continue only for Windows Server 2016 devices enrolled in Extended Security…",
+   "published": "2026-12-11T18:00:15+00:00"
+  },
+  {
+   "id": "76dec5527b67",
+   "title": "MC1588460: 30-Day Reminder: Windows 10 Enterprise LTSC 2021 will reach end of updates on January 13, 2027",
+   "link": "https://mc.merill.net/message/MC1588460",
+   "summary": "On January 13, 2027, Windows 10 Enterprise LTSC 2021 and Windows 10 IoT Enterprise LTSC 2021 will reach the end of mainstream support. The January 2027 Windows security update will be the last update provided during mainstream support. After that date:Windows 10 Enterprise LTSC 2021: Monthly security updates will…",
+   "published": "2026-12-11T18:00:10+00:00"
+  },
+  {
+   "id": "b0d2ad8c2a4b",
+   "title": "MC1588459: 30-day reminder: Hardening changes for ReFS volumes on removable media",
+   "link": "https://mc.merill.net/message/MC1588459",
+   "summary": "What and why:Microsoft is making hardening changes to the Resilient File System (ReFS). The changes improve the security posture of Windows by adding visibility into unsupported external ReFS configurations and by providing controls to block affected volumes. The changes apply to all supported Windows platforms in…",
+   "published": "2026-12-11T18:00:06+00:00"
+  },
+  {
+   "id": "8c1c8869211f",
+   "title": "MC1465763: Microsoft Entra: Prepare for Microsoft to disable unused or unsuccessful SMS first-factor sign-in",
+   "link": "https://mc.merill.net/message/MC1465763",
+   "summary": "Microsoft will disable SMS first-factor sign-in in Microsoft Entra tenants with no successful or only unsuccessful SMS sign-ins in the past 30 days, starting mid-September 2026 through December 2026. SMS for MFA and password reset remains unaffected. Admins should review and update authentication policies accordingly.",
+   "published": "2026-12-11T17:30:06+00:00"
+  },
+  {
    "id": "77f3e9a2220f",
    "title": "MC1587455: An updated version of the December 2026 Scan Cab is available",
    "link": "https://mc.merill.net/message/MC1587455",
@@ -162,13 +267,6 @@
    "published": "2026-12-09T17:27:38+00:00"
   },
   {
-   "id": "abcde14921f4",
-   "title": "MC1532253: Enhanced Copilot and AI controls for meetings",
-   "link": "https://mc.merill.net/message/MC1532253",
-   "summary": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—to provide clearer, more granular control over AI features and transcription in meetings. Rollout begins mid-January 2027, with automatic migration of existing settings and no required admin action…",
-   "published": "2026-12-09T17:19:25+00:00"
-  },
-  {
    "id": "cc6e1de61d32",
    "title": "MC1546438: Action may be required: Claude models in Copilot are coming into the EU Data Boundary and will be enabled by default",
    "link": "https://mc.merill.net/message/MC1546438",
@@ -321,104 +419,6 @@
    "link": "https://mc.merill.net/message/MC1556107",
    "summary": "Microsoft Defender now includes a Similar cases tab on incident pages, listing up to 20 related incidents to help analysts identify patterns. The Associated incidents card is renamed Recommended correlations. This update is available worldwide with no action required. It integrates Microsoft Sentinel's similar…",
    "published": "2026-12-08T17:50:56+00:00"
-  },
-  {
-   "id": "583ea368a072",
-   "title": "MC1288531: Microsoft Viva - Copilot Analytics: Export agent data from the Agent Dashboard",
-   "link": "https://mc.merill.net/message/MC1288531",
-   "summary": "Microsoft Viva will add an export feature in the Agent Dashboard for eligible users with 50+ Copilot licenses to download de-identified agent usage data for up to six months. Rollout starts late May 2026 (preview) and mid-November 2026 (general availability). Admins can manage or disable this feature.",
-   "published": "2026-12-08T17:48:50+00:00"
-  },
-  {
-   "id": "bc5bbc2afbec",
-   "title": "MC1173208: Microsoft Copilot Analytics: Data export public preview for Copilot metrics in the Copilot dashboard",
-   "link": "https://mc.merill.net/message/MC1173208",
-   "summary": "Microsoft is introducing a default-on public preview of a new export feature in the Copilot Dashboard for users with full company-level access. It allows downloading de-identified, weekly Copilot usage metrics from the past six months to analyze adoption, optimize licensing, and support AI strategies.",
-   "published": "2026-12-08T17:46:32+00:00"
-  },
-  {
-   "id": "7f0eae5f3d20",
-   "title": "MC1449180: Microsoft Purview: Data Loss Prevention and auto-labeling support for non-Microsoft applications",
-   "link": "https://mc.merill.net/message/MC1449180",
-   "summary": "Microsoft Purview will support Data Loss Prevention and auto-labeling for non-Microsoft applications like Google Workspace, Box, and Salesforce via Microsoft Defender for Cloud Apps connectors. Administrators can create and manage related policies starting public preview in mid-March 2027, with general availability by…",
-   "published": "2026-12-08T17:36:07+00:00"
-  },
-  {
-   "id": "b5c7f68c302f",
-   "title": "MC1429018: Microsoft Teams: Meeting memory file generation",
-   "link": "https://mc.merill.net/message/MC1429018",
-   "summary": "Microsoft Teams will generate AI meeting memory files to capture key meeting insights, enhancing Microsoft 365 Copilot and Facilitator responses while ensuring privacy. Rollout starts February 2027 with admin controls available four weeks prior. Files are stored securely in SharePoint, governed by retention policies…",
-   "published": "2026-12-08T17:28:06+00:00"
-  },
-  {
-   "id": "ffe9ad20912f",
-   "title": "MC1009930: Microsoft Teams: Distinguish invites among Attendee, Presenter, and Co-organizer emails",
-   "link": "https://mc.merill.net/message/MC1009930",
-   "summary": "Microsoft Teams will send separate event invites based on participant roles (Attendee, Presenter, Co-organizer). Organizers receive role-specific emails, enabling distinct invites for town hall attendees. Rollout begins February 2027 with no admin action needed; user notification and documentation updates are…",
-   "published": "2026-12-08T17:24:20+00:00"
-  },
-  {
-   "id": "30d546ce1111",
-   "title": "MC1583201: Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
-   "link": "https://mc.merill.net/message/MC1583201",
-   "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Chats with only MTO users remain blocked. Rollout starts December 2026 (preview) and January 2027 (general). No admin action needed; inform users accordingly.",
-   "published": "2026-12-07T23:02:06+00:00"
-  },
-  {
-   "id": "712fcbbf5a93",
-   "title": "MC1583200: Microsoft 365 Copilot: Improved validation feedback for custom people connectors",
-   "link": "https://mc.merill.net/message/MC1583200",
-   "summary": "Microsoft 365 Copilot will improve validation feedback for custom people connectors starting January 2027, providing earlier, clearer error reporting for data issues without changing data requirements. This helps developers identify and fix data quality problems during ingestion, enhancing visibility and control. No…",
-   "published": "2026-12-07T23:01:02+00:00"
-  },
-  {
-   "id": "555673ddc417",
-   "title": "MC1583198: External bot detection and activity reports in Admin Center",
-   "link": "https://mc.merill.net/message/MC1583198",
-   "summary": "Microsoft Teams will introduce new admin reports and enhanced audit logs to monitor external meeting bots, providing visibility into bot detection, access outcomes, and activity trends. These tools support security, compliance, and governance by helping administrators investigate and manage external bot participation…",
-   "published": "2026-12-07T22:59:19+00:00"
-  },
-  {
-   "id": "78c75f7af8f0",
-   "title": "MC1583195: Restrict External Email sharing for Copilot",
-   "link": "https://mc.merill.net/message/MC1583195",
-   "summary": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026.",
-   "published": "2026-12-07T22:57:43+00:00"
-  },
-  {
-   "id": "e107cf4e6c4e",
-   "title": "MC1488841: Microsoft Outlook: Update to default blocked file types in OwaMailboxPolicy",
-   "link": "https://mc.merill.net/message/MC1488841",
-   "summary": "Starting January 2027, Outlook on the web and new Outlook for Windows will block.msix and.msixbundle file types by default in OwaMailboxPolicy to enhance security. Organizations using these file types should whitelist them before rollout; no action is needed otherwise.",
-   "published": "2026-12-07T22:30:37+00:00"
-  },
-  {
-   "id": "5303abb5565f",
-   "title": "MC1574656: Sign in Improvements for Entra accounts using Authenticator App",
-   "link": "https://mc.merill.net/message/MC1574656",
-   "summary": "Starting December 2026, iOS sign-in with Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names but not credentials. Users should keep their old phone during setup. Update help-desk guidance accordingly; no compliance issues noted.",
-   "published": "2026-12-07T22:23:17+00:00"
-  },
-  {
-   "id": "99dcab7c4e31",
-   "title": "MC1488844: Updated My Task experience in Planner",
-   "link": "https://mc.merill.net/message/MC1488844",
-   "summary": "Microsoft Planner's My Tasks experience will be redesigned for clearer navigation, better task organization, and streamlined task creation. The update rolls out worldwide from late December 2026 to mid-January 2027, requires no user action, and preserves existing tasks and settings.",
-   "published": "2026-12-07T22:15:55+00:00"
-  },
-  {
-   "id": "25569a3519e9",
-   "title": "MC1488845: Private tasks now stored in your private plan in Planner",
-   "link": "https://mc.merill.net/message/MC1488845",
-   "summary": "Starting late December 2026, private tasks in Microsoft Planner will be stored in users' private Planner plans instead of Microsoft To Do, enabling richer Planner features while keeping tasks private. Existing tasks remain visible, no admin action is needed, and compliance processes may require review.",
-   "published": "2026-12-07T22:13:01+00:00"
-  },
-  {
-   "id": "d42a910fa8a4",
-   "title": "MC1222978: Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
-   "link": "https://mc.merill.net/message/MC1222978",
-   "summary": "Microsoft 365 Copilot dashboard adds a public preview of user-day export for de-identified daily usage metrics over 28 days, requiring 50+ licenses and company-level access. Available mid-May 2026 (Preview) and end-January 2027 (General Availability), it aids short-term adoption analysis with no new access controls…",
-   "published": "2026-12-07T19:54:08+00:00"
   }
  ]
 }
