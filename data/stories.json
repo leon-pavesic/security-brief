@@ -64,25 +64,6 @@
    "instructions_checked": true
   },
   {
-   "id": "81a6e1ff88c8",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "BSI Bilanz zu 1 Jahr NIS-2",
-   "link": "https://borncity.com/blog/2026/12/06/bsi-bilanz-zu-1-jahr-nis-2/",
-   "published": "2026-12-06T17:20:42+00:00",
-   "summary": "Seit dem 6. Dezember 2025 gilt die europäische NIS-2-Richtlinie auch in Deutschland. Das Bundesamt für Sicherheit in der Informationstechnik (BIS) hat nach einem Jahr eine positive Bilanz gezogen. Wofür steht NIS-2? NIS steht für steht für Network and Information Security. … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2018/11/Para.jpg",
-   "cves": [],
-   "first_seen": "2026-12-06T21:24:17.293434+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Neueste Kommentare Stefan R. zu Grommunio Update vom 05.12.2026 endet mit http Error 500"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "2fec6c0c753e",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -477,6 +458,23 @@
    "instructions_checked": true
   },
   {
+   "id": "2c029086a4b3",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Sicherheitsvorfälle Reisebuchungen: Jugendherbergen, FeWo, Premier Inn",
+   "link": "https://borncity.com/blog/2026/12/13/sicherheitsvorfaelle-reisebuchungen-jugendherbergen-fewo-premier-inn/",
+   "published": "2026-12-13T01:49:20+00:00",
+   "summary": "Es gibt neue Fälle von Sicherheitsvorfällen bei Reise- bzw. Übernachtungsbuchungen, die mir die letzten Tage untergekommen sind. Ein Leser hat WhatsApp-Phishing-Nachrichten bei einer Buchung über Booking.com/FeWo bekommen und ist auf den Betrug hereingefallen. Ich habe den Fall mal etwas ausführlicher … Weiterlesen →…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-13T22:45:37.976437+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "557dc367cbc9",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -582,23 +580,7 @@
    "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector configurations, these messages could pass…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
-  },
-  {
-   "id": "d730fe40f336",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
-   "published": "2026-12-06T09:18:01+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2021-24112"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -661,44 +643,6 @@
    "image_checked": true
   },
   {
-   "id": "86c02e90f015",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
-   "published": "2026-12-06T09:10:05+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-21626"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "2e22adc27b6f",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
-   "published": "2026-12-06T09:10:11+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-21907"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "62edbeeada79",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -737,44 +681,6 @@
    "instructions_checked": true
   },
   {
-   "id": "e8d4641eb7cb",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
-   "published": "2026-12-06T09:14:37+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-4058"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "92035e94244c",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
-   "published": "2026-12-06T09:14:56+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-4558"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "bf2d1b15824d",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -788,7 +694,10 @@
    "cves": [
     "CVE-2026-105519"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7ecc6e01b624",
@@ -807,25 +716,6 @@
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
   },
   {
-   "id": "c84faf9461ad",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
-   "published": "2026-12-06T09:07:01+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "203ecc60e677",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -839,7 +729,10 @@
    "cves": [
     "CVE-2026-118155"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "2eb7bd0fb6f2",
@@ -855,23 +748,7 @@
    "cves": [
     "CVE-2026-118158"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
-  },
-  {
-   "id": "8465c2945558",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium: CVE-2026-1220 Race in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
-   "published": "2026-12-06T09:11:29+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-1220"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -998,7 +875,10 @@
    "cves": [
     "CVE-2026-132569"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "918332d4a03a",
@@ -1014,7 +894,10 @@
    "cves": [
     "CVE-2026-132570"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "153989050e41",
@@ -1030,7 +913,10 @@
    "cves": [
     "CVE-2026-132571"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "137980120626",
@@ -1046,7 +932,10 @@
    "cves": [
     "CVE-2026-132572"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "a61b88d90bf3",
@@ -1062,7 +951,10 @@
    "cves": [
     "CVE-2026-132573"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "51804a5a4aff",
@@ -1078,7 +970,9 @@
    "cves": [
     "CVE-2026-132575"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "ab52124bca9f",
@@ -1094,7 +988,9 @@
    "cves": [
     "CVE-2026-132576"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "ba62066d45f7",
@@ -1110,7 +1006,9 @@
    "cves": [
     "CVE-2026-132577"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "41601733b8ee",
@@ -1126,7 +1024,9 @@
    "cves": [
     "CVE-2026-132578"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "c3dbe13e86b3",
@@ -1416,7 +1316,9 @@
    "cves": [
     "CVE-2026-139917"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "d4bd0eedf87b",
@@ -1432,7 +1334,9 @@
    "cves": [
     "CVE-2026-139921"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "edd817dd5f75",
@@ -1448,7 +1352,9 @@
    "cves": [
     "CVE-2026-139933"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "dfda7a508010",
@@ -1514,7 +1420,9 @@
    "cves": [
     "CVE-2026-145693"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7e68001c6ba4",
@@ -1629,25 +1537,6 @@
    "first_seen": "2026-12-11T09:06:59.262087+00:00"
   },
   {
-   "id": "5e0071a48d98",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
-   "published": "2026-12-06T09:06:57+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-21413"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "294fc65b3915",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -1712,120 +1601,6 @@
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
   },
   {
-   "id": "de87e99040e6",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87489: Memory corruption in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
-   "published": "2026-12-06T09:27:37+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87489"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "a31b79768783",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87536: Use after free in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
-   "published": "2026-12-06T09:27:43+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87536"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "ef87039b45b7",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87587: Use after free in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
-   "published": "2026-12-06T09:27:49+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87587"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "5a71fcf8b476",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87601: Race condition in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
-   "published": "2026-12-06T09:27:55+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87601"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "78a450841f45",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87612: Type confusion in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
-   "published": "2026-12-06T09:28:00+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87612"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "f2398aeee8de",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-87625: Use after free in V8",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
-   "published": "2026-12-06T09:28:06+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-87625"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "ef954700dd11",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -1840,44 +1615,6 @@
     "CVE-2026-87703"
    ],
    "first_seen": "2026-12-09T00:21:09.140539+00:00"
-  },
-  {
-   "id": "f41dd1b49345",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-91728: Integer overflow",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
-   "published": "2026-12-06T09:31:54+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-91728"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "3eb6d8c75753",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-91745: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
-   "published": "2026-12-06T09:32:02+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-91745"
-   ],
-   "first_seen": "2026-12-06T13:16:32.272258+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
   },
   {
    "id": "901aa98df3c5",
@@ -2719,7 +2456,14 @@
    "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
    "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "No fixed orjson release exists, and the researchers recommend moving to another JSON library.",
+    "Older releases may also be affected, the researchers say, and downgrading is not a workaround.",
+    "The researchers recommend moving JSON handling for untrusted data to Python's built-in json module or to pydantic_core where those fit.",
+    "Security fixes for the fork are promised only through May 31, 2027, with no guarantee after that, and the authors advise planning a full migration before the window closes."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5c89b66aa0e5",
@@ -3219,14 +2963,15 @@
    "link": "https://therecord.media/national-cyber-director-trump",
    "published": "2026-12-10T18:45:00+00:00",
    "summary": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/Davies_nomination_47dcc46b92.jpg",
    "cves": [],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [
     "“The government should not be in the business of censoring American voices, even if the government disagrees with American voices,” Davies said, a nod to the GOP-held belief that the Cybersecurity and Infrastructure Security Agency (CISA) overstepped its authority by combating election conspiracy theories.",
     "Still, the “likelihood is higher because we've seen the data showing that we have increased attacks and increased capabilities, and we're fighting against aging infrastructure that must be modernized,” Davies said."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "e4915617cbe5",
@@ -3746,27 +3491,6 @@
    "instructions_checked": true
   },
   {
-   "id": "def52dc26a11",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "published": "2026-12-06T21:27:55+00:00",
-   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg",
-   "cves": [],
-   "first_seen": "2026-12-07T02:45:03.847313+00:00",
-   "image_checked": true,
-   "instructions": [
-    "NebuSec recommends that developers of autonomous AI penetration testing frameworks isolate workers in disposable sandboxes and remove sensitive credentials from their execution environments.",
-    "It is also advisable to restrict outbound network connections and to implement mechanisms that stop parallel workers when a threat is detected.",
-    "NebuSec used a backdoored SDK that the agent is led to install."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "1163ce3ad3d7",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3902,6 +3626,28 @@
     "Legitimate CAPTCHA pages never request users to execute commands, so any such instances should be avoided.",
     "Microsoft also recommends that organizations consider restricting the execution of unauthorized scripts and executables, enabling PowerShell script-block logging, and enforcing Constrained Language Mode where possible.",
     "ClickFix attacks install OpenCode AI agent to steal victim’s data"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "ee9febba20f1",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "published": "2026-12-13T15:26:13+00:00",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg",
+   "cves": [],
+   "first_seen": "2026-12-13T22:45:37.976437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "“For over a year, we’ve challenged the mandate, presenting expert reports and other evidence to support our position that we should not be required to rearchitect a public DNS resolver like 1.1.1.1 for content blocking,” Cloudflare explains .",
+    "Typically, DNS-based blocking requires resolvers to stop resolving targeted domains, but users can circumvent these restrictions by switching to resolvers that do not enforce the blocks.",
+    "Cloudflare’s exit from Belgium follows a similar move by nonprofit DNS provider Quad9, which withdrew its services from France on November 24, after a court order demanded it block sports-piracy domains.",
+    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
    ],
    "instructions_checked": true
   },
@@ -4062,28 +3808,6 @@
     "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.",
     "AI Guardrails and AI Red Team are F5's enterprise AI security products that help block runtime attacks and data leaks, enforce compliance policies, and stress-test AI systems against real-world exploits.",
     "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "af6bbfa027ec",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "published": "2026-12-06T17:23:14+00:00",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
-   "cves": [],
-   "first_seen": "2026-12-06T21:24:17.293434+00:00",
-   "image_checked": true,
-   "instructions": [
-    "In a public service announcement published Saturday, the FBI shared updated indicators of compromise (IOCs) and defensive recommendations for attacks involving ARTEX and other AI-powered hacking frameworks.",
-    "The warning comes after a November FBI advisory on ARTEX, an open-source penetration testing framework that uses AI agents to automate cyberattacks with minimal human intervention.",
-    "The advisory also warns that AI agents can impersonate legitimate security scanners or use the targeted organization's domain name in user agents to appear as a company tool.",
-    "Organizations deploying internal AI tools that work on external content, such as emails, invoices, and support tickets, should also require human approval before those tools can perform sensitive operations."
    ],
    "instructions_checked": true
   },
@@ -4327,23 +4051,6 @@
    "instructions_checked": true
   },
   {
-   "id": "aed2d28d20a6",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "published": "2026-12-06T21:01:30+00:00",
-   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg",
-   "cves": [],
-   "first_seen": "2026-12-06T21:24:17.293434+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "df5ee73f28a9",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4403,25 +4110,6 @@
    "image_checked": true,
    "instructions": [
     "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "3873e33ee28e",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "published": "2026-12-06T15:13:25+00:00",
-   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg",
-   "cves": [],
-   "first_seen": "2026-12-06T21:24:17.293434+00:00",
-   "image_checked": true,
-   "instructions": [
-    "BleepingComputer has contacted the firm with questions about the incident, and we will update this post with any statements we receive."
    ],
    "instructions_checked": true
   },
@@ -4580,26 +4268,6 @@
    "first_seen": "2026-12-12T02:24:25.827890+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "79b7166fde9a",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "published": "2026-12-06T18:36:49+00:00",
-   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg",
-   "cves": [],
-   "first_seen": "2026-12-06T21:24:17.293434+00:00",
-   "image_checked": true,
-   "instructions": [
-    "\"We have mitigated the suspicious activity and are continuing to monitor.",
-    "BleepingComputer contacted Principal with additional questions and will update the article if we receive a response."
-   ],
    "instructions_checked": true
   },
   {
@@ -5313,7 +4981,7 @@
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "published": "2026-12-11T18:24:17+00:00",
-   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-12T02:24:25.827890+00:00",
