@@ -96,29 +96,6 @@
    "first_seen": "2026-12-08T02:24:27.371717+00:00"
   },
   {
-   "id": "0298565ceda7",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Warnung vor Angriffen auf Exchange Server 0-Day-Schwachstelle CVE-2026-145693",
-   "link": "https://borncity.com/blog/2026/12/07/warnung-vor-angriffen-auf-exchange-server-0-day-schwachstelle-cve-2026-145693/",
-   "published": "2026-12-07T08:03:03+00:00",
-   "summary": "In Exchange Server SE gibt es eine 0-Day-Spoofing-Schwachstelle CVE-2026-145693, die bisher ungepatcht ist. Nun gibt es ganz konkret Angriffe über Outlook for Web (OWA) auf diese Schwachstelle, bei der Informationen über E-Mail-Konten abgerufen werden können. Das Thema ist mir gerade … Weiterlesen → Quelle",
-   "image": null,
-   "cves": [
-    "CVE-2026-145693"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "instructions": [
-    "If you see version 1.0.23, the mitigation should apply on servers.",
-    "Dezember 2026 um 11:20 Uhr Jetzt gibt es ein Kommentar von MS dazu (im Blog): The delay in applying mitigation could be because the mitigation XML file is still being deployed across our servers Please check following: Open this URL https://officeclient.microsoft.com/getexchangemitigations from the Exchange server.",
-    "Dezember 2026 um 10:48 Uhr Leider funktionieren die Mitigations seitens Microsoft bei uns nicht wie gewünscht. Über den EM Service kommt kein Update samt Mitigation und auch das EOMT Script erzeugt keine Änderung.",
-    "Dezember 2026 um 10:48 Uhr Das aktuelle \"Exchange on-premises Mitigation Tool\" (EOMT) ist buggy und spielt auf Servern mit aktuellem PatchStand die Mitigation (eine RewriteRule) nicht neu ein."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "deacc523a253",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -586,44 +563,6 @@
    "instructions_checked": true
   },
   {
-   "id": "cc12e364cce8",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464",
-   "published": "2026-12-07T09:14:23+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2023-0464"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "6ad3309e026e",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487",
-   "published": "2026-12-07T09:15:08+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2023-44487"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "4b6f1cc6802d",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -641,44 +580,6 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
-  },
-  {
-   "id": "62edbeeada79",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
-   "published": "2026-12-07T09:19:43+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-38517"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "fcdc399563d4",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
-   "published": "2026-12-07T09:19:52+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2024-39684"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
   },
   {
    "id": "bf2d1b15824d",
@@ -972,7 +873,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ab52124bca9f",
@@ -990,7 +892,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ba62066d45f7",
@@ -1008,7 +911,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "41601733b8ee",
@@ -1026,7 +930,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "c3dbe13e86b3",
@@ -1318,7 +1223,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "d4bd0eedf87b",
@@ -1336,7 +1242,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "edd817dd5f75",
@@ -1354,7 +1261,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "dfda7a508010",
@@ -1422,7 +1330,8 @@
    ],
    "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "7e68001c6ba4",
@@ -1502,7 +1411,9 @@
    "cves": [
     "CVE-2026-145711"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "45221d509e84",
@@ -1518,7 +1429,9 @@
    "cves": [
     "CVE-2026-145712"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "c242a591b248",
@@ -1534,7 +1447,9 @@
    "cves": [
     "CVE-2026-145713"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "294fc65b3915",
@@ -1740,23 +1655,23 @@
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
-   "id": "a8d91b3007ea",
+   "id": "3e56e12bb5cf",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "published": "2026-12-07T05:42:14+00:00",
-   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "published": "2026-12-14T07:57:25+00:00",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
    "cves": [
-    "CVE-2026-129817"
+    "CVE-2026-140097"
    ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
    "instructions": [
-    "Users are recommended to restrict publicly accessible instances to trusted users, audit API logs for signs of suspicious activity, and consider moving to an alternative like Kubeflow, MLflow, Ray, or KServe.",
-    "Because the project has been fully retired and moved to the Apache Attic as of July 2024, there are no plans to release a patch to address the vulnerability."
+    "Users who have dev servers exposed are advised to check for signs of compromise, and if detected, terminate the servers, remove the attacker's SSH key from the authorized_keys file, replace the public keys, revoke AI tool sessions, and rotate every secret accessible via an environment variable or configuration file.",
+    "Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by December 14, 2026."
    ],
    "instructions_checked": true
   },
@@ -1922,6 +1837,28 @@
     "Administrators should check for the component packages rather than the offering KB alone.",
     "The KB pages recommend closing .NET Framework applications before installing, and a restart is required when framework files are in use.",
     "The guidance says to \"treat Azure WAF mitigations as supplementary protection,\" not a replacement for the update."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e783a32bf305",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "published": "2026-12-14T10:03:00+00:00",
+   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg",
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "instructions": [
+    "Organizations are advised to apply the fixes as soon as possible to secure their networks against the threats.",
+    "Both the vulnerabilities were patched by Microsoft as part of its December 2026 Patch Tuesday updates."
    ],
    "instructions_checked": true
   },
@@ -2185,6 +2122,22 @@
    "instructions_checked": true
   },
   {
+   "id": "fc1e3e0a311a",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "published": "2026-12-14T09:28:23+00:00",
+   "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg",
+   "cves": [],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "890cda0046bc",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2333,6 +2286,25 @@
    "instructions_checked": true
   },
   {
+   "id": "42c9ac6e168d",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "published": "2026-12-14T07:48:35+00:00",
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
+   "cves": [],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "instructions": [
+    "\"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should apply the available mitigations to reduce exposure to exploitation without delay and/or take appropriate actions to reduce risk to their deployments,\" Mitel said in an advisory.",
+    "Mitel also said it's currently developing security updates to address the issues, urging customers to apply the mitigations until they are available."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "a998381d83f7",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2350,29 +2322,6 @@
     "If you cannot install the updates yet, restrict access to the servers, apply the Azure WAF rules published by the company, and, for NemesIIS, turn off legacy path handling in .NET Framework 4.x applications.",
     "The company's advice is to apply those temporary controls while planning an upgrade.",
     "The provider advises taking the sites offline or removing them from the internet."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "21cec637880a",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "published": "2026-12-07T06:16:21+00:00",
-   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
-   "cves": [
-    "CVE-2026-145693"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "instructions": [
-    "The protection is the same mitigation the company used for CVE-2026-42897, a similar webmail flaw from May, and servers that still have it in place are already protected, according to its security advisory .",
-    "The July update guidance also described how to block the mitigation from being re-applied, and a blocked mitigation does not come back on its own.",
-    "Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked",
-    "On servers running the June 2026 update or later, the Exchange Emergency Mitigation (EM) Service applies the protection automatically."
    ],
    "instructions_checked": true
   },
@@ -2408,25 +2357,6 @@
    "instructions": [
     "The network security company credited Rotem Bar, Hadrian, and OpenAI for discovering and reporting the issue, stating it \"has become aware of exploit attempts on unpatched PAN-OS devices without mitigations applied.\"",
     "Cybersecurity and Infrastructure Security Agency (CISA) has added the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring federal agencies to apply the fixes by December 24, 2026."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a4330164b881",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "published": "2026-12-07T08:28:10+00:00",
-   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
-   "cves": [],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "instructions": [
-    "Persistence on the host is accomplished by means of a scheduled task that masquerades as Google and Microsoft update services (e.g., GoogleReport, MicrosoftEdgeUpdateTask, GoogleUpdateTask, and GoogleErrorReport).",
-    "\"Against network devices, the operators abused Cisco Smart Install."
    ],
    "instructions_checked": true
   },
@@ -3132,6 +3062,23 @@
    "instructions_checked": true
   },
   {
+   "id": "a02c7138c441",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_14_at_09_13_07_7f4578b14c.png",
+   "cves": [],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "daf1d7ce4eb8",
    "source": "therecord",
    "source_name": "The Record",
@@ -3337,6 +3284,28 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
+  },
+  {
+   "id": "17c50380101b",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "published": "2026-12-14T08:44:29+00:00",
+   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg",
+   "cves": [],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.",
+    "IT administrators who can't immediately deploy these emergency updates can also contact Microsoft's business support team for a temporary workaround.",
+    "\"We recommend you install the latest security update for your device as it contains important improvements and issue resolutions, including this one.\"",
+    "\"After installing the December 2026 Windows security update [..], some Windows devices might experience issues with Bluetooth Hands-Free Profile (HFP) functionality, preventing users from making or receiving calls through applications that rely on Bluetooth hands-free connectivity,\" Microsoft said."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "4cbac8b79334",
@@ -3552,46 +3521,6 @@
     "According to Microsoft, this emergency mitigation is identical to the one used for CVE-2026-42897 , another XSS vulnerability exploited in zero-day attacks and patched in June ."
    ],
    "instructions_checked": true
-  },
-  {
-   "id": "e7d777eff5f3",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "published": "2026-12-07T09:34:17+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg",
-   "cves": [
-    "CVE-2026-139934"
-   ],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Although the vulnerability has already been remediated, Azure customers are advised to rotate credentials that may have been exposed in attacks.",
-    "Over the weekend, Microsoft also released a mitigation for an Exchange Server zero-day (CVE-2026-145693) exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
-    "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
-    "CISA's warning comes after Microsoft notified customers in late November that it had mitigated an APIM security vulnerability exploited to steal secrets from Developer, Basic, Standard, and Premium tiers of Azure API Management (APIM) Classic instances."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "80850f42b870",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-07T09:34:17+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
-   "image": null,
-   "cves": [
-    "CVE-2026-139934"
-   ],
-   "first_seen": "2026-12-08T02:24:27.371717+00:00"
   },
   {
    "id": "c7bf1a67ef6e",
@@ -4069,28 +3998,6 @@
     "\"We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.\"",
     "Microsoft is also advising administrators to investigate potentially compromised IIS servers running classic ASP.NET on .NET Framework for the theft of ASP.NET machine keys.",
     "While administrators should rotate compromised machine keys, doing so alone will not mitigate any existing breaches, and compromised systems need to be investigated."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "db9c48056cd7",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "published": "2026-12-07T08:30:41+00:00",
-   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/0_Microsoft_Exchange_Server.jpg",
-   "cves": [],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Admins who can't use EEMS or have servers in air-gapped environments can also mitigate CVE-2026-145693 by downloading the latest Exchange on-premises Mitigation Tool (EOMT) version and applying the mitigation by running the script via an elevated Exchange Management Shell (EMS) with one of the following commands:",
-    "Microsoft introduced it in September 2021 to provide automated protection for on-premises Exchange servers by applying interim mitigations for high-risk (and likely actively exploited) vulnerabilities.",
-    "However, applying the CVE-2026-145693 mitigation measures will cause issues, including:",
-    "As a workaround, users are advised to send images as email attachments or use the Outlook Desktop client."
    ],
    "instructions_checked": true
   },
@@ -4584,7 +4491,12 @@
     "CVE-2026-136858",
     "CVE-2026-147577"
    ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00"
+   "first_seen": "2026-12-11T09:06:59.262087+00:00",
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a248d9f05fd7",
@@ -4601,7 +4513,14 @@
     "CVE-2026-105519",
     "CVE-2026-142748"
    ],
-   "first_seen": "2026-12-12T02:24:25.827890+00:00"
+   "first_seen": "2026-12-12T02:24:25.827890+00:00",
+   "instructions": [
+    "After applying patches on internet-facing or potentially exposed IIS servers, rotate ASP.NET machine keys and then restart IIS (or the host) to apply the change.",
+    "CISA recommends organizations review the following resources and apply necessary updates:",
+    "Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations and Customer guidance for the out-of-band IIS security update CVE-2026-105519 for additional guidance.",
+    "Identify third-party applications using vulnerable ASP.NET and apply vendor updates when available."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9330b5f9d1cc",
@@ -4617,7 +4536,14 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "After applying patches on internet-facing or potentially exposed IIS servers, rotate ASP.NET machine keys and then restart IIS (or the host) to apply the change.",
+    "CISA recommends organizations review the following resources and apply necessary updates:",
+    "Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations and Customer guidance for the out-of-band IIS security update CVE-2026-105519 for additional guidance.",
+    "Identify third-party applications using vulnerable ASP.NET and apply vendor updates when available."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "ba3f53ba5ba5",
@@ -4829,7 +4755,14 @@
     "CVE-2026-129747",
     "CVE-2026-134908"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "Cirrus Link recommends users upgrade to a supported version (4.0.37 or 5.0.5) or apply the workarounds from CLS-SA-2026-002.",
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Share: Opens in a new window Opens in a new window Opens in a new window ICS Advisory Cirrus Link Solutions, LLC.",
+    "Mitigation Versions 3.4.6–3.4.12 are affected and end of life."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "16825669975f",
@@ -4846,7 +4779,14 @@
     "CVE-2026-120992",
     "CVE-2026-123004"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "See the CyberPower product security advisory here: https://www.cyberpower.com/content/support/product-security-advisory",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "53777930c58a",
@@ -4865,7 +4805,14 @@
     "CVE-2026-126929",
     "CVE-2026-126930"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
+    "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "11bf59710d5a",
@@ -4913,7 +4860,14 @@
     "CVE-2026-119676",
     "CVE-2026-91031"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities.",
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "13e6b789b77c",
@@ -4954,7 +4908,14 @@
     "CVE-2026-130826",
     "CVE-2026-130827"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Vendor fix Mindray recommends users update TE5, TE7, and TE7 Max ultrasound machines to v5.10.0.",
+    "The Mindray TE5, TE7, and TE7 Max does not typically require internet access, if not required TE5, TE7, and TE7 Max should be deployed on a network segment which does not allow routing to the internet.",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "fd2e93ce955a",
@@ -5889,6 +5850,25 @@
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
+   "id": "0d972e5b3035",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "published": "2026-12-14T09:02:47+00:00",
+   "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/11/airplanes.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The carrier told customers to reset their passwords and warned that attackers may try to sign in to their accounts."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "1522cb50efcf",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5902,7 +5882,14 @@
    "cves": [
     "CVE-2026-147577"
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "first_seen": "2026-12-10T17:58:09.690463+00:00",
+   "instructions": [
+    "As mitigations, it recommends allowing connections only from administrators’ IPs, or disabling the HTTP/HTTPS interface.",
+    "The bug allows unauthenticated attackers to send crafted HTTP or HTTPS requests and achieve remote code execution. “This vulnerability was found being exploited in the wild on FortiManager,” Fortinet notes in its advisory.",
+    "Additionally, Fortinet refreshed its August 2026 advisory on CVE-2026-49975, the HTTP/2 Bomb attack affecting Apache HTTP Server, with an update on its investigation into product impact.",
+    "Additional information can be found on Fortinet’s PSIRT advisories page."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6751ced81697",
@@ -6152,27 +6139,6 @@
    "instructions_checked": true
   },
   {
-   "id": "bd7c44a80819",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-   "published": "2026-12-07T07:48:45+00:00",
-   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "instructions": [
-    "The tech giant recommends using the Exchange Emergency Mitigation (EM) Service on Exchange Server Subscription Edition servers that run the June 2026 or later patches to check that the mitigation is in place.",
-    "The Exchange on-premises Mitigation Tool (EOMT) can be used to manually apply the mitigation, per Microsoft’s instructions.",
-    "Microsoft also warns that the CVE-2026-145693 mitigation causes several operational issues that should be resolved once a permanent fix is released.",
-    "However, the mitigations for CVE-2026-42897 , an Exchange zero-day disclosed in May and patched in June , are good for the new security hole as well."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "e6916d1668e2",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6248,25 +6214,6 @@
    "image_checked": true,
    "instructions": [
     "SecurityWeek has emailed Nestle for a statement on the cyberattack and the hackers’ claims and will update this article if the company responds."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "32fe12d25744",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "published": "2026-12-07T09:35:00+00:00",
-   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/encryption-cryptography.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-07T12:11:23.935812+00:00",
-   "image_checked": true,
-   "instructions": [
-    "In addition, Microsoft plans to remove trust in P-256 root certificates covered by its Trusted Root Program for Windows in February 2027."
    ],
    "instructions_checked": true
   },
@@ -6377,6 +6324,27 @@
     "We should be asking ourselves these and other important questions on a regular basis.",
     "He has consulted and advised numerous clients in both the public and private sectors at strategic and tactical levels.",
     "Frontier AI: Six Questions Every Enterprise Should Ask Security Vendors"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "f6507bc35208",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "published": "2026-12-14T09:26:25+00:00",
+   "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/01/Whitehouse-Cybersecurity.jpg",
+   "cves": [],
+   "first_seen": "2026-12-14T10:16:23.992602+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing the way unemployment claims must be filed.",
+    "Trump’s memo also directs his administration to use advanced AI tools to shore up their own cybersecurity, upgrade older technology and consider whether some of their systems should be disconnected from the internet.",
+    "AI has made it easier than ever for hackers to find and exploit vulnerabilities across the internet, and the rush to patch software has sometimes created unintended consequences, breaking the systems while trying to secure them."
    ],
    "instructions_checked": true
   },

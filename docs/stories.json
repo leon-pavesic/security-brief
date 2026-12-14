@@ -1,14 +1,14 @@
 {
  "stories": [
   {
-   "id": "48aed1f145d6",
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and…",
+   "id": "e783a32bf305",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "12 Dec 2026, 03:20 UTC",
-   "sources": "Microsoft Security Blog, Born's IT and Windows Blog, The Hacker News, Ars Technica Security, Microsoft Security Response Center, CISA Cybersecurity Advisories, SecurityWeek, Dark Reading, BleepingComputer, KrebsOnSecurity",
-   "url": "story/48aed1f145d6.html"
+   "date": "14 Dec 2026, 10:03 UTC",
+   "sources": "The Hacker News, Microsoft Security Blog, Born's IT and Windows Blog, Ars Technica Security, Microsoft Security Response Center, CISA Cybersecurity Advisories, SecurityWeek, Dark Reading, BleepingComputer, KrebsOnSecurity",
+   "url": "story/e783a32bf305.html"
   },
   {
    "id": "5d221824c4b5",
@@ -31,6 +31,16 @@
    "url": "story/c7bf1a67ef6e.html"
   },
   {
+   "id": "3e56e12bb5cf",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "14 Dec 2026, 07:57 UTC",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories",
+   "url": "story/3e56e12bb5cf.html"
+  },
+  {
    "id": "968842a2ced4",
    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
    "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly…",
@@ -49,26 +59,6 @@
    "date": "10 Dec 2026, 18:44 UTC",
    "sources": "The Hacker News, BleepingComputer",
    "url": "story/e05dc292a20c.html"
-  },
-  {
-   "id": "ebb69547bdd2",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "11 Dec 2026, 16:41 UTC",
-   "sources": "The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/ebb69547bdd2.html"
-  },
-  {
-   "id": "db9c48056cd7",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "07 Dec 2026, 08:30 UTC",
-   "sources": "BleepingComputer, SecurityWeek",
-   "url": "story/db9c48056cd7.html"
   },
   {
    "id": "9971c216f084",
@@ -109,6 +99,16 @@
    "date": "10 Dec 2026, 10:00 UTC",
    "sources": "Google Threat Intelligence",
    "url": "story/70cdbce553f2.html"
+  },
+  {
+   "id": "42c9ac6e168d",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "14 Dec 2026, 07:48 UTC",
+   "sources": "The Hacker News",
+   "url": "story/42c9ac6e168d.html"
   },
   {
    "id": "e0da2740761a",
@@ -171,16 +171,6 @@
    "url": "story/ade8d39d12cc.html"
   },
   {
-   "id": "6ad3309e026e",
-   "title": "CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack",
-   "summary": "Information published.",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "07 Dec 2026, 09:15 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/6ad3309e026e.html"
-  },
-  {
    "id": "680ef6e858e4",
    "title": "BSI warnt, F5 BIG-IP APM 0-Day Schwachstelle CVE-2026-145717 wird aktiv ausgenutzt",
    "summary": "Zum späten Abend des 9. Dezember 2026 hat das Bundesamt für Sicherheit in der Informationstechnik (BSI) eine dringende Sicherheitswarnung herausgegeben. Der Anbieter F5…",
@@ -191,24 +181,24 @@
    "url": "story/680ef6e858e4.html"
   },
   {
-   "id": "557dc367cbc9",
-   "title": "Windows Autopatch: Client Broker-Retirement",
-   "summary": "Noch eine kurze Information zur Windows Autopatch-Funktion, die ich nachhole. Microsoft hat bereits Anfang Dezember 2026 bekannt gegeben, dass der Client Broker für…",
+   "id": "0d972e5b3035",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer…",
    "priority": "Standard",
-   "category": "Microsoft",
-   "date": "12 Dec 2026, 23:05 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/557dc367cbc9.html"
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 09:02 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/0d972e5b3035.html"
   },
   {
-   "id": "a998381d83f7",
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in…",
+   "id": "17c50380101b",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "12 Dec 2026, 10:10 UTC",
-   "sources": "The Hacker News",
-   "url": "story/a998381d83f7.html"
+   "category": "Microsoft",
+   "date": "14 Dec 2026, 08:44 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/17c50380101b.html"
   },
   {
    "id": "cd1b6540d11a",
@@ -311,6 +301,16 @@
    "url": "story/e625dc42ba63.html"
   },
   {
+   "id": "f6507bc35208",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "14 Dec 2026, 09:26 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/f6507bc35208.html"
+  },
+  {
    "id": "ee9febba20f1",
    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing…",
@@ -319,6 +319,16 @@
    "date": "13 Dec 2026, 15:26 UTC",
    "sources": "BleepingComputer",
    "url": "story/ee9febba20f1.html"
+  },
+  {
+   "id": "557dc367cbc9",
+   "title": "Windows Autopatch: Client Broker-Retirement",
+   "summary": "Noch eine kurze Information zur Windows Autopatch-Funktion, die ich nachhole. Microsoft hat bereits Anfang Dezember 2026 bekannt gegeben, dass der Client Broker für…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "12 Dec 2026, 23:05 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/557dc367cbc9.html"
   },
   {
    "id": "d39a5d4bbfae",
@@ -341,24 +351,14 @@
    "url": "story/9fa454409913.html"
   },
   {
-   "id": "d304b035c868",
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its…",
+   "id": "a998381d83f7",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in…",
    "priority": "Standard",
-   "category": "Microsoft",
-   "date": "12 Dec 2026, 09:44 UTC",
+   "category": "AI Risk Lab",
+   "date": "12 Dec 2026, 10:10 UTC",
    "sources": "The Hacker News",
-   "url": "story/d304b035c868.html"
-  },
-  {
-   "id": "e9ebbfc5f7fe",
-   "title": "Windows: Microsoft bestätigt Windows Hello-Probleme nach Dez. 2026-Update KB5135566",
-   "summary": "Kleiner Nachtrag zum Dezember 2026-Patchday bei Microsoft. Es gab hier im Blog Hinweise, dass im Anschluss an die Update-Installation Windows Hello for Business (WHfB)…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "11 Dec 2026, 23:01 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/e9ebbfc5f7fe.html"
+   "url": "story/a998381d83f7.html"
   },
   {
    "id": "e5b1d3878f59",
@@ -379,16 +379,6 @@
    "date": "11 Dec 2026, 15:01 UTC",
    "sources": "BleepingComputer",
    "url": "story/23ad25e8c432.html"
-  },
-  {
-   "id": "84420e3b9d5b",
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "11 Dec 2026, 13:37 UTC",
-   "sources": "The Hacker News, BleepingComputer",
-   "url": "story/84420e3b9d5b.html"
   },
   {
    "id": "a51ebae2e51f",
@@ -721,24 +711,24 @@
    "url": "story/6200219baf10.html"
   },
   {
-   "id": "56a924eb7a65",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the…",
+   "id": "fc1e3e0a311a",
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "13 Dec 2026, 06:14 UTC",
+   "category": "Industry & Research",
+   "date": "14 Dec 2026, 09:28 UTC",
    "sources": "The Hacker News",
-   "url": "story/56a924eb7a65.html"
+   "url": "story/fc1e3e0a311a.html"
   },
   {
-   "id": "2c029086a4b3",
-   "title": "Sicherheitsvorfälle Reisebuchungen: Jugendherbergen, FeWo, Premier Inn",
-   "summary": "Es gibt neue Fälle von Sicherheitsvorfällen bei Reise- bzw. Übernachtungsbuchungen, die mir die letzten Tage untergekommen sind. Ein Leser hat…",
+   "id": "a02c7138c441",
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "13 Dec 2026, 01:49 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/2c029086a4b3.html"
+   "date": "14 Dec 2026, 00:00 UTC",
+   "sources": "The Record",
+   "url": "story/a02c7138c441.html"
   },
   {
    "id": "eb2a7f886e20",
@@ -761,14 +751,24 @@
    "url": "story/45b7d51f5c3c.html"
   },
   {
-   "id": "0bfc6bbd4394",
-   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts…",
+   "id": "d304b035c868",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "12 Dec 2026, 10:06 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/0bfc6bbd4394.html"
+   "category": "Microsoft",
+   "date": "12 Dec 2026, 09:44 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d304b035c868.html"
+  },
+  {
+   "id": "e9ebbfc5f7fe",
+   "title": "Windows: Microsoft bestätigt Windows Hello-Probleme nach Dez. 2026-Update KB5135566",
+   "summary": "Kleiner Nachtrag zum Dezember 2026-Patchday bei Microsoft. Es gab hier im Blog Hinweise, dass im Anschluss an die Update-Installation Windows Hello for Business (WHfB)…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "11 Dec 2026, 23:01 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/e9ebbfc5f7fe.html"
   },
   {
    "id": "7576f24162a6",
@@ -1331,14 +1331,24 @@
    "url": "story/615ac2f8fed8.html"
   },
   {
-   "id": "a8d91b3007ea",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access…",
+   "id": "56a924eb7a65",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "07 Dec 2026, 05:42 UTC",
+   "category": "Attacks & Breaches",
+   "date": "13 Dec 2026, 06:14 UTC",
    "sources": "The Hacker News",
-   "url": "story/a8d91b3007ea.html"
+   "url": "story/56a924eb7a65.html"
+  },
+  {
+   "id": "2c029086a4b3",
+   "title": "Sicherheitsvorfälle Reisebuchungen: Jugendherbergen, FeWo, Premier Inn",
+   "summary": "Es gibt neue Fälle von Sicherheitsvorfällen bei Reise- bzw. Übernachtungsbuchungen, die mir die letzten Tage untergekommen sind. Ein Leser hat…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "13 Dec 2026, 01:49 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/2c029086a4b3.html"
   },
   {
    "id": "eb9f99f2e292",
@@ -1349,6 +1359,16 @@
    "date": "12 Dec 2026, 11:48 UTC",
    "sources": "The Hacker News",
    "url": "story/eb9f99f2e292.html"
+  },
+  {
+   "id": "0bfc6bbd4394",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "12 Dec 2026, 10:06 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/0bfc6bbd4394.html"
   },
   {
    "id": "30ed5b6cb3a6",
@@ -1819,36 +1839,6 @@
    "date": "07 Dec 2026, 13:25 UTC",
    "sources": "SecurityWeek",
    "url": "story/b9d4193a2377.html"
-  },
-  {
-   "id": "32fe12d25744",
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "07 Dec 2026, 09:35 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/32fe12d25744.html"
-  },
-  {
-   "id": "fcdc399563d4",
-   "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
-   "summary": "Information published.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "07 Dec 2026, 09:19 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/fcdc399563d4.html"
-  },
-  {
-   "id": "cc12e364cce8",
-   "title": "CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints",
-   "summary": "Information published.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "07 Dec 2026, 09:14 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/cc12e364cce8.html"
   },
   {
    "id": "04627befd7b6",
@@ -2649,16 +2639,6 @@
    "date": "07 Dec 2026, 11:39 UTC",
    "sources": "The Hacker News",
    "url": "story/ec95402e44e0.html"
-  },
-  {
-   "id": "a4330164b881",
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "07 Dec 2026, 08:28 UTC",
-   "sources": "The Hacker News",
-   "url": "story/a4330164b881.html"
   }
  ]
 }
