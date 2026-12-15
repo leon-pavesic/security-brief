@@ -1,13 +1,113 @@
 {
  "items": [
   {
-   "id": "deba1693b21a",
-   "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
-   "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027",
-   "published": "2026-12-11T23:02:19+00:00",
+   "id": "b49b16320d28",
+   "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
+   "summary": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Teams",
+    "SharePoint",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "ff4ab74c244b",
+   "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582982",
+   "summary": "Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and helping organizations protect sensitive meeting conversations…",
+   "published": "2026-12-15T00:07:57+00:00",
    "products": [
     "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "eecb13def970",
+   "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
+   "summary": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "SharePoint",
+    "OneDrive",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "39600b487b72",
+   "title": "Dynamics 365 Finance: Multi-ledgers",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582258",
+   "summary": "This feature will enable organizations to maintain up to two active parallel ledgers alongside a legal entity’s primary ledger. Each parallel ledger will provide a separate accounting view, configured with a currency, fiscal calendar, chart of accounts, and accounting convention. In this release, parallel ledgers…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "7935221b77bd",
+   "title": "Dynamics 365 Finance: Ledger posting rules",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582256",
+   "summary": "Ledger posting rules centralize posting-account configuration in rule sets organized by chart of accounts. Each rule set determines the main accounts used for supported document types. Ledger assignments let you schedule when a rule set takes effect. Migration tools help you reuse eligible posting-profile…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "a254b057d13a",
+   "title": "Dynamics 365 Supply Chain Management: Prospect to Cash with Dual-write Async",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581775",
+   "summary": "Faster, more scalable prospect to cash with dual-write async Sales and operations teams can now run the prospect-to-cash process between Dynamics 365 Sales and Dynamics 365 Supply Chain Management with dual-write async. Quotations, orders and invoices sync in the background, so users no longer wait on the other…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "11f3e21eb8f7",
+   "title": "Dynamics 365 Supply Chain Management: Advanced Backorder Management",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581774",
+   "summary": "**Advanced Backorder Management **makes backorders a fully managed process in Dynamics 365 Supply Chain Management. You decide how unfulfilled sales orders are handled, manage delivery dates as supply changes, and customers are kept informed. **What's new **- Set backorder policies once, and every sales order follows…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "ec5d01b15864",
+   "title": "Power Apps: Use the modern Attachments control in production canvas apps",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580453",
+   "summary": "The modern Attachments control is planned to reach general availability for canvas apps. Makers can add, download, and remove files through a Fluent attachment experience, use the control in forms or standalone, and save changes with SubmitForm or Power Fx. More info…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": "Generally available",
+   "feature_id": null
+  },
+  {
+   "id": "736197bc18ff",
+   "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
+   "summary": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture…",
+   "published": "2026-12-15T00:07:57+00:00",
+   "products": [
+    "Copilot"
    ],
    "stage": null,
    "feature_id": null
@@ -21,6 +121,18 @@
    "products": [
     "Teams",
     "Microsoft 365 Apps"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "deba1693b21a",
+   "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+   "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027",
+   "published": "2026-12-11T23:02:19+00:00",
+   "products": [
+    "Teams"
    ],
    "stage": null,
    "feature_id": null
@@ -74,60 +186,35 @@
    "feature_id": null
   },
   {
-   "id": "45e243f8cffb",
-   "title": "Dynamics 365 Business Central: Governance & Administration - Match sandbox database configuration to production",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=574127",
-   "summary": "Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring a production environment. The sandbox automatically returns…",
-   "published": "2026-12-11T23:02:19+00:00",
+   "id": "41f0d1e119a7",
+   "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
+   "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to continue consuming…",
+   "published": "2026-12-02T23:58:27+00:00",
    "products": [
-    "Microsoft 365"
+    "Teams"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "b8c28d4f1bde",
-   "title": "Outlook: Multiple Intune Account Support for Government Accounts on Mobile",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583170",
-   "summary": "Outlook for iOS and Android will support multiple Intune-managed government accounts in a single app experience. This removes the previous single-account limitation for government tenants, allowing users to add and use more than one managed government account on the same mobile device while continuing to enforce…",
-   "published": "2026-12-11T00:15:29+00:00",
+   "id": "ded9229a03ae",
+   "title": "Microsoft Purview: Improved Microsoft Purview built-in classifiers",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579195",
+   "summary": "Improved Microsoft built-in classifiers to identify sensitive data more precisely and reliably. These improvements will be on an ongoing basis. GA date: January CY2027",
+   "published": "2026-11-17T19:05:12+00:00",
    "products": [
-    "Intune",
-    "Outlook"
+    "Purview"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "c08fb0edc8c6",
-   "title": "Work IQ: Dynamic skills",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570869",
-   "summary": "Enable agents to select and use the most relevant skills dynamically for each request. GA date: January CY2027 Preview date: October CY2026",
-   "published": "2026-11-17T20:22:13+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "7c9bd28de9c5",
-   "title": "Power Apps: Model-driven apps - Use row summaries in US Government clouds",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576279",
-   "summary": "Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments…",
-   "published": "2026-10-23T23:10:38+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "05dabd72bada",
-   "title": "Power Pages: Plugin support for GitHub Copilot CLI and Claude Code to create and edit traditional sites",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577900",
-   "summary": "The Power Pages plugin for GitHub Copilot CLI and Claude Code now supports creating and editing traditional (non-SPA) Power Pages sites. Developers can use natural-language prompts in their AI coding agent to create a new traditional site or download, inspect, and update existing site metadata such as web pages, web…",
-   "published": "2026-10-23T21:59:27+00:00",
+   "id": "8e54f07f5298",
+   "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577548",
+   "summary": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it…",
+   "published": "2026-11-17T18:36:41+00:00",
    "products": [
     "Copilot"
    ],
@@ -135,60 +222,72 @@
    "feature_id": null
   },
   {
-   "id": "72d258598903",
-   "title": "Power Apps: Use Power Platform connectors in generative pages",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576283",
-   "summary": "Makers can bring data from Power Platform connectors into generative pages. After creating and authenticating a connection and adding a connection reference to the environment, you select the connector data and describe how the generated page should use it. Connector data can be incorporated while working in the Maker…",
-   "published": "2026-10-23T21:59:27+00:00",
+   "id": "178e17eb8577",
+   "title": "Microsoft Teams: Activity in other accounts and orgs improvements",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577901",
+   "summary": "Stay up-to-date with what's happening in your other accounts and organizations with the 'Activity in Other Accounts and Orgs' panel. Preview and open chats, channels, and other activity in other accounts and orgs from your main Teams window, without switching tenants. More info…",
+   "published": "2026-10-30T22:08:34+00:00",
    "products": [
-    "Microsoft 365"
+    "Teams"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "e246021bb0e3",
-   "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
-   "summary": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for…",
+   "id": "de991aec06b5",
+   "title": "Outlook: Mark as read improvements",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577546",
+   "summary": "Mark as read will be updated to better match user expectations. When using the Unread filter, items will also be marked as read in coherence with the existing \"Mark as read when using the reading pane\" setting. Additionally, opening an item in a popout will now mark it as read regardless of that setting…",
    "published": "2026-10-22T22:58:40+00:00",
    "products": [
-    "Teams",
-    "Copilot"
+    "Outlook"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "fd0ba30a61ce",
-   "title": "Power Apps: Use Dataverse custom APIs in generative pages",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576284",
-   "summary": "Makers can have a generative page call a Dataverse custom API to run server-side business logic, such as approving an order, recalculating a price, or validating a transaction. From either the Maker Studio generative page designer or the generative pages AI plugin, makers select a prepared API and describe when the…",
-   "published": "2026-10-21T23:02:10+00:00",
+   "id": "0df07d55cc37",
+   "title": "Microsoft Purview: Permissions audit log improvements",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573447",
+   "summary": "Improving permission checks when users access the Microsoft Purview portal. Enhanced audit logs will provide clearer visibility into role and scoped-role access decisions, helping administrators troubleshoot access issues and monitor authorization outcomes. GA date: October CY2026",
+   "published": "2026-10-06T22:56:31+00:00",
    "products": [
-    "Microsoft 365"
+    "Purview"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "b676d85c3696",
-   "title": "Power Apps: Monitor generative pages with out-of-the-box Application Insights telemetry",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576282",
-   "summary": "Admins and developers can monitor published generative pages with Application Insights. When an administrator configures Application Insights data export for an environment, Power Apps automatically exports completed page loads, unhandled errors, supported Data API operations, and navigation initiated from generative…",
-   "published": "2026-10-21T23:02:10+00:00",
+   "id": "4af69a0ec9e8",
+   "title": "OneDrive: Presentation mode for PDFs in the iOS app on iPad",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573697",
+   "summary": "Microsoft OneDrive is introducing presentation mode in the OneDrive iOS app for users on iPad devices. Users select a new Presentation button in the PDF viewer to enter a focused, view-only experience that prevents free gesture scrolling between pages, reducing accidental page changes while presenting without moving…",
+   "published": "2026-10-05T23:03:05+00:00",
    "products": [
-    "Microsoft 365"
+    "OneDrive"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "a9e9a59bcfd4",
-   "title": "Microsoft Teams: AI Interpreter for Teams Events",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576711",
-   "summary": "AI Interpreter for Events brings real-time, AI-powered audio interpretation to Teams Town Halls and Webinars, helping global audiences follow events in their preferred language. Organizers can configure supported languages for their event, giving attendees a more natural and engaging multilingual experience beyond…",
-   "published": "2026-10-19T23:15:15+00:00",
+   "id": "c4298557e18f",
+   "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570469",
+   "summary": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find. GA date: January CY2027",
+   "published": "2026-09-10T23:01:27+00:00",
+   "products": [
+    "Copilot",
+    "Microsoft 365 Apps"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "1393bcf89fc0",
+   "title": "Microsoft Teams: QR code protection in Teams messaging",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570439",
+   "summary": "Microsoft Teams will provide additional protection for QR codes shared by external users in messages. Images containing QR codes from external senders will be obscured by default and require users to reveal them before viewing or scanning. This helps reduce the risk of phishing and fraud by encouraging more deliberate…",
+   "published": "2026-09-03T22:50:06+00:00",
    "products": [
     "Teams"
    ],
@@ -196,23 +295,59 @@
    "feature_id": null
   },
   {
-   "id": "a42c6638ae97",
-   "title": "Microsoft Purview: Adaptive Scope evaluation control with recipient and site owner lifecycle status",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=572676",
-   "summary": "Microsoft Purview Adaptive Scopes will provide administrators with explicit control over lifecycle-state evaluation for recipients and site owners, helping ensure policy targeting and scope membership remain aligned with organizational requirements. GA date: July CY2027",
-   "published": "2026-10-14T23:01:02+00:00",
+   "id": "7d2dd07f9315",
+   "title": "Planner: Connected Plans",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569929",
+   "summary": "Connected Plans let teams link related plans together to organize work across projects and initiatives. Navigate between connected plans and make related work easier to find and manage. GA date: September CY2026",
+   "published": "2026-08-25T23:13:41+00:00",
    "products": [
-    "Purview"
+    "Teams"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "a3f9c5ba59ac",
-   "title": "Work IQ: REST endpoint tools",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570868",
-   "summary": "Enable agents to use supported REST endpoints as tools through governed Work IQ integrations. GA date: November CY2026 Preview date: October CY2026",
-   "published": "2026-10-13T23:01:05+00:00",
+   "id": "386dff55e66b",
+   "title": "Microsoft Teams: Temporarily pause all notifications",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569205",
+   "summary": "Users can now temporarily pause all notifications to minimize interruptions and stay focused on important work, meetings, or other priorities, without changing their existing notification settings. GA date: September CY2026",
+   "published": "2026-08-17T22:52:47+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "8b763b4ea701",
+   "title": "Microsoft Teams: Teams Admin Center - Single pane for monitoring & troubleshooting for meetings and calls across the organisation",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=568782",
+   "summary": "Administrators can monitor meeting and call health across the organization, uncover recurring patterns, and proactively troubleshoot issues impacting users in both active and completed meetings and calls. GA date: September CY2026",
+   "published": "2026-08-04T22:45:42+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "943207e1410b",
+   "title": "Microsoft Teams: Clearer text highlighting in dark mode and high contrast mode",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566858",
+   "summary": "We've improved how highlighted text looks when composing messages in dark mode and high contrast mode, giving you a more consistent editing experience. GA date: September CY2026",
+   "published": "2026-08-03T22:55:03+00:00",
+   "products": [
+    "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "c658e9107e64",
+   "title": "Planner: AI-generated Status Reports in Planner Agent",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=567886",
+   "summary": "AI-powered Status Report in Planner Agent turns your plan data into a polished, stakeholder-ready update in minutes. Just ask Planner Agent for a status report and it pulls your task data and transforms it into a clear narrative covering overall status, progress, risks, and what's next. You can easily customize the…",
+   "published": "2026-07-28T22:43:45+00:00",
    "products": [
     "Microsoft 365"
    ],
@@ -220,123 +355,85 @@
    "feature_id": null
   },
   {
-   "id": "7e25f790c5d8",
-   "title": "Microsoft Purview: Information Protection - Apply default SharePoint library labels to data at rest",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575283",
-   "summary": "Enables auto‑labeling of existing SharePoint files to match the default sensitivity label configured on their document library. This helps organizations close labeling gaps for data at rest and ensure consistent, secure‑by‑default protection across SharePoint libraries—without relying on manual user labeling. GA date…",
-   "published": "2026-10-12T23:01:05+00:00",
-   "products": [
-    "SharePoint",
-    "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "b38a48fee2f6",
-   "title": "Work IQ: ExpandedContextIQ",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570854",
-   "summary": "Expand Context IQ so users can discover and select additional agents, skills, and content sources while composing prompts. GA date: November CY2026 Preview date: October CY2026",
-   "published": "2026-09-29T23:05:21+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "5845132b664e",
-   "title": "Power Apps: Control information density in model-driven apps",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=572682",
-   "summary": "Model-driven apps now support configurable display density settings that let users choose how information is spaced throughout the application. Users can select from three density options: Comfortable (default) Cozy Compact ​ Each density setting adjusts layout spacing while maintaining accessibility target-size…",
-   "published": "2026-09-23T22:59:12+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "0b50fcc978c2",
-   "title": "Outlook: Right-click to customize the classic ribbon",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570664",
-   "summary": "You can now customize the classic ribbon in New Outlook for Windows and Outlook on the Web by right-clicking the ribbon and choosing which commands and groups appear on the Home and View tabs. #newoutlookforwindows GA date: October CY2026",
-   "published": "2026-09-11T22:10:10+00:00",
-   "products": [
-    "Outlook"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "16ca6e1c4b12",
-   "title": "Microsoft Copilot (Microsoft 365): Federated Copilot Connectors in Microsoft 365 Copilot",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569212",
-   "summary": "Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own…",
-   "published": "2026-08-18T23:05:00+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "79873e390236",
-   "title": "SharePoint: Personal Skills in Copilot in SharePoint",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=567668",
-   "summary": "Create your own personal skills in Copilot in SharePoint and use them anywhere you work. Personal skills travel with you across SharePoint sites and OneDrive—so a skill like document generation works everywhere without recreating it per site. You own your skills, saved as a markdown file in your OneDrive. GA date…",
+   "id": "ecc2931a26e8",
+   "title": "Microsoft Teams: Expand presenter visibility in 'Manage what attendees see' for Teams events",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=567467",
+   "summary": "Users will now be able to resize and expand the presenter panel in 'Manage what attendees see' options for Teams events. This feature helps make it easier to view, manage, and switch between presenters during events. GA date: August CY2026",
    "published": "2026-07-14T22:41:38+00:00",
    "products": [
-    "SharePoint",
-    "OneDrive",
-    "Copilot"
+    "Teams"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "378f4da12130",
-   "title": "SharePoint: Enterprise store plugins in Copilot in SharePoint",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=567669",
-   "summary": "Copilot in SharePoint now supports plugins from your enterprise store. A plugin can bundle skills, MCP servers, and other capabilities that extend what Copilot can do. Any plugin made available to your organization, whether installed tenant-wide by an admin or added by you, works directly in Copilot in SharePoint, all…",
-   "published": "2026-07-14T22:41:38+00:00",
+   "id": "39b94b34d3c4",
+   "title": "Microsoft Copilot (Microsoft 365): Edit your document with Copilot in PowerPoint in Government Clouds",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566701",
+   "summary": "Copilot in PowerPoint helps you create, edit, and refine presentations through natural language—right inside your deck. Start a new presentation or build on an existing one by asking Copilot to generate slides, update content, improve layouts, and polish design, all while preserving your formatting, structure, and…",
+   "published": "2026-06-29T23:02:39+00:00",
    "products": [
-    "SharePoint",
-    "Copilot"
+    "Copilot",
+    "Microsoft 365 Apps"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "cd542cb5ddbf",
-   "title": "Outlook: Reply with a Template in Rules",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=567318",
-   "summary": "You can now create a rule that automatically replies to incoming messages with a template you've set up. Set the conditions you care about and pick the template, and Outlook handles the response for you. It's a simple way to send consistent replies without typing the same thing over and over. #newoutlookforwindows GA…",
-   "published": "2026-07-07T23:01:01+00:00",
-   "products": [
-    "Outlook"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "4e107c5cc3f4",
-   "title": "Outlook: All Accounts view (Unified Inbox) brings your email into a single inbox view",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=564609",
-   "summary": "The All-Accounts view, also known as Unified Inbox, lets you see emails from multiple accounts in a single inbox view in the new Outlook for Windows, without merging your mailboxes. Each account's inbox stays separate; the view brings them together so you can triage in one place. Users can read, delete, move, archive…",
+   "id": "fc9c6a6754e0",
+   "title": "Endpoint Data Loss Prevention — Endpoint DLP now supports a pre curated list of file extensions for the file extension condition",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562993",
+   "summary": "Endpoint DLP now includes a pre curated list of file extensions for the file extension condition. Previously, file extensions were entered as free form text, which could result in unsupported or non-scannable extensions being used. This could lead to gaps in protection and increase processing overhead on endpoints…",
    "published": "2026-05-27T23:15:50+00:00",
    "products": [
-    "Outlook"
+    "Microsoft 365"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "c9a0c7161cc9",
-   "title": "Microsoft Teams: Connect Teams meeting to existing Planner Plans",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561490",
-   "summary": "Teams meetings automatically create a corresponding Planner plan to capture meeting tasks. However, when teams use meetings as their primary collaboration surface for long-running initiatives, tasks from the same project can become scattered across multiple auto-generated plans. With this capability, users can now…",
-   "published": "2026-05-11T23:15:11+00:00",
+   "id": "a7c73664f10d",
+   "title": "Microsoft Purview: Endpoint Data Loss Prevention - Allow customer to scope JIT Audit to specific user or user group",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562991",
+   "summary": "Enable customers to include or exclude users/user groups from Just‑In‑Time (JIT) Audit, ensuring audits are generated only for the selected users or groups. GA date: April CY2027",
+   "published": "2026-05-26T22:45:59+00:00",
+   "products": [
+    "Purview"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "6d721e9f9390",
+   "title": "Microsoft 365: Pay-as-you-go storage for OneDrive",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=562352",
+   "summary": "New pay-as-you-go, consumption-based meter for additional OneDrive storage. Control which OneDrive accounts can grow beyond their licensed storage limits and give selected users more space as needed. GA date: November CY2026 Preview date: July CY2026",
+   "published": "2026-05-26T22:45:59+00:00",
+   "products": [
+    "OneDrive"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "5a29a85fabb0",
+   "title": "Microsoft Copilot (Microsoft 365): Copilot in PowerPoint for Government clouds",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561322",
+   "summary": "Copilot in PowerPoint lets you create, edit, and refine presentations through natural conversation, directly in your presentation. You can start a new presentation or build on an existing one, asking Copilot to generate slides, update content, improve layouts, and polish design—while preserving formatting, structure…",
+   "published": "2026-05-13T23:00:44+00:00",
+   "products": [
+    "Copilot",
+    "Microsoft 365 Apps"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "ceba054a9404",
+   "title": "Microsoft Teams: Breakout rooms up to 1,000 Attendees in Teams meetings",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560320",
+   "summary": "Organizers can now use breakout rooms in Teams meetings with up to 1,000 attendees, enabling more interactive sessions, smaller group discussions, and improved audience engagement without compromising scale or performance. GA date: July CY2026",
+   "published": "2026-04-15T22:45:13+00:00",
    "products": [
     "Teams"
    ],
@@ -344,23 +441,11 @@
    "feature_id": null
   },
   {
-   "id": "774fb01ad79c",
-   "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560538",
-   "summary": "Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed. #copilotcontrolsystem Updated December 11, 2026: We have decided not…",
-   "published": "2026-04-21T23:00:01+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "84cfd2c18c68",
-   "title": "Microsoft Teams: Facilitator detects and answers questions",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=558341",
-   "summary": "Facilitator now automatically detects open questions raised during a Teams meeting and offers to help answer them using web search. When a participant asks a question (e.g., “What is an LLM?”) and no one answers, Facilitator posts a prompt offering to find an answer. Participants can select “Yes” to have the agent…",
-   "published": "2026-04-01T23:15:50+00:00",
+   "id": "207889718a9c",
+   "title": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Windows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560318",
+   "summary": "In addition to capturing real-time notes and meeting outcomes during scheduled or hybrid meetings, the Facilitator agent assists you with notes, decisions and actions for in-person meetings in Teams Rooms on Windows. Simply invite Facilitator with one tap of the room console. Meeting notes appear on the front of room…",
+   "published": "2026-04-15T22:45:13+00:00",
    "products": [
     "Teams"
    ],
@@ -368,36 +453,23 @@
    "feature_id": null
   },
   {
-   "id": "60578acc0997",
-   "title": "Microsoft Purview: Data Loss Prevention - DLP Policy Change Insights with Security Copilot",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=559106",
-   "summary": "Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured…",
-   "published": "2026-03-31T23:15:47+00:00",
+   "id": "c897fc09f6fa",
+   "title": "Microsoft Teams: Call quality feedback surveys for Teams Rooms on Android",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=543713",
+   "summary": "Users can now rate the quality of their calls and meetings and provide additional feedback on calling, video, and screen-sharing experiences to help organizations ensure consistent, high-quality experiences. GA date: November CY2026",
+   "published": "2026-01-08T00:15:46+00:00",
    "products": [
-    "Purview",
-    "Copilot"
+    "Teams"
    ],
    "stage": null,
    "feature_id": null
   },
   {
-   "id": "417268a9ee0b",
-   "title": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=551195",
-   "summary": "Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences. GA date: February CY2027",
-   "published": "2026-01-27T00:01:00+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "e0c53b051ad9",
-   "title": "Microsoft Viva: Engage Community feed improvements",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=513275",
-   "summary": "Align the community feeds default experience with expected user behaviors; support triage and content review for users who want to read every message in a community. GA date: November CY2026",
-   "published": "2025-10-14T23:15:41+00:00",
+   "id": "df64d724bab4",
+   "title": "Microsoft Edge: v.159 - Adding support for viewing Sensitivity labels applied to a Microsoft Information Protection (MIP) Protected PDF",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=489232",
+   "summary": "Enterprise customers can view sensitivity labels applied to MIP protected PDF to be well informed of the data classification to enable them to handle such sensitive documents. This change will be available in the new PDF viewer on Microsoft Edge. GA date: December CY2026",
+   "published": "2025-04-14T23:15:33+00:00",
    "products": [
     "Microsoft 365"
    ],
@@ -405,85 +477,11 @@
    "feature_id": null
   },
   {
-   "id": "aac2b3eeb3ad",
-   "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard.",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=506749",
-   "summary": "Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any…",
-   "published": "2025-10-01T23:01:01+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": "Generally available",
-   "feature_id": null
-  },
-  {
-   "id": "7c5a29b98d61",
-   "title": "Microsoft Teams: Enhanced Copilot chat summary",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=501201",
-   "summary": "Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message. GA date: May CY2027",
-   "published": "2025-09-10T23:15:44+00:00",
-   "products": [
-    "Teams",
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "9b50c9c0ead8",
-   "title": "Microsoft Purview compliance portal: eDiscovery - Advanced Review Set Explorer",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=484086",
-   "summary": "The Advanced Review Set Explorer empowers reviewers to harness the power of real-time big data analytics on their review set data leveraging. This tool enhances data analysis by offering insights such as identifying top item types, spotting patterns, and trends within the review set. Reviewers can utilize powerful…",
-   "published": "2025-03-07T01:00:51+00:00",
-   "products": [
-    "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "da197d6d34a9",
-   "title": "Microsoft Purview compliance portal: Data Lifecycle Management - Introduction of secure workflow to bypass legal holds and retention policies in Exchange",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=473493",
-   "summary": "The first release of Priority cleanup enables admins to create a recurring exception to delete items under a broader retention policy and/or legal hold on Exchange workload. Creating a Priority cleanup will require a separate security role, multiple approvers, and will have a complete audit trail GA date: February…",
-   "published": "2025-01-08T00:15:04+00:00",
-   "products": [
-    "Exchange",
-    "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "fa5f5cb03ece",
-   "title": "Microsoft Teams: Chat for organizers and presenters in structured meetings and webinars",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=392328",
-   "summary": "Organizers, co-organizers, and presenters can chat privately in a separate chat from attendees. This chat is available to access before, during, and after the event. GA date: October CY2026",
-   "published": "2024-04-08T23:15:13+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "d4b123e2c0c7",
-   "title": "Microsoft Purview compliance portal: eDiscovery (Premium) – Hold reports (U.S. Government clouds)",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=93269",
-   "summary": "Out-of-the-box reports that contain information about all legal holds associated with eDiscovery cases in the Microsoft Purview compliance portal. Sort and filter your view based on various criteria and download the aggregated information for further analysis. Updated December 11, 2026: We have paused rollout of this…",
-   "published": "2022-06-02T23:05:14+00:00",
-   "products": [
-    "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "a36a261f32d7",
-   "title": "Microsoft Purview compliance portal: eDiscovery (Premium) – Hold reports",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=93268",
-   "summary": "Out-of-the-box reports that contain information about all legal holds associated with eDiscovery cases in the Microsoft Purview compliance portal. Sort and filter your view based on various criteria and download the aggregated information for further analysis. Updated December 11, 2026: We have paused rollout of this…",
-   "published": "2022-06-02T23:05:12+00:00",
+   "id": "415e8db13e79",
+   "title": "Microsoft Purview compliance portal: Information Protection - Sensitivity label grouping modernization",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=386901",
+   "summary": "To help improve label usability and configuration, the sensitivity labeling scheme will be simplified to only consist of labels and label groupings. These new label groupings allow admins to better organize and categorize their labels (previously done via parent labels). GA date: November CY2026",
+   "published": "2024-03-14T00:15:09+00:00",
    "products": [
     "Purview"
    ],
