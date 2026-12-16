@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "bebaa80d1ede",
+   "title": "Chromium CVE-2026-134401: Improper input validation",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "published": "2026-12-16T16:00:00+00:00"
+  },
+  {
+   "id": "1a8c90dac72f",
+   "title": "Chromium CVE-2026-126882: Information leak",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+   "published": "2026-12-16T16:00:00+00:00"
+  },
+  {
+   "id": "d6688a6a8e80",
+   "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+   "summary": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
+   "published": "2026-12-16T16:00:00+00:00"
+  },
+  {
    "id": "dcef87049c9c",
    "title": "Chromium CVE-2026-141875: Use after free",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
@@ -151,27 +172,6 @@
    "id": "c9596b5acb42",
    "title": "Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "ff860fd60c75",
-   "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "c4ac91b143d7",
-   "title": "Chromium CVE-2026-147921: Use after free in Autofill in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "253fac5f3ab1",
-   "title": "Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855",
    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
    "published": "2026-12-15T16:00:00+00:00"
   }

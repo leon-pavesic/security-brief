@@ -259,30 +259,6 @@
    "feature_id": null
   },
   {
-   "id": "ec5d01b15864",
-   "title": "Power Apps: Use the modern Attachments control in production canvas apps",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580453",
-   "summary": "The modern Attachments control is planned to reach general availability for canvas apps. Makers can add, download, and remove files through a Fluent attachment experience, use the control in forms or standalone, and save changes with SubmitForm or Power Fx. More info…",
-   "published": "2026-12-15T00:07:57+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": "Generally available",
-   "feature_id": null
-  },
-  {
-   "id": "736197bc18ff",
-   "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
-   "summary": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture…",
-   "published": "2026-12-15T00:07:57+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "a74dddadbaa3",
    "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
@@ -290,19 +266,6 @@
    "published": "2026-12-11T23:02:19+00:00",
    "products": [
     "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "451b971805d3",
-   "title": "Microsoft Teams: Refresh your deck without resharing",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582951",
-   "summary": "Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you’re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it. GA date: January CY2027",
-   "published": "2026-12-11T23:02:19+00:00",
-   "products": [
-    "Teams",
-    "Microsoft 365 Apps"
    ],
    "stage": null,
    "feature_id": null
@@ -393,18 +356,6 @@
    "feature_id": null
   },
   {
-   "id": "178e17eb8577",
-   "title": "Microsoft Teams: Activity in other accounts and orgs improvements",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577901",
-   "summary": "Stay up-to-date with what's happening in your other accounts and organizations with the 'Activity in Other Accounts and Orgs' panel. Preview and open chats, channels, and other activity in other accounts and orgs from your main Teams window, without switching tenants. More info…",
-   "published": "2026-10-30T22:08:34+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "a0a83fce90a4",
    "title": "Microsoft Viva: Glint - Teams notification customization",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577175",
@@ -441,6 +392,19 @@
    "feature_id": null
   },
   {
+   "id": "bdd08323d9fe",
+   "title": "OneDrive: Anchored comments in the PDF viewer",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569020",
+   "summary": "Microsoft is adding anchored comments to the PDF viewer in OneDrive and SharePoint on the web. Users can attach a comment to a specific spot on a page, to selected text, and collaborate through replies and @mentions — bringing PDF review to parity with commenting in Office documents. This feature will be on by default…",
+   "published": "2026-08-07T21:45:15+00:00",
+   "products": [
+    "SharePoint",
+    "OneDrive"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "2f663ea7b1e9",
    "title": "Microsoft Purview: Data Loss Prevention - Rule-based tagging and auto-resolution of alerts based on business needs of the customer.",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=568371",
@@ -448,6 +412,32 @@
    "published": "2026-07-28T22:43:45+00:00",
    "products": [
     "Purview"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "2774dfe1fb42",
+   "title": "Thumbnail view for PDFs is available in OneDrive and SharePoint on the web",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566696",
+   "summary": "We are improving PDF navigation in OneDrive and SharePoint on the web by adding a thumbnail view in the PDF viewer. Users will be able to open a thumbnail panel to visually browse pages in a PDF and jump directly to a selected page. This update helps users navigate long PDFs more quickly, especially when they need to…",
+   "published": "2026-07-09T23:00:39+00:00",
+   "products": [
+    "SharePoint",
+    "OneDrive"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "2946b625309d",
+   "title": "OneDrive: Block screen capture for sensitivity-labeled PDFs in the OneDrive and SharePoint web viewer",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566695",
+   "summary": "The OneDrive and SharePoint web PDF viewer will block screen capture in Microsoft Edge when users open PDFs whose sensitivity (MIP) label without Copy (EXTRACT) permission. GA date: August CY2026",
+   "published": "2026-07-01T23:03:18+00:00",
+   "products": [
+    "SharePoint",
+    "OneDrive"
    ],
    "stage": null,
    "feature_id": null
@@ -472,6 +462,19 @@
    "published": "2026-02-13T00:15:26+00:00",
    "products": [
     "Teams"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "e8bd96e64762",
+   "title": "SharePoint: Text Editor Copilot 'Refine' update",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=497132",
+   "summary": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing…",
+   "published": "2025-07-09T23:00:43+00:00",
+   "products": [
+    "SharePoint",
+    "Copilot"
    ],
    "stage": null,
    "feature_id": null

@@ -1,13 +1,33 @@
 {
  "stories": [
   {
+   "id": "b8d645fae336",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 19:04 UTC",
+   "sources": "BleepingComputer, The Hacker News, CISA Cybersecurity Advisories, SecurityWeek, Microsoft Security Blog, Born's IT and Windows Blog, Ars Technica Security, Microsoft Security Response Center, Dark Reading",
+   "url": "story/b8d645fae336.html"
+  },
+  {
+   "id": "bded8154ecec",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 15:28 UTC",
+   "sources": "BleepingComputer, SecurityWeek, The Hacker News, CISA Cybersecurity Advisories",
+   "url": "story/bded8154ecec.html"
+  },
+  {
    "id": "8d286c5d2a39",
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S…",
    "priority": "Critical",
    "category": "AI Risk Lab",
    "date": "16 Dec 2026, 03:00 UTC",
-   "sources": "KrebsOnSecurity, The Hacker News, BleepingComputer, Ars Technica Security, Microsoft Security Blog, Born's IT and Windows Blog, Microsoft Security Response Center, CISA Cybersecurity Advisories, SecurityWeek, Dark Reading",
+   "sources": "KrebsOnSecurity, The Hacker News, BleepingComputer, Ars Technica Security",
    "url": "story/8d286c5d2a39.html"
   },
   {
@@ -19,26 +39,6 @@
    "date": "11 Dec 2026, 09:34 UTC",
    "sources": "BleepingComputer, SecurityWeek, The Hacker News",
    "url": "story/5d221824c4b5.html"
-  },
-  {
-   "id": "f48f74f09b9e",
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 08:18 UTC",
-   "sources": "SecurityWeek, The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/f48f74f09b9e.html"
-  },
-  {
-   "id": "c7bf1a67ef6e",
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "10 Dec 2026, 09:44 UTC",
-   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
-   "url": "story/c7bf1a67ef6e.html"
   },
   {
    "id": "968842a2ced4",
@@ -121,14 +121,14 @@
    "url": "story/e25416299ef7.html"
   },
   {
-   "id": "dfdd22e584bc",
-   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver…",
-   "priority": "High",
+   "id": "c267cac1c798",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb…",
+   "priority": "Critical",
    "category": "Patch Radar",
-   "date": "16 Dec 2026, 11:18 UTC",
-   "sources": "SecurityWeek, The Hacker News",
-   "url": "story/dfdd22e584bc.html"
+   "date": "16 Dec 2026, 14:22 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/c267cac1c798.html"
   },
   {
    "id": "70cdbce553f2",
@@ -151,56 +151,6 @@
    "url": "story/f52831b73035.html"
   },
   {
-   "id": "3f511570b672",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 21:06 UTC",
-   "sources": "Dark Reading, The Hacker News, BleepingComputer",
-   "url": "story/3f511570b672.html"
-  },
-  {
-   "id": "84dc40921549",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "summary": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents…",
-   "priority": "High",
-   "category": "AI Risk Lab",
-   "date": "15 Dec 2026, 19:15 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/84dc40921549.html"
-  },
-  {
-   "id": "49454a89d2f7",
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft.NET flaw that is already under widespread exploitation.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "15 Dec 2026, 17:46 UTC",
-   "sources": "Dark Reading",
-   "url": "story/49454a89d2f7.html"
-  },
-  {
-   "id": "af19ba0e8c96",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 16:00 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/af19ba0e8c96.html"
-  },
-  {
-   "id": "01529c923133",
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "priority": "High",
-   "category": "AI Risk Lab",
-   "date": "14 Dec 2026, 22:32 UTC",
-   "sources": "Dark Reading",
-   "url": "story/01529c923133.html"
-  },
-  {
    "id": "e0da2740761a",
    "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
    "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted…",
@@ -221,24 +171,74 @@
    "url": "story/9c1670c01a95.html"
   },
   {
-   "id": "e464c12ae83f",
-   "title": "Chromium CVE-2026-148062: Missing authorization",
-   "summary": "Information published.",
+   "id": "d48dfdfb3e97",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "16 Dec 2026, 05:39 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/e464c12ae83f.html"
+   "date": "16 Dec 2026, 18:15 UTC",
+   "sources": "BleepingComputer, The Hacker News",
+   "url": "story/d48dfdfb3e97.html"
   },
   {
-   "id": "078fbfde405d",
-   "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "id": "bebaa80d1ede",
+   "title": "Chromium CVE-2026-134401: Improper input validation",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "15 Dec 2026, 16:00 UTC",
+   "date": "16 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/078fbfde405d.html"
+   "url": "story/bebaa80d1ede.html"
+  },
+  {
+   "id": "d6688a6a8e80",
+   "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+   "summary": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/d6688a6a8e80.html"
+  },
+  {
+   "id": "3f511570b672",
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 21:06 UTC",
+   "sources": "Dark Reading, The Hacker News, BleepingComputer",
+   "url": "story/3f511570b672.html"
+  },
+  {
+   "id": "84dc40921549",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "summary": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "15 Dec 2026, 19:15 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/84dc40921549.html"
+  },
+  {
+   "id": "49454a89d2f7",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft.NET flaw that is already under widespread exploitation.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "15 Dec 2026, 17:46 UTC",
+   "sources": "Dark Reading",
+   "url": "story/49454a89d2f7.html"
+  },
+  {
+   "id": "af19ba0e8c96",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 16:00 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/af19ba0e8c96.html"
   },
   {
    "id": "62d3a9ee5217",
@@ -251,14 +251,14 @@
    "url": "story/62d3a9ee5217.html"
   },
   {
-   "id": "3992292084d6",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread…",
+   "id": "01529c923133",
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 15:37 UTC",
-   "sources": "The Hacker News",
-   "url": "story/3992292084d6.html"
+   "category": "AI Risk Lab",
+   "date": "14 Dec 2026, 22:32 UTC",
+   "sources": "Dark Reading",
+   "url": "story/01529c923133.html"
   },
   {
    "id": "680ef6e858e4",
@@ -269,6 +269,66 @@
    "date": "10 Dec 2026, 00:30 UTC",
    "sources": "Born's IT and Windows Blog",
    "url": "story/680ef6e858e4.html"
+  },
+  {
+   "id": "fe64bcefc279",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 22:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/fe64bcefc279.html"
+  },
+  {
+   "id": "0e570f4b2e8a",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 21:37 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/0e570f4b2e8a.html"
+  },
+  {
+   "id": "ab60c85c03ff",
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 20:52 UTC",
+   "sources": "The Record",
+   "url": "story/ab60c85c03ff.html"
+  },
+  {
+   "id": "05223b703a89",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 20:42 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/05223b703a89.html"
+  },
+  {
+   "id": "6d181fbae688",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 16:56 UTC",
+   "sources": "The Hacker News",
+   "url": "story/6d181fbae688.html"
+  },
+  {
+   "id": "b11e4ef71bd8",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "16 Dec 2026, 16:46 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/b11e4ef71bd8.html"
   },
   {
    "id": "358afb00df00",
@@ -341,6 +401,156 @@
    "url": "story/1a7483ef2441.html"
   },
   {
+   "id": "ff860fd60c75",
+   "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "15 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/ff860fd60c75.html"
+  },
+  {
+   "id": "baa8b775c766",
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "15 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/baa8b775c766.html"
+  },
+  {
+   "id": "6094a408a0c1",
+   "title": "Siemens Private Mendix Platform",
+   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "15 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/6094a408a0c1.html"
+  },
+  {
+   "id": "3992292084d6",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 15:37 UTC",
+   "sources": "The Hacker News",
+   "url": "story/3992292084d6.html"
+  },
+  {
+   "id": "42c9ac6e168d",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "14 Dec 2026, 07:48 UTC",
+   "sources": "The Hacker News",
+   "url": "story/42c9ac6e168d.html"
+  },
+  {
+   "id": "cd1b6540d11a",
+   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "11 Dec 2026, 18:26 UTC",
+   "sources": "Dark Reading",
+   "url": "story/cd1b6540d11a.html"
+  },
+  {
+   "id": "b3ddc07874c3",
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "11 Dec 2026, 12:00 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b3ddc07874c3.html"
+  },
+  {
+   "id": "2a67482d8c89",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "10 Dec 2026, 23:15 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/2a67482d8c89.html"
+  },
+  {
+   "id": "404e8f36cebf",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 21:00 UTC",
+   "sources": "The Record",
+   "url": "story/404e8f36cebf.html"
+  },
+  {
+   "id": "341b9d0a6d95",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 20:43 UTC",
+   "sources": "The Record",
+   "url": "story/341b9d0a6d95.html"
+  },
+  {
+   "id": "d6014188e611",
+   "title": "States sue AI giants to halt development of new models",
+   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 18:54 UTC",
+   "sources": "The Record",
+   "url": "story/d6014188e611.html"
+  },
+  {
+   "id": "f8741f938242",
+   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 14:46 UTC",
+   "sources": "Dark Reading",
+   "url": "story/f8741f938242.html"
+  },
+  {
+   "id": "99032686521e",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 13:00 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/99032686521e.html"
+  },
+  {
+   "id": "022f09b65baf",
+   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 11:31 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/022f09b65baf.html"
+  },
+  {
+   "id": "a8fd15d0d409",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 09:34 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/a8fd15d0d409.html"
+  },
+  {
    "id": "8909b3729689",
    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
@@ -353,7 +563,7 @@
   {
    "id": "fd16184607fc",
    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital…",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital…",
    "priority": "Standard",
    "category": "AI Risk Lab",
    "date": "15 Dec 2026, 22:23 UTC",
@@ -399,166 +609,6 @@
    "date": "15 Dec 2026, 16:05 UTC",
    "sources": "Troy Hunt",
    "url": "story/d2237014d21e.html"
-  },
-  {
-   "id": "baa8b775c766",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "15 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/baa8b775c766.html"
-  },
-  {
-   "id": "6094a408a0c1",
-   "title": "Siemens Private Mendix Platform",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "15 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/6094a408a0c1.html"
-  },
-  {
-   "id": "1f785d376082",
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 16:52 UTC",
-   "sources": "The Hacker News, BleepingComputer",
-   "url": "story/1f785d376082.html"
-  },
-  {
-   "id": "b69c46f5b8d2",
-   "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
-   "summary": "Corrected CVSS score. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "14 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/b69c46f5b8d2.html"
-  },
-  {
-   "id": "42c9ac6e168d",
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "14 Dec 2026, 07:48 UTC",
-   "sources": "The Hacker News",
-   "url": "story/42c9ac6e168d.html"
-  },
-  {
-   "id": "cd1b6540d11a",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "11 Dec 2026, 18:26 UTC",
-   "sources": "Dark Reading",
-   "url": "story/cd1b6540d11a.html"
-  },
-  {
-   "id": "b3ddc07874c3",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "11 Dec 2026, 12:00 UTC",
-   "sources": "The Hacker News",
-   "url": "story/b3ddc07874c3.html"
-  },
-  {
-   "id": "2a67482d8c89",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "10 Dec 2026, 23:15 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/2a67482d8c89.html"
-  },
-  {
-   "id": "f8741f938242",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 14:46 UTC",
-   "sources": "Dark Reading",
-   "url": "story/f8741f938242.html"
-  },
-  {
-   "id": "99032686521e",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 13:00 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/99032686521e.html"
-  },
-  {
-   "id": "022f09b65baf",
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 11:31 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/022f09b65baf.html"
-  },
-  {
-   "id": "a8fd15d0d409",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 09:34 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/a8fd15d0d409.html"
-  },
-  {
-   "id": "44d51d4265d8",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 20:00 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/44d51d4265d8.html"
-  },
-  {
-   "id": "7a0e6cce6bf1",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "15 Dec 2026, 17:26 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/7a0e6cce6bf1.html"
-  },
-  {
-   "id": "16dcfae38f7e",
-   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
-   "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "15 Dec 2026, 16:11 UTC",
-   "sources": "The Record",
-   "url": "story/16dcfae38f7e.html"
-  },
-  {
-   "id": "b5ee0d0d921d",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "15 Dec 2026, 15:01 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/b5ee0d0d921d.html"
   },
   {
    "id": "16cdedc1bf5d",
@@ -641,64 +691,24 @@
    "url": "story/4941ee6ec476.html"
   },
   {
-   "id": "8b4c150c767e",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to…",
+   "id": "1f785d376082",
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 20:59 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/8b4c150c767e.html"
+   "date": "14 Dec 2026, 16:52 UTC",
+   "sources": "The Hacker News, BleepingComputer",
+   "url": "story/1f785d376082.html"
   },
   {
-   "id": "ff6e448e6386",
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 20:00 UTC",
-   "sources": "The Record",
-   "url": "story/ff6e448e6386.html"
-  },
-  {
-   "id": "0d092bdeb2f4",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept…",
+   "id": "b69c46f5b8d2",
+   "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+   "summary": "Corrected CVSS score. This is an informational change only.",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "14 Dec 2026, 19:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/0d092bdeb2f4.html"
-  },
-  {
-   "id": "2e3d2a824b63",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "summary": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 18:45 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/2e3d2a824b63.html"
-  },
-  {
-   "id": "6be4848a9339",
-   "title": "International law enforcement maneuver takes down Akira ransomware gang",
-   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 17:09 UTC",
-   "sources": "The Record",
-   "url": "story/6be4848a9339.html"
-  },
-  {
-   "id": "147f053cda64",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 15:01 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/147f053cda64.html"
+   "date": "14 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/b69c46f5b8d2.html"
   },
   {
    "id": "44d4ce5377d1",
@@ -841,44 +851,84 @@
    "url": "story/022dcbb71982.html"
   },
   {
-   "id": "c85185f57036",
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.",
+   "id": "15568c30b142",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "16 Dec 2026, 20:46 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/15568c30b142.html"
+  },
+  {
+   "id": "548c8e1007f2",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "09 Dec 2026, 20:57 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/c85185f57036.html"
+   "date": "16 Dec 2026, 20:38 UTC",
+   "sources": "Dark Reading",
+   "url": "story/548c8e1007f2.html"
   },
   {
-   "id": "ec4d3306f132",
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "09 Dec 2026, 20:11 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/ec4d3306f132.html"
-  },
-  {
-   "id": "f8f45bd95d62",
-   "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
-   "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be…",
+   "id": "69f115acb15e",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "09 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/f8f45bd95d62.html"
+   "date": "16 Dec 2026, 19:26 UTC",
+   "sources": "The Hacker News",
+   "url": "story/69f115acb15e.html"
   },
   {
-   "id": "cc81c25b1530",
-   "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
-   "summary": "Added FAQ information. This is an informational change only.",
+   "id": "d98356197d2b",
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 17:24 UTC",
+   "sources": "The Record",
+   "url": "story/d98356197d2b.html"
+  },
+  {
+   "id": "9aeecdebea99",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 17:00 UTC",
+   "sources": "The Hacker News",
+   "url": "story/9aeecdebea99.html"
+  },
+  {
+   "id": "e4df2e47d58d",
+   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+   "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 15:48 UTC",
+   "sources": "Dark Reading",
+   "url": "story/e4df2e47d58d.html"
+  },
+  {
+   "id": "e6870311d610",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 15:16 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e6870311d610.html"
+  },
+  {
+   "id": "d258602b7fee",
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "09 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/cc81c25b1530.html"
+   "date": "16 Dec 2026, 15:00 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d258602b7fee.html"
   },
   {
    "id": "077d449a00e8",
@@ -889,16 +939,6 @@
    "date": "16 Dec 2026, 14:45 UTC",
    "sources": "The Record",
    "url": "story/077d449a00e8.html"
-  },
-  {
-   "id": "c267cac1c798",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 14:22 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/c267cac1c798.html"
   },
   {
    "id": "795c2344da19",
@@ -981,16 +1021,6 @@
    "url": "story/9afa20649552.html"
   },
   {
-   "id": "14465fb702c6",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 06:26 UTC",
-   "sources": "The Hacker News",
-   "url": "story/14465fb702c6.html"
-  },
-  {
    "id": "46a428503bb9",
    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
    "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
@@ -1001,54 +1031,44 @@
    "url": "story/46a428503bb9.html"
   },
   {
-   "id": "0197306210e4",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of…",
+   "id": "44d51d4265d8",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 22:06 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0197306210e4.html"
+   "date": "15 Dec 2026, 20:00 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/44d51d4265d8.html"
   },
   {
-   "id": "3c273fc18a9a",
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+   "id": "7a0e6cce6bf1",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 19:31 UTC",
-   "sources": "The Record",
-   "url": "story/3c273fc18a9a.html"
-  },
-  {
-   "id": "5e88928fac88",
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "15 Dec 2026, 16:32 UTC",
+   "category": "AI Risk Lab",
+   "date": "15 Dec 2026, 17:26 UTC",
    "sources": "SecurityWeek",
-   "url": "story/5e88928fac88.html"
+   "url": "story/7a0e6cce6bf1.html"
   },
   {
-   "id": "9381a719dcc6",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs…",
+   "id": "16dcfae38f7e",
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 16:22 UTC",
-   "sources": "The Hacker News",
-   "url": "story/9381a719dcc6.html"
+   "category": "AI Risk Lab",
+   "date": "15 Dec 2026, 16:11 UTC",
+   "sources": "The Record",
+   "url": "story/16dcfae38f7e.html"
   },
   {
-   "id": "5276f906dc4f",
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a…",
+   "id": "b5ee0d0d921d",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "15 Dec 2026, 16:10 UTC",
-   "sources": "The Hacker News",
-   "url": "story/5276f906dc4f.html"
+   "category": "Industry & Research",
+   "date": "15 Dec 2026, 15:01 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/b5ee0d0d921d.html"
   },
   {
    "id": "44ad4690a7ff",
@@ -1231,14 +1251,64 @@
    "url": "story/62a49de440a9.html"
   },
   {
-   "id": "dfc31c910864",
-   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so…",
+   "id": "8b4c150c767e",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "14 Dec 2026, 15:33 UTC",
-   "sources": "Dark Reading",
-   "url": "story/dfc31c910864.html"
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 20:59 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/8b4c150c767e.html"
+  },
+  {
+   "id": "ff6e448e6386",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 20:00 UTC",
+   "sources": "The Record",
+   "url": "story/ff6e448e6386.html"
+  },
+  {
+   "id": "0d092bdeb2f4",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "14 Dec 2026, 19:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/0d092bdeb2f4.html"
+  },
+  {
+   "id": "2e3d2a824b63",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "summary": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 18:45 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/2e3d2a824b63.html"
+  },
+  {
+   "id": "6be4848a9339",
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 17:09 UTC",
+   "sources": "The Record",
+   "url": "story/6be4848a9339.html"
+  },
+  {
+   "id": "147f053cda64",
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 15:01 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/147f053cda64.html"
   },
   {
    "id": "b39a79c95080",
@@ -1631,34 +1701,54 @@
    "url": "story/684339ece467.html"
   },
   {
-   "id": "2903040c62ad",
-   "title": "Operation Checkmate: Infrastruktur der Chaos-Ransomware-Gruppe abgeschaltet",
-   "summary": "Das LKA Niedersachen und die Staatsanwaltschaft Oldenburg haben im Rahmen der Operation Checkmate die Infrastruktur und die Leak-Seiten der Chaos-Ransomware-Gruppe…",
+   "id": "0197306210e4",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "09 Dec 2026, 22:09 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/2903040c62ad.html"
+   "date": "15 Dec 2026, 22:06 UTC",
+   "sources": "Dark Reading",
+   "url": "story/0197306210e4.html"
   },
   {
-   "id": "71c51444667f",
-   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-   "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+   "id": "3c273fc18a9a",
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 19:31 UTC",
+   "sources": "The Record",
+   "url": "story/3c273fc18a9a.html"
+  },
+  {
+   "id": "5e88928fac88",
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding…",
    "priority": "Standard",
    "category": "Microsoft",
-   "date": "09 Dec 2026, 19:51 UTC",
-   "sources": "The Record",
-   "url": "story/71c51444667f.html"
+   "date": "15 Dec 2026, 16:32 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/5e88928fac88.html"
   },
   {
-   "id": "9bb4bb039a5d",
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and…",
+   "id": "9381a719dcc6",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "09 Dec 2026, 17:28 UTC",
+   "date": "15 Dec 2026, 16:22 UTC",
    "sources": "The Hacker News",
-   "url": "story/9bb4bb039a5d.html"
+   "url": "story/9381a719dcc6.html"
+  },
+  {
+   "id": "5276f906dc4f",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "15 Dec 2026, 16:10 UTC",
+   "sources": "The Hacker News",
+   "url": "story/5276f906dc4f.html"
   },
   {
    "id": "170308b97a45",
@@ -1751,34 +1841,14 @@
    "url": "story/c5bd04e3d0a0.html"
   },
   {
-   "id": "a0ba47e25fe0",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.",
+   "id": "dfc31c910864",
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 21:56 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/a0ba47e25fe0.html"
-  },
-  {
-   "id": "f3c1d6a9e2d9",
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "14 Dec 2026, 20:49 UTC",
+   "category": "AI Risk Lab",
+   "date": "14 Dec 2026, 15:33 UTC",
    "sources": "Dark Reading",
-   "url": "story/f3c1d6a9e2d9.html"
-  },
-  {
-   "id": "58079d2cbe56",
-   "title": "Upcoming Speaking Engagements",
-   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "14 Dec 2026, 17:09 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/58079d2cbe56.html"
+   "url": "story/dfc31c910864.html"
   },
   {
    "id": "c66761e38d57",
@@ -2061,44 +2131,34 @@
    "url": "story/d315ea190eeb.html"
   },
   {
-   "id": "06df7ce7ac79",
-   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted…",
+   "id": "a0ba47e25fe0",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "09 Dec 2026, 21:14 UTC",
-   "sources": "Dark Reading",
-   "url": "story/06df7ce7ac79.html"
-  },
-  {
-   "id": "c80671ee59ea",
-   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-   "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "09 Dec 2026, 16:58 UTC",
-   "sources": "Dark Reading",
-   "url": "story/c80671ee59ea.html"
-  },
-  {
-   "id": "39a3bbac228d",
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "09 Dec 2026, 15:41 UTC",
-   "sources": "Dark Reading",
-   "url": "story/39a3bbac228d.html"
-  },
-  {
-   "id": "3d7622148349",
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "09 Dec 2026, 15:01 UTC",
+   "date": "14 Dec 2026, 21:56 UTC",
    "sources": "BleepingComputer",
-   "url": "story/3d7622148349.html"
+   "url": "story/a0ba47e25fe0.html"
+  },
+  {
+   "id": "f3c1d6a9e2d9",
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "14 Dec 2026, 20:49 UTC",
+   "sources": "Dark Reading",
+   "url": "story/f3c1d6a9e2d9.html"
+  },
+  {
+   "id": "58079d2cbe56",
+   "title": "Upcoming Speaking Engagements",
+   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "14 Dec 2026, 17:09 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/58079d2cbe56.html"
   },
   {
    "id": "56c1b8662fd7",
@@ -2549,26 +2609,6 @@
    "date": "09 Dec 2026, 23:00 UTC",
    "sources": "SecurityWeek",
    "url": "story/e21152bc5a03.html"
-  },
-  {
-   "id": "adc3903af75a",
-   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-   "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "09 Dec 2026, 21:32 UTC",
-   "sources": "The Record",
-   "url": "story/adc3903af75a.html"
-  },
-  {
-   "id": "ccc788a83578",
-   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-   "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "09 Dec 2026, 17:30 UTC",
-   "sources": "The Record",
-   "url": "story/ccc788a83578.html"
   }
  ]
 }
