@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "bcd5fd1d3b7a",
+   "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+   "link": "https://azure.microsoft.com/updates?id=583252",
+   "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
+   "published": "2026-12-15T19:03:39+00:00"
+  },
+  {
    "id": "b2a6a919c5be",
    "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
    "link": "https://azure.microsoft.com/updates?id=580100",
@@ -167,13 +174,6 @@
    "link": "https://azure.microsoft.com/updates?id=581328",
    "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
    "published": "2026-11-24T16:42:20+00:00"
-  },
-  {
-   "id": "8b7c474bc893",
-   "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
-   "link": "https://azure.microsoft.com/updates?id=581333",
-   "summary": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you provide. Agents ca",
-   "published": "2026-11-23T21:16:32+00:00"
   }
  ]
 }

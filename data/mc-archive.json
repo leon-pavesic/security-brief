@@ -1,6 +1,153 @@
 {
  "items": [
   {
+   "id": "bd755c5b5dad",
+   "title": "MC1595013: Updates available for Microsoft 365 Apps for Monthly Enterprise Channel",
+   "link": "https://mc.merill.net/message/MC1595013",
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Monthly Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 15th, 2026 (PST). How this will affect your organization: If your Microsoft…",
+   "published": "2026-12-16T01:00:58+00:00"
+  },
+  {
+   "id": "dd14d4623af5",
+   "title": "MC1584666: Microsoft Teams: Interpreter Agent for events",
+   "link": "https://mc.merill.net/message/MC1584666",
+   "summary": "Microsoft Teams introduces Interpreter Agent for Events, providing real-time AI audio interpretation in up to 10 languages for town halls and webinars. Rolling out from February to April 2027, it allows organizers to enable interpretation pre-event, with attendees selecting languages and audio balance during events…",
+   "published": "2026-12-16T00:48:52+00:00"
+  },
+  {
+   "id": "78c75f7af8f0",
+   "title": "MC1583195: Restrict External Email sharing for Copilot",
+   "link": "https://mc.merill.net/message/MC1583195",
+   "summary": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026.",
+   "published": "2026-12-16T00:48:26+00:00"
+  },
+  {
+   "id": "b0217d4ec5b9",
+   "title": "MC1578590: Microsoft Plugin Registry in Office",
+   "link": "https://mc.merill.net/message/MC1578590",
+   "summary": "The Microsoft Plugin Registry is rolling out to Copilot in Word and Excel from November to December 2026, allowing users to access plugins directly within these apps. Organizations should review plugin access, update guidance, and prepare users, with no identified compliance concerns.",
+   "published": "2026-12-16T00:48:02+00:00"
+  },
+  {
+   "id": "e0591bb541c9",
+   "title": "MC1577158: Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+   "link": "https://mc.merill.net/message/MC1577158",
+   "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting documentation and…",
+   "published": "2026-12-16T00:47:39+00:00"
+  },
+  {
+   "id": "628f90f44dc4",
+   "title": "MC1592704: Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers",
+   "link": "https://mc.merill.net/message/MC1592704",
+   "summary": "Recent updates have removed support for XSLT (Extensible Stylesheet Language Transformations) in most major web browsers. This removal will affect a subset of legacy features within Power Platform services and Dynamics 365 apps, causing them to no longer function as designed. How does this affect me? With the removal…",
+   "published": "2026-12-16T00:46:10+00:00"
+  },
+  {
+   "id": "e469d189dbc4",
+   "title": "MC1595002: Microsoft Copilot: Expanded availability of Grok models through SpaceXSI as a Microsoft subprocessor",
+   "link": "https://mc.merill.net/message/MC1595002",
+   "summary": "Microsoft is expanding Grok model availability in Copilot via SpaceXSI as a subprocessor, with a new admin setting rolling out December 15, 2026, enabled by default January 21, 2027. Access requires usage-based billing configuration; US Gov Cloud and EU/EFTA customers have restrictions. Administrators must manage…",
+   "published": "2026-12-16T00:43:46+00:00"
+  },
+  {
+   "id": "e63f5ec3064c",
+   "title": "MC1595000: Microsoft Copilot: Mistral Large rolling out through Copilot Cowork (Frontier)",
+   "link": "https://mc.merill.net/message/MC1595000",
+   "summary": "Microsoft Copilot is adding the Mistral Large 4 AI model via Copilot Cowork for Frontier program customers. It is disabled by default and requires admin enablement with acceptance of Mistral's terms. Mistral processes data independently under specific terms and is available in supported commercial regions, excluding…",
+   "published": "2026-12-16T00:42:38+00:00"
+  },
+  {
+   "id": "59179027c47d",
+   "title": "MC1509780: Intune ending support for Windows MDM-only enrollment CNAME auto-discovery",
+   "link": "https://mc.merill.net/message/MC1509780",
+   "summary": "Starting December 15, 2026, Intune will end support for DNS CNAME-based auto-discovery in Windows MDM-only enrollment. Affected organizations must have users manually enter the Microsoft enrollment server URL during enrollment. Existing devices and other enrollment methods remain unaffected. Update guidance…",
+   "published": "2026-12-16T00:42:17+00:00"
+  },
+  {
+   "id": "22693be17b46",
+   "title": "MC1594989: Microsoft Outlook for Windows: Extended support timeline and migration updates",
+   "link": "https://mc.merill.net/message/MC1594989",
+   "summary": "Support for classic Outlook for Windows is extended from 2029 to at least 2035, aligning with Exchange Server on-premises. Starting January 2027, a new button will allow running new Outlook alongside classic Outlook. Migration remains admin-controlled with no automatic switch planned in March 2027.",
+   "published": "2026-12-16T00:24:29+00:00"
+  },
+  {
+   "id": "4fdec3f649b0",
+   "title": "MC1594987: Microsoft Excel for Windows and Microsoft 365 Apps: 3D Maps retirement",
+   "link": "https://mc.merill.net/message/MC1594987",
+   "summary": "Microsoft is retiring 3D Maps in Excel for Windows and Microsoft 365 Apps due to the retirement of Bing Maps REST Services. From December 8, 2026, 3D Maps will be disabled by default, and fully retired by mid-March 2027, preventing users from creating or editing 3D map tours. Users should export tours before then.",
+   "published": "2026-12-16T00:23:51+00:00"
+  },
+  {
+   "id": "b46665d63292",
+   "title": "MC1530610: SharePoint Lists: Refreshed user experience",
+   "link": "https://mc.merill.net/message/MC1530610",
+   "summary": "Microsoft is refreshing the SharePoint Lists user experience to improve navigation, visibility of views and filters, and ease of common actions. The update includes a reorganized command bar and clearer breadcrumb navigation. Rollout begins mid-December 2026, completing by January 2027. No action is required.",
+   "published": "2026-12-16T00:14:09+00:00"
+  },
+  {
+   "id": "25038856e91f",
+   "title": "MC1584660: Sales Development Agent and Service Agent in Microsoft 365: Copilot Credits billing",
+   "link": "https://mc.merill.net/message/MC1584660",
+   "summary": "Starting December 7, 2026, Sales Development and Service Agents in Microsoft 365 Frontier program enter paid preview, consuming Copilot Credits. Both require admin activation, spending policies, and enrollment in Frontier with necessary licenses. Usage billing and governance are managed via Agent 365 in the Microsoft…",
+   "published": "2026-12-15T23:51:24+00:00"
+  },
+  {
+   "id": "f75d70fa3635",
+   "title": "MC1594821: Ask Microsoft Security: Defending against ARTEX and AI-powered attacks",
+   "link": "https://mc.merill.net/message/MC1594821",
+   "summary": "Threat actors are using agentic AI frameworks like ARTEX to accelerate real-world attacks, including the active exploitation of vulnerabilities in ASP.NET and IIS. While applying security updates is critical, organizations also need to assess their exposure, investigate potential compromise, and address persistent…",
+   "published": "2026-12-15T21:55:05+00:00"
+  },
+  {
+   "id": "41b678b30855",
+   "title": "MC1449182: Microsoft 365 Copilot: Copilot Pages and Notebooks Creation in OneDrive",
+   "link": "https://mc.merill.net/message/MC1449182",
+   "summary": "Starting mid-October 2026, newly created Microsoft 365 Copilot Pages and Notebooks will be stored in OneDrive for Business, enabling existing governance, compliance, data protection, retention, and lifecycle management capabilities to apply. Existing Copilot content remains unchanged; no user action is required.",
+   "published": "2026-12-15T21:22:19+00:00"
+  },
+  {
+   "id": "c7a5635b578a",
+   "title": "MC1594482: Updates available for Microsoft 365 Apps for Semi-Annual Enterprise Channel",
+   "link": "https://mc.merill.net/message/MC1594482",
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Semi-Annual Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 15th, 2026 (PST). How this will affect your organization: If your…",
+   "published": "2026-12-15T19:00:49+00:00"
+  },
+  {
+   "id": "66390958a57c",
+   "title": "MC1594435: Configure Windows quality update experience during OOBE",
+   "link": "https://mc.merill.net/message/MC1594435",
+   "summary": "What and why:A new policy is now available for you to manage the Windows out-of-box experience (OOBE). Normally, devices automatically install the necessary Windows quality updates right during the setup of a new device. However, if you’d like to let users skip this option during OOBE, you can. Configure when to show…",
+   "published": "2026-12-15T17:58:22+00:00"
+  },
+  {
+   "id": "655a16158279",
+   "title": "MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS deprecation",
+   "link": "https://mc.merill.net/message/MC1446796",
+   "summary": "Exchange Web Services (EWS) deprecation starts October 1, 2026, affecting cross-tenant Free/Busy, MailTips, and Calendar Sharing. Migration to Microsoft 365 Cross-Tenant Access Policy is required by early December 2026 to maintain these features. Hybrid/on-premises scenarios are excluded; follow provided guidance to…",
+   "published": "2026-12-15T17:44:46+00:00"
+  },
+  {
+   "id": "30858b55cbc9",
+   "title": "MC1574658: Reactions support for 100,000 person Events",
+   "link": "https://mc.merill.net/message/MC1574658",
+   "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2027. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
+   "published": "2026-12-15T17:11:16+00:00"
+  },
+  {
+   "id": "701d4e18a90b",
+   "title": "MC1464926: Upcoming changes to classic publishing sites, classic user-created pages and custom scripting in SharePoint Online",
+   "link": "https://mc.merill.net/message/MC1464926",
+   "summary": "Microsoft will disable creation of classic publishing sites and pages in SharePoint Online starting March 1, 2027, and make existing classic user-created pages read-only by October 1, 2028. Custom scripting will be disabled. Organizations should assess usage and plan phased modernization to modern SharePoint…",
+   "published": "2026-12-15T17:08:37+00:00"
+  },
+  {
+   "id": "3b22e57e014f",
+   "title": "MC1594320: Content Editor web part removes script from linked files",
+   "link": "https://mc.merill.net/message/MC1594320",
+   "summary": "Note! This Message Center communication may be updated as more details are confirmed. As mentioned in the Service Health Dashboard communication published under SP1585383, we're providing guidance on how admins can take action to restore the affected rendering functionality on any impacted SharePoint Classic sites…",
+   "published": "2026-12-15T15:35:52+00:00"
+  },
+  {
    "id": "12766e741992",
    "title": "MC1593036: Microsoft Teams: Pages (Loop) shared in chats and channels will open in Teams by default",
    "link": "https://mc.merill.net/message/MC1593036",
@@ -55,13 +202,6 @@
    "link": "https://mc.merill.net/message/MC1592943",
    "summary": "IMPORTANT: This notice applies only to environments where:At least one of the following is installed or deployed: Visual Studio 2026, Visual Studio 2022, Visual Studio 2019, and Visual Studio 2017.Scan Cab is used to assess update compliance.The December 2026 Scan Cab was deployed before 7:30 PM PST on December 14…",
    "published": "2026-12-15T03:28:15+00:00"
-  },
-  {
-   "id": "628f90f44dc4",
-   "title": "MC1592704: Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers",
-   "link": "https://mc.merill.net/message/MC1592704",
-   "summary": "Recent updates have removed support for XSLT (Extensible Stylesheet Language Transformations) in most major web browsers. This removal will affect a subset of legacy features within Power Platform services and Dynamics 365 apps, causing them to no longer function as designed. How does this affect me? With the removal…",
-   "published": "2026-12-15T01:04:05+00:00"
   },
   {
    "id": "4f8e4ca89d56",
@@ -279,146 +419,6 @@
    "link": "https://mc.merill.net/message/MC1502773",
    "summary": "Effective November 1, 2026, the reservation option for Dynamics 365 Sales Insights standalone add-on licenses through Volume Licensing (VL) was discontinued. Customers using licenses obtained through reservations may have experienced an immediate loss of service, even before the end of their current contract term…",
    "published": "2026-12-10T20:15:40+00:00"
-  },
-  {
-   "id": "1f7e0cca4cf2",
-   "title": "MC1587046: Take Action: Out-of-band update to address Internet Information Services (IIS) vulnerability",
-   "link": "https://mc.merill.net/message/MC1587046",
-   "summary": "Microsoft has released a Windows out-of-band (OOB) security update to address a security vulnerability tracked as CVE-2026-105519 in Internet Information Services (IIS) that could allow an unauthenticated attacker to bypass certain application access restrictions. To learn more about this vulnerability and recommended…",
-   "published": "2026-12-10T19:15:15+00:00"
-  },
-  {
-   "id": "d03f7ebb2710",
-   "title": "MC1585902: Browser on by default in Copilot Cowork",
-   "link": "https://mc.merill.net/message/MC1585902",
-   "summary": "Browser use is now enabled by default in Copilot Cowork, allowing web tasks without manual activation. Rollout starts December 15, 2026 (Frontier) and January 21, 2027 (worldwide). Existing security policies apply, with user consent required. Admins can manage or restrict browser use via Microsoft 365 settings and…",
-   "published": "2026-12-10T18:31:35+00:00"
-  },
-  {
-   "id": "bf7a2b8310a0",
-   "title": "MC1557760: Microsoft Teams: Registration capacity for town halls and webinars increases to 20,000",
-   "link": "https://mc.merill.net/message/MC1557760",
-   "summary": "Microsoft Teams town halls and webinars registration capacity will scale with attendee capacity, up to 20,000 registrations per event starting early 2027. Teams Enterprise allows up to 3,000; Attendee Capacity Packs enable up to 20,000. No policy changes required; organizers should ensure proper licenses.",
-   "published": "2026-12-10T18:16:42+00:00"
-  },
-  {
-   "id": "9538cfa13504",
-   "title": "MC1575962: Microsoft 365 Copilot: New language preference setting for Voice conversations",
-   "link": "https://mc.merill.net/message/MC1575962",
-   "summary": "Microsoft 365 Copilot will introduce a new voice language preference setting, allowing users to select their preferred spoken language. The rollout will occur worldwide from mid to late December 2026. No admin action or compliance concerns are required.",
-   "published": "2026-12-10T17:10:33+00:00"
-  },
-  {
-   "id": "61d611643b11",
-   "title": "MC1479514: Microsoft Teams: Improved file sharing experience in external chats",
-   "link": "https://mc.merill.net/message/MC1479514",
-   "summary": "Microsoft Teams will enable Attach file and drag-and-drop for external chats by default starting January 2027, improving file sharing while respecting existing OneDrive and SharePoint sharing policies. Admins can disable this via Teams PowerShell. Files are stored in the sender’s OneDrive with permissions…",
-   "published": "2026-12-10T17:06:39+00:00"
-  },
-  {
-   "id": "782d33802809",
-   "title": "MC1585921: Update a shared deck without restarting PowerPoint Live in Microsoft Teams",
-   "link": "https://mc.merill.net/message/MC1585921",
-   "summary": "Presenters in Microsoft Teams can now refresh a shared PowerPoint Live deck mid-meeting to show saved changes without restarting the presentation or changing the current slide. This update, rolling out late December 2026 to early January 2027, improves continuity for all attendees across devices. No admin action is…",
-   "published": "2026-12-09T23:29:32+00:00"
-  },
-  {
-   "id": "fa357eebac39",
-   "title": "MC1585918: Updated All settings experience for Copilot settings",
-   "link": "https://mc.merill.net/message/MC1585918",
-   "summary": "The Copilot settings page in Microsoft 365 admin center is renamed to \"All settings\" with new filters for Chat, Cowork, Code, and Autopilot, plus five categorized setting groups. The Applies to column now specifies affected experiences. Existing settings remain unchanged; no admin action is required.",
-   "published": "2026-12-09T23:28:06+00:00"
-  },
-  {
-   "id": "405b1ff44c04",
-   "title": "MC1585917: Quick Actions for Calendar Events on Outlook Mobile",
-   "link": "https://mc.merill.net/message/MC1585917",
-   "summary": "Outlook Mobile will add quick actions for calendar events, allowing users to edit, duplicate, RSVP, and manage events via long-press on the calendar grid. Rolling out globally and in GCC regions in January 2027, this feature enhances efficiency without requiring admin action or compliance changes.",
-   "published": "2026-12-09T23:25:03+00:00"
-  },
-  {
-   "id": "b21c4d425573",
-   "title": "MC1585915: Microsoft 365 Copilot: Add design guidelines to Brand Kits",
-   "link": "https://mc.merill.net/message/MC1585915",
-   "summary": "Brand managers can now upload design guidelines to Brand Kits, enabling Microsoft 365 Copilot to create presentations that better follow brand instructions. This feature rolls out worldwide in mid-December 2026. Brand Kits without guidelines remain unchanged. No compliance issues identified.",
-   "published": "2026-12-09T23:23:08+00:00"
-  },
-  {
-   "id": "440f3d5206ed",
-   "title": "MC1585914: Search Most Relevant or Most Recent on Outlook Mobile",
-   "link": "https://mc.merill.net/message/MC1585914",
-   "summary": "Outlook Mobile will add a search option to choose Most Relevant or Most Recent results, rolling out worldwide from early to mid-January 2027. No admin action or compliance concerns are required.",
-   "published": "2026-12-09T23:21:58+00:00"
-  },
-  {
-   "id": "42856f8f79a6",
-   "title": "MC1585913: Reminder: Deprecation for Manifest V2 (MV2) browser extensions support in Microsoft Edge",
-   "link": "https://mc.merill.net/message/MC1585913",
-   "summary": "Microsoft Edge will retire support for Manifest V2 browser extensions, fully transitioning to Manifest V3 by April 2027. The rollout starts in January 2027 across all environments. No compliance issues identified; organizations should review and prepare accordingly. For details, see MC1467356.",
-   "published": "2026-12-09T23:21:24+00:00"
-  },
-  {
-   "id": "3da609ef4725",
-   "title": "MC1585908: Microsoft 365 Apps: Rollback of Windows 10 devices to version 2608",
-   "link": "https://mc.merill.net/message/MC1585908",
-   "summary": "Microsoft will roll back Microsoft 365 Apps on Windows 10, Server 2019, and 2022 devices to version 2608 starting December 2026, as it's the last version receiving feature updates. Security updates continue until October 10, 2028. Upgrading to supported OS versions is strongly recommended.",
-   "published": "2026-12-09T23:16:55+00:00"
-  },
-  {
-   "id": "d9c13cdcd19f",
-   "title": "MC1585699: Data Privacy: Microsoft Online Services Subprocessor Disclosure",
-   "link": "https://mc.merill.net/message/MC1585699",
-   "summary": "A Data Privacy message regarding your organization is available within Message Center. The contents of this message can be accessed within Message Center by a Global Administrator or someone designated as a Message Center Privacy Reader. Please sign in to Admin Center to view the details of this message in the M365…",
-   "published": "2026-12-09T22:44:32+00:00"
-  },
-  {
-   "id": "28d4b40dd1a6",
-   "title": "MC1484009: Microsoft Defender for Office 365: New email submissions data in Advanced Hunting",
-   "link": "https://mc.merill.net/message/MC1484009",
-   "summary": "Microsoft Defender for Office 365 will add two new Advanced Hunting tables—SubmissionEvents and SubmissionResults—providing enhanced visibility into email submissions. Public Preview starts December 2026, General Availability in January 2027. No immediate action or compliance concerns; documentation will follow.",
-   "published": "2026-12-09T22:35:28+00:00"
-  },
-  {
-   "id": "dbc0d260770a",
-   "title": "MC1450128: Microsoft Purview: Adaptive scopes add lifecycle status evaluation controls for recipients and site owners",
-   "link": "https://mc.merill.net/message/MC1450128",
-   "summary": "Microsoft Purview is updating adaptive scopes to evaluate only active recipients and site owners by default, with options to include inactive or soft-deleted ones. This includes support for ISO 8601 durations in queries. Rollout begins December 2026; no immediate action is required.",
-   "published": "2026-12-09T22:26:42+00:00"
-  },
-  {
-   "id": "0b14b69c2d60",
-   "title": "MC1505609: Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
-   "link": "https://mc.merill.net/message/MC1505609",
-   "summary": "Microsoft is retiring the App Builder agent and vibe.powerapps.com by December 31, 2026. New app creation there ends early November 2026. Makers must migrate or download apps by year-end and use Copilot Cowork or Microsoft Copilot Studio for new apps. Migration tools will be available from early November 2026.",
-   "published": "2026-12-09T22:20:41+00:00"
-  },
-  {
-   "id": "ec578178cc42",
-   "title": "MC1574655: Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
-   "link": "https://mc.merill.net/message/MC1574655",
-   "summary": "Microsoft Purview will support version trimming for retained data in OneDrive and SharePoint, allowing admins to reduce storage bloat while maintaining compliance. Public preview starts January 2027, general availability by March 2027. Admins should review the version trimming guide to implement this feature.",
-   "published": "2026-12-09T18:53:40+00:00"
-  },
-  {
-   "id": "8b223dc443bf",
-   "title": "MC1511052: Upcoming changes to Agents in SharePoint and OneDrive",
-   "link": "https://mc.merill.net/message/MC1511052",
-   "summary": "SharePoint and OneDrive agents using the.agent file format will stop working after March 2027. Users must transition to Microsoft Copilot Agent Builder, upgrade agents, or convert them to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
-   "published": "2026-12-09T17:27:38+00:00"
-  },
-  {
-   "id": "cc6e1de61d32",
-   "title": "MC1546438: Action may be required: Claude models in Copilot are coming into the EU Data Boundary and will be enabled by default",
-   "link": "https://mc.merill.net/message/MC1546438",
-   "summary": "Starting December 9, 2026, supported Claude models in Microsoft Copilot will be hosted within the EU Data Boundary by default for eligible EU/EFTA tenants. Admins can choose hosting location, enable, limit, or disable access. Existing settings are respected, and the option to allow Claude only in Copilot apps is…",
-   "published": "2026-12-09T17:16:59+00:00"
-  },
-  {
-   "id": "bbbd761d6316",
-   "title": "MC1585009: Out-of-band hotpatch update for Windows Server 2025",
-   "link": "https://mc.merill.net/message/MC1585009",
-   "summary": "Microsoft has released a Windows out-of-band (OOB) hotpatch update for Windows Server 2025 to address an issue affecting a limited number of hotpatch-enabled devices. The issue prevented the security fix for CVE-2026-122215, included in the December 2026 hotpatch update, from applying to devices that installed the…",
-   "published": "2026-12-09T04:40:10+00:00"
   }
  ]
 }
