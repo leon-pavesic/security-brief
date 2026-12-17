@@ -68,72 +68,6 @@
    "instructions_checked": true
   },
   {
-   "id": "680ef6e858e4",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "BSI warnt, F5 BIG-IP APM 0-Day Schwachstelle CVE-2026-145717 wird aktiv ausgenutzt",
-   "link": "https://borncity.com/blog/2026/12/10/bsi-warnt-f5-big-ip-apm-0-day-schwachstelle-cve-2026-145717-wird-aktiv-ausgenutzt/",
-   "published": "2026-12-10T00:30:07+00:00",
-   "summary": "Zum späten Abend des 9. Dezember 2026 hat das Bundesamt für Sicherheit in der Informationstechnik (BSI) eine dringende Sicherheitswarnung herausgegeben. Der Anbieter F5 warnt, das eine 0-Day Schwachstelle CVE-2026-145717 in F5 BIG-IP APM aktiv ausgenutzt wird. Hier einige Informationen, was … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [
-    "CVE-2026-145717"
-   ],
-   "first_seen": "2026-12-10T02:52:44.112822+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Dezember 2026 ein Advisory K000163963: BIG-IP APM vulnerability CVE-2026-145717 zu einer ausgenutzten Zero-Day Schwachstelle CVE-2026-145717 in seinem Produkt Access Policy Manager (APM) der BIG-IP Produktreihe herausgegeben.",
-    "die im Advisory K000163963: BIG-IP APM vulnerability CVE-2026-145717 genannt werden.",
-    "One UI 9.5: Diese 13 Galaxy-Modelle könnten das Update verpassen News 10."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "ebca405ccd13",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "NemesIIS: Sprunghafter Anstieg der Angriffe auf .NET-Schwachstelle; Software-Anbieterliste",
-   "link": "https://borncity.com/blog/2026/12/10/nemesiis-sprunghafter-anstieg-der-angriffe-auf-net-schwachstelle-software-anbieterliste/",
-   "published": "2026-12-09T23:57:12+00:00",
-   "summary": "Zum 8. Dezember 2026 wurde von Microsoft die kritische Schwachstelle CVE-2026-142748 (NemesIIS) im.NET Framework offen gelegt. Die RCE-Schwachstelle (CVSS 3.1 Base Score 9.8) gefährdet den Internet Information Server (IIS) von Windows sowie.ASP Net. Inzwischen gibt es eine starke … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "first_seen": "2026-12-10T02:52:44.112822+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations ) nicht zu erwähnen.",
-    "See potential mitigation guidance (path normalization) as suggested in CVE-2026-142748: Microsoft .NET Framework RCE Analysis .",
-    "Diese wurde mit einem CVSSv3 Score von 9.8 als \"Critical\" eingestuft (siehe Microsoft Security Update Summary (8.",
-    "One UI 9.5: Diese 13 Galaxy-Modelle könnten das Update verpassen News 10."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "684339ece467",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Patchday: Microsoft Office Updates (8. Dezember 2026)",
-   "link": "https://borncity.com/blog/2026/12/10/patchday-microsoft-office-updates-8-dezember-2026/",
-   "published": "2026-12-09T23:01:25+00:00",
-   "summary": "Am 8. Dezember 2026 (zweiter Dienstag im Monat, Microsoft Patchday) hat Microsoft mehrere sicherheitsrelevante Updates für Microsoft Office veröffentlicht. Microsoft Office 2016 und die MSI-Versionen sind ja schon länger aus dem Support gefallen. Trotzdem hat Microsoft für Office 2021 Updates … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/06/Update-01.jpg",
-   "cves": [],
-   "first_seen": "2026-12-10T02:52:44.112822+00:00",
-   "image_checked": true,
-   "instructions": [
-    "One UI 9.5: Diese 13 Galaxy-Modelle könnten das Update verpassen News 10."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "4c37fac6a543",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -274,6 +208,27 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00"
+  },
+  {
+   "id": "ee8af0999003",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Kritisches PHP-Sicherheits-Update kommt (17.12.2026)",
+   "link": "https://borncity.com/blog/2026/12/16/kritisches-php-sicherheits-update-kommt-17-12-2026/",
+   "published": "2026-12-16T22:47:03+00:00",
+   "summary": "Die PHP-Maintainer haben zum 16. Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17. Dezember 2026, für PHP angekündigt. Derzeit sind noch keinen Details und Patches bekannt. Ich stelle es aber mal vorsorglich hier im Blog … Weiterlesen → Quelle",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T02:50:53.623774+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17.",
+    "Obiger Tweet weist, wie Bolko mit folgendem Kommentar im Diskussionsbereich, auf ein kritisches PHP-Update hin.",
+    "[…] The highest severity is CRITICAL. […] Users are strongly encouraged to prepare to upgrade promptly once the releases become available.\""
+   ],
+   "instructions_checked": true
   },
   {
    "id": "70cdbce553f2",
@@ -453,7 +408,8 @@
    ],
    "first_seen": "2026-12-16T22:35:44.496662+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9971c216f084",
@@ -528,7 +484,8 @@
    ],
    "first_seen": "2026-12-16T22:35:44.496662+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b69c46f5b8d2",
@@ -736,7 +693,8 @@
    ],
    "first_seen": "2026-12-16T22:35:44.496662+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ee04530921ff",
@@ -1439,7 +1397,14 @@
    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "The exact patched build numbers are not in the public advisory.",
+    "Oracle's security advisory rates the flaw 9.8 out of 10, critical, and says an attacker needs no login and no user interaction.",
+    "Trend Micro's Zero Day Initiative, which received the report and passed it to the vendor, traces the flaw in its technical advisory to the way XML DB reads the authorization header.",
+    "The advisory lists the attack as arriving over HTTPS, but the researchers reached the same code through the ordinary database listener on TCP port 1521, so a server with no separate web port can still be exposed."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "921bc8301b09",
@@ -1548,7 +1513,14 @@
    "cves": [
     "CVE-2026-123903"
    ],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "If immediate patching to version 12.9.0 or later is not possible, it's advised to set enableViewStateMac=\"true\" in \"WebStudio/Web.config\" and add a <machineKey> element with a randomly generated validation key and decryption key that is unique to the server, followed by restarting the service.",
+    "Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the necessary fixes by December 18, 2026, to safeguard their networks against the threat.",
+    "Microsoft .NET Framework 4.5.2 and later ignore that setting and enforce signing anyway.",
+    "In February 2024, the company announced plans to remove BinaryFormatter in .NET 9, while giving the option to opt-in via flags for backward compatibility."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "85e7263061ac",
@@ -2152,7 +2124,11 @@
    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00"
+   "first_seen": "2026-12-16T22:35:44.496662+00:00",
+   "instructions": [
+    "This includes an antivirus/endpoint detection and response (AV/EDR) killer module that uses a signed Jiangmin driver to disable security programs, and a cryptor module that terminates database processes, encrypts files, and removes shadow copies."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "c8ae27052736",
@@ -2166,7 +2142,13 @@
    "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "The exact initial access vector used to deliver the wiper is unclear, and it's also unknown how the malware was executed on the host, as it's not signed and would be blocked by UEFI Secure Boot, a mechanism that should be enabled by default on systems shipped with Windows 10 or Windows 11.",
+    "There are no signs of potential exploitation that would enable the attackers to circumvent the UEFI Secure Boot feature on the compromised systems.",
+    "That having said, the end goal of the malware is straightforward in that it rewrites all block devices on the system with random data generated using the RDRAND CPU instruction."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "44d4ce5377d1",
@@ -2612,7 +2594,12 @@
    "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "RandReaper also lacks a trusted digital signature, meaning it should normally be blocked by Secure Boot, a security feature enabled by default on most computers with Windows 10 or Windows 11 that prevents untrusted software from running during startup.",
+    "The software the hackers used to install RandReaper contained flaws and failed to properly deploy the malware on compromised computers."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f205f8addb90",
@@ -2968,13 +2955,14 @@
    "link": "https://therecord.media/trend-micro-nemesiis-breach",
    "published": "2026-12-16T10:32:00+00:00",
    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_16_at_10_28_18_1afdb91bc9.png",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
     "The company said it had reset the affected passwords, was contacting customers and had detected no unauthorized logins using the stolen credentials."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a02c7138c441",
@@ -3117,7 +3105,7 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
    "published": "2026-12-16T10:54:04+00:00",
    "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Microsoft.jpg",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
@@ -3126,7 +3114,8 @@
     "Microsoft blamed the sign-in issues on a recent Windows Enhanced Sign-in Security (ESS) requirements update that triggers authentication problems with some biometric devices.",
     "On Friday, Microsoft confirmed that a fix is available for affected customers through Known Issue Rollback (KIR), a Windows feature that helps reverse buggy updates pushed via Windows Update."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "17c50380101b",
@@ -3291,13 +3280,14 @@
    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
    "published": "2026-12-16T09:34:00+00:00",
    "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\"",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Allstate.jpg",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "147f053cda64",
@@ -3345,7 +3335,14 @@
    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "\"Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable,\" the cybersecurity agency says.",
+    "The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaw to the Known Exploited Vulnerabilities (KEV) catalog in June 2023 and gave federal agencies three weeks to apply the patch or stop using the product.",
+    "In a Tuesday update to its list of actively exploited vulnerabilities, CISA said CVE-2023-20867 is now known to be used in ransomware campaigns but didn't provide more details about these attacks.",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "bded8154ecec",
@@ -3357,9 +3354,17 @@
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
    "published": "2026-12-16T15:28:51+00:00",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00"
+   "first_seen": "2026-12-16T22:35:44.496662+00:00",
+   "image_checked": true,
+   "instructions": [
+    "While CISA's order applies to U.S. federal agencies, organizations worldwide should take note of its warning and apply the available security updates or mitigations as soon as possible.",
+    "Broadcom published a security advisory on November 24, warning that an attacker with network access to vCenter can exploit the flaw without authentication and that no workaround is available.",
+    "The vendor urged system administrators to upgrade to a fixed version for their release branch, including vCenter 8.0 U3m, 9.0.2.0300, 9.1.2, and 5.2.5.",
+    "Since publishing the security advisory , Broadcom has not updated it to warn that attackers are exploiting the vulnerability."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "b8d645fae336",
@@ -3728,28 +3733,6 @@
    "instructions_checked": true
   },
   {
-   "id": "022dcbb71982",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "published": "2026-12-09T23:05:10+00:00",
-   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/hashicorp.jpg",
-   "cves": [],
-   "first_seen": "2026-12-10T02:52:44.112822+00:00",
-   "image_checked": true,
-   "instructions": [
-    "In an update to its security bulletin today, HashiCorp warned about unauthorized access to the cloud environment and said it suspended HCP Terraform services to contain the incident.",
-    "On Tuesday, the company reiterated its recommendations that customers review logs for suspicious activity, pin Terraform dependencies using lock files, obtain Terraform providers through official distribution channels, and temporarily avoid automated software upgrades while its investigation continues.",
-    "We have contacted HashiCorp again with questions about the HCP Terraform breach and its potential impact on customers and will update this article if we receive a response.",
-    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "0e570f4b2e8a",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3796,7 +3779,11 @@
    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "fe64bcefc279",
@@ -4118,9 +4105,17 @@
    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
    "published": "2026-12-16T15:00:10+00:00",
    "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/vulnerability-countdown-72-hours.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00"
+   "first_seen": "2026-12-16T22:35:44.496662+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Consider the chain of questions a security team must answer when a vulnerability enters KEV.",
+    "First, what should be determined is whether or not the affected software or component are present in the images the organization ships.",
+    "Next, the question should be if that image running somewhere is in production.",
+    "The interval between a KEV update and a confident determination of organizational exposure is an important operational metric, and security teams should know whether that answer takes minutes, hours or days."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "34dab9bee9c4",
@@ -4176,6 +4171,25 @@
     "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
     "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
     "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "25817a02b56c",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "published": "2026-12-17T01:34:34+00:00",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T02:50:53.623774+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -4380,7 +4394,13 @@
     "CVE-2026-58073",
     "CVE-2026-86934"
    ],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00"
+   "first_seen": "2026-12-16T22:35:44.496662+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5e6ed66deb37",
@@ -4938,6 +4958,22 @@
    "instructions_checked": true
   },
   {
+   "id": "0254b078945f",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "published": "2026-12-16T22:23:17+00:00",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-17T02:50:53.623774+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "ec1a682247b7",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -4981,7 +5017,9 @@
    "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "e4df2e47d58d",
@@ -4995,7 +5033,9 @@
    "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00"
+   "first_seen": "2026-12-16T22:35:44.496662+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "548c8e1007f2",
@@ -5073,7 +5113,9 @@
    "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "0588752629ed",
@@ -5168,24 +5210,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-12T02:24:25.827890+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "050ac2fef7a3",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "published": "2026-12-09T22:52:05+00:00",
-   "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=720&quality=80&disable=upscale",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "first_seen": "2026-12-10T02:52:44.112822+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5601,7 +5625,9 @@
    "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "3049ecb46af9",
@@ -5661,9 +5687,16 @@
    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
    "published": "2026-12-16T09:30:43+00:00",
    "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Scroll to continue reading. “If you run OnlyOffice Community Server on Linux or Docker and it is reachable from the internet, upgrade to 12.9.0 now and check the server for signs of compromise.",
+    "The US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday urged federal civilian agencies to immediately patch a critical OnlyOffice Workspace vulnerability that has been exploited in the wild.",
+    "On Tuesday, CISA added CVE-2026-142119 to its Known Exploited Vulnerabilities ( KEV ) list, urging federal agencies to patch it by December 18 and to perform forensic triage, in line with BOD 26-04 requirements."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "421b0cb417cb",
@@ -5709,7 +5742,13 @@
    "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "On Tuesday, five days after Hive Pro documented in-the-wild exploitation, CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities ( KEV ) catalog, urging federal civilian agencies to patch it by December 18 and to perform forensic triage, in line with BOD 26-04 recommendations.",
+    "Although BOD 26-04 only applies to federal agencies, all organizations are advised to patch their vCenter deployments as soon as possible.",
+    "They should also check for rogue administrator accounts, which provide persistent access independent of CVE-2026-123903, and reset all credentials and secrets if they uncover any signs of compromise."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "7b41a388b859",
@@ -5768,7 +5807,11 @@
    "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "The company uses Claude for cyber defenses, relying on self-healing agents that analyze each identified attack to update their detection logic in real time, evolving at the same pace as the attackers."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5ace6f632b7e",
@@ -6211,28 +6254,6 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-15T07:49:38.557481+00:00"
-  },
-  {
-   "id": "e21152bc5a03",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "published": "2026-12-09T23:00:00+00:00",
-   "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/01/Cybersecurity-Teams.jpg",
-   "cves": [],
-   "first_seen": "2026-12-10T02:52:44.112822+00:00",
-   "image_checked": true,
-   "instructions": [
-    "There is, however, a lesson we can take from this that we can apply directly to security.",
-    "We should be asking ourselves these and other important questions on a regular basis.",
-    "He has consulted and advised numerous clients in both the public and private sectors at strategic and tactical levels.",
-    "Frontier AI: Six Questions Every Enterprise Should Ask Security Vendors"
-   ],
-   "instructions_checked": true
   },
   {
    "id": "24a591902784",
