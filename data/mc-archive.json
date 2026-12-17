@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "1a5f0e717586",
+   "title": "MC1448373: Teams device management transition from Teams admin center to Teams Rooms Pro management portal",
+   "link": "https://mc.merill.net/message/MC1448373",
+   "summary": "Teams device management in the Teams admin center (TAC) is being deprecated by January 2027, transitioning to the Teams Rooms Pro Management portal (PMP). Admins must complete migration steps, update devices, and ensure PMP connectivity to maintain full device management capabilities and avoid disruptions.",
+   "published": "2026-12-17T17:51:32+00:00"
+  },
+  {
+   "id": "f724a9ef2195",
+   "title": "MC1227622: Transitioning Teams Android Device Management from Teams admin Center to the Teams Rooms Pro Management portal",
+   "link": "https://mc.merill.net/message/MC1227622",
+   "summary": "Teams Android device management is transitioning from the Teams admin center to the Teams Rooms Pro Management portal by July 2026 (public cloud) and late 2026–early 2027 (GCC, GCC High, DoD). PMP will unify management of all Teams devices with enhanced features; TAC device management will be deprecated.",
+   "published": "2026-12-17T17:49:48+00:00"
+  },
+  {
+   "id": "7c89c34fc4f6",
+   "title": "MC1469551: Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
+   "link": "https://mc.merill.net/message/MC1469551",
+   "summary": "Teams admin center's device state rules and health alerts will retire by January 2027, transitioning device health monitoring to the Teams Rooms Pro Management portal. Admins must reconfigure alerts and integrations in the new portal, as existing configurations and alerts in TAC won't migrate. End-user experience…",
+   "published": "2026-12-17T17:39:06+00:00"
+  },
+  {
+   "id": "30d546ce1111",
+   "title": "MC1583201: (Update)Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
+   "link": "https://mc.merill.net/message/MC1583201",
+   "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Rollout starts December 2026, completing by February 2027 for all environments. Chats with only MTO users remain blocked. No admin action required; inform users accordingly.",
+   "published": "2026-12-17T17:30:26+00:00"
+  },
+  {
+   "id": "37d5df5f2e5b",
+   "title": "MC1597155: Retiring the LinkedIn sections from the Microsoft 365 profile card",
+   "link": "https://mc.merill.net/message/MC1597155",
+   "summary": "Summary: We have retired a component of the Microsoft 365 profile card, due to an issue identified within an underlying service. This change means the LinkedIn sections of the profile card will no longer be shown. Other profile card functionality will remain available. When this will happen? The deprecation of the…",
+   "published": "2026-12-17T16:51:47+00:00"
+  },
+  {
    "id": "89e855297afb",
    "title": "MC1566260: Video creation from a prompt in Microsoft Clipchamp: now in Video Hub, with an upgraded experience coming",
    "link": "https://mc.merill.net/message/MC1566260",
@@ -384,41 +419,6 @@
    "link": "https://mc.merill.net/message/MC1588807",
    "summary": "Microsoft SharePoint introduces Site Builder with Copilot, allowing users to create sites by describing their needs and confirming AI-generated plans. Rollout starts mid-October 2026 (public preview) and completes late December 2026 (general availability). No admin action is required; existing site creation settings…",
    "published": "2026-12-12T00:50:37+00:00"
-  },
-  {
-   "id": "48e514220923",
-   "title": "MC1588801: Microsoft Purview: Introducing a new role and role group to support long-running operations",
-   "link": "https://mc.merill.net/message/MC1588801",
-   "summary": "Microsoft Purview introduces the Data Classification Contributor role and role group for long-running operations, assigned only to a Purview-managed agent after Global Administrator consent. Rollout starts January 2027. Administrators should not assign this role manually but update documentation and monitor related…",
-   "published": "2026-12-12T00:43:22+00:00"
-  },
-  {
-   "id": "abcde14921f4",
-   "title": "MC1532253: Enhanced Copilot and AI controls for meetings",
-   "link": "https://mc.merill.net/message/MC1532253",
-   "summary": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. Rollout begins January 2027. Existing settings will be auto-mapped; admins should update scripts and inform teams accordingly. No data…",
-   "published": "2026-12-11T22:26:28+00:00"
-  },
-  {
-   "id": "a8eccacd0058",
-   "title": "MC1588616: Out-of-band update released to address an issue affecting applications using Bluetooth hands-free calling",
-   "link": "https://mc.merill.net/message/MC1588616",
-   "summary": "Microsoft has released a Windows out-of-band (OOB) update to address an issue affecting applications using Bluetooth hands-free calling. After installing the December 2026 Windows security update, devices which use Bluetooth Hands-Free Profile (HFP) might be unable to make or receive calls. This includes Microsoft…",
-   "published": "2026-12-11T22:12:30+00:00"
-  },
-  {
-   "id": "389de3ade84e",
-   "title": "MC1450133: Microsoft Entra: Users can register a passkey or passwordless sign-in as their first multifactor authentication method",
-   "link": "https://mc.merill.net/message/MC1450133",
-   "summary": "Microsoft Entra will allow users to register passkeys or passwordless sign-in as their first multifactor authentication method, removing the need to register weaker methods first. The rollout begins mid-December 2026, improving phishing-resistant authentication adoption with admin controls via existing policies.",
-   "published": "2026-12-11T21:59:18+00:00"
-  },
-  {
-   "id": "2ebc511291ba",
-   "title": "MC1450134: Microsoft Entra: Windows Hello for Business and macOS Platform SSO as standalone MFA factors",
-   "link": "https://mc.merill.net/message/MC1450134",
-   "summary": "Microsoft Entra will recognize Windows Hello for Business and macOS Platform SSO as standalone MFA factors starting December 2026, allowing these methods to satisfy MFA requirements without additional passkeys. Users’ credentials will auto-register as passkeys, enhancing phishing resistance. No configuration changes…",
-   "published": "2026-12-11T21:56:11+00:00"
   }
  ]
 }

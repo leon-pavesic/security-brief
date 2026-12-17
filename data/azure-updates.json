@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "24dfae0f776b",
+   "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+   "link": "https://azure.microsoft.com/updates?id=583435",
+   "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates.NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
+   "published": "2026-12-17T18:17:28+00:00"
+  },
+  {
+   "id": "1e5cf7be745e",
+   "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+   "link": "https://azure.microsoft.com/updates?id=571509",
+   "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+   "published": "2026-12-17T16:34:18+00:00"
+  },
+  {
    "id": "bcd5fd1d3b7a",
    "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
    "link": "https://azure.microsoft.com/updates?id=583252",
@@ -160,20 +174,6 @@
    "link": "https://azure.microsoft.com/updates?id=581318",
    "summary": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
    "published": "2026-11-24T16:45:59+00:00"
-  },
-  {
-   "id": "3f0be4895d33",
-   "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
-   "link": "https://azure.microsoft.com/updates?id=581323",
-   "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
-   "published": "2026-11-24T16:43:40+00:00"
-  },
-  {
-   "id": "b65a1e24461a",
-   "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
-   "link": "https://azure.microsoft.com/updates?id=581328",
-   "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
-   "published": "2026-11-24T16:42:20+00:00"
   }
  ]
 }
