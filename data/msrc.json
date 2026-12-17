@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "id": "3f11a0aeda25",
+   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "52577de29ebf",
+   "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "2c7323d10abe",
+   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "81eed88c8e35",
+   "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+   "summary": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "b5592cfd7d13",
+   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "ab2201de9ee6",
+   "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+   "summary": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "2ae5c33204ca",
+   "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+   "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "bd99ae879e5d",
+   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
+   "id": "86e697f51644",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+   "published": "2026-12-17T16:00:00+00:00"
+  },
+  {
    "id": "7bca85f1fdf7",
    "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
@@ -57,20 +120,6 @@
    "published": "2026-12-16T16:00:00+00:00"
   },
   {
-   "id": "dcef87049c9c",
-   "title": "Chromium CVE-2026-141875: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
-   "summary": "Information published.",
-   "published": "2026-12-16T05:35:34+00:00"
-  },
-  {
-   "id": "c92e48880946",
-   "title": "Chromium CVE-2026-141830: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830",
-   "summary": "Information published.",
-   "published": "2026-12-16T05:35:28+00:00"
-  },
-  {
    "id": "2521ae12e0fd",
    "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
@@ -124,55 +173,6 @@
    "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
    "summary": "Updated an acknowledgement. This is an informational change only.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "b2df2642589f",
-   "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "594ba07396d2",
-   "title": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "595ad69e28fb",
-   "title": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "69331b57a2fa",
-   "title": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "9d9dddb74378",
-   "title": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "7482a5a67d47",
-   "title": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "published": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "37642d7eb0ce",
-   "title": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
    "published": "2026-12-15T16:00:00+00:00"
   }
  ]

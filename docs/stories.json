@@ -1,14 +1,14 @@
 {
  "stories": [
   {
-   "id": "018756289380",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
+   "id": "608a7b5f5d69",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 11:53 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News, Microsoft Security Blog, Born's IT and Windows Blog, Ars Technica Security",
-   "url": "story/018756289380.html"
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories, The Hacker News, Microsoft Security Blog, Born's IT and Windows Blog",
+   "url": "story/608a7b5f5d69.html"
   },
   {
    "id": "bded8154ecec",
@@ -61,16 +61,6 @@
    "url": "story/4c83a0ad4a3d.html"
   },
   {
-   "id": "31e7110cd77f",
-   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-   "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "14 Dec 2026, 13:30 UTC",
-   "sources": "SecurityWeek, The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/31e7110cd77f.html"
-  },
-  {
    "id": "7c0546592b7a",
    "title": "Schneider Electric Google Brotli Decoder",
    "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the…",
@@ -79,6 +69,26 @@
    "date": "15 Dec 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
    "url": "story/7c0546592b7a.html"
+  },
+  {
+   "id": "018756289380",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 11:53 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/018756289380.html"
+  },
+  {
+   "id": "31e7110cd77f",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "14 Dec 2026, 13:30 UTC",
+   "sources": "SecurityWeek, The Hacker News",
+   "url": "story/31e7110cd77f.html"
   },
   {
    "id": "f5301bb035a0",
@@ -101,6 +111,16 @@
    "url": "story/d8320cc8fcca.html"
   },
   {
+   "id": "166f2de1005a",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft…",
+   "priority": "High",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 21:30 UTC",
+   "sources": "Dark Reading",
+   "url": "story/166f2de1005a.html"
+  },
+  {
    "id": "25817a02b56c",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
@@ -119,6 +139,26 @@
    "date": "16 Dec 2026, 10:32 UTC",
    "sources": "The Record",
    "url": "story/3749dfefdf53.html"
+  },
+  {
+   "id": "2c7323d10abe",
+   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/2c7323d10abe.html"
+  },
+  {
+   "id": "b5592cfd7d13",
+   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/b5592cfd7d13.html"
   },
   {
    "id": "83d6fe601a08",
@@ -181,6 +221,26 @@
    "url": "story/944b28c4520d.html"
   },
   {
+   "id": "bd99ae879e5d",
+   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/bd99ae879e5d.html"
+  },
+  {
+   "id": "86e697f51644",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/86e697f51644.html"
+  },
+  {
    "id": "13cb8a387c28",
    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
    "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the…",
@@ -199,16 +259,6 @@
    "date": "16 Dec 2026, 11:02 UTC",
    "sources": "The Record",
    "url": "story/f52831b73035.html"
-  },
-  {
-   "id": "3f511570b672",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 21:06 UTC",
-   "sources": "Dark Reading, The Hacker News, BleepingComputer",
-   "url": "story/3f511570b672.html"
   },
   {
    "id": "01529c923133",
@@ -239,6 +289,26 @@
    "date": "11 Dec 2026, 09:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/5d221824c4b5.html"
+  },
+  {
+   "id": "45b9ec9960f0",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 22:35 UTC",
+   "sources": "Dark Reading",
+   "url": "story/45b9ec9960f0.html"
+  },
+  {
+   "id": "abc6c2fe5d52",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 19:48 UTC",
+   "sources": "The Hacker News",
+   "url": "story/abc6c2fe5d52.html"
   },
   {
    "id": "2dd4c3192c33",
@@ -381,36 +451,6 @@
    "url": "story/f00fb69afdc0.html"
   },
   {
-   "id": "fe64bcefc279",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 22:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/fe64bcefc279.html"
-  },
-  {
-   "id": "0e570f4b2e8a",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 21:37 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/0e570f4b2e8a.html"
-  },
-  {
-   "id": "ab60c85c03ff",
-   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 20:52 UTC",
-   "sources": "The Record",
-   "url": "story/ab60c85c03ff.html"
-  },
-  {
    "id": "d48dfdfb3e97",
    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute…",
@@ -439,6 +479,16 @@
    "date": "16 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/1a8c90dac72f.html"
+  },
+  {
+   "id": "3f511570b672",
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 21:06 UTC",
+   "sources": "Dark Reading, The Hacker News, BleepingComputer",
+   "url": "story/3f511570b672.html"
   },
   {
    "id": "84dc40921549",
@@ -521,16 +571,6 @@
    "url": "story/b3ddc07874c3.html"
   },
   {
-   "id": "2a67482d8c89",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "10 Dec 2026, 23:15 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/2a67482d8c89.html"
-  },
-  {
    "id": "d5942b39bff0",
    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune…",
@@ -581,24 +621,14 @@
    "url": "story/58e0f1a22027.html"
   },
   {
-   "id": "b361d2655869",
-   "title": "OFFIS DCMTK",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following…",
+   "id": "ea5b4978a794",
+   "title": "DPS Telecom NetGuardian832-G5",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom…",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
-   "url": "story/b361d2655869.html"
-  },
-  {
-   "id": "cbc26c00e41a",
-   "title": "Oxford Instruments Imaris Viewer",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/cbc26c00e41a.html"
+   "url": "story/ea5b4978a794.html"
   },
   {
    "id": "5947cea23992",
@@ -611,6 +641,16 @@
    "url": "story/5947cea23992.html"
   },
   {
+   "id": "0b45e1f95ce7",
+   "title": "LPD-MAX LPD-503",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/0b45e1f95ce7.html"
+  },
+  {
    "id": "f55ad5cd998f",
    "title": "Lantronix Inc. EDS5000",
    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a…",
@@ -621,14 +661,14 @@
    "url": "story/f55ad5cd998f.html"
   },
   {
-   "id": "ea5b4978a794",
-   "title": "DPS Telecom NetGuardian832-G5",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom…",
+   "id": "0f2ed5b9666d",
+   "title": "Netis Systems MW5360",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt…",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
-   "url": "story/ea5b4978a794.html"
+   "url": "story/0f2ed5b9666d.html"
   },
   {
    "id": "1dee270ca712",
@@ -661,54 +701,54 @@
    "url": "story/2953cf3dbc33.html"
   },
   {
-   "id": "0f2ed5b9666d",
-   "title": "Netis Systems MW5360",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt…",
+   "id": "b361d2655869",
+   "title": "OFFIS DCMTK",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following…",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
-   "url": "story/0f2ed5b9666d.html"
+   "url": "story/b361d2655869.html"
   },
   {
-   "id": "0b45e1f95ce7",
-   "title": "LPD-MAX LPD-503",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration…",
+   "id": "cbc26c00e41a",
+   "title": "Oxford Instruments Imaris Viewer",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions…",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
-   "url": "story/0b45e1f95ce7.html"
+   "url": "story/cbc26c00e41a.html"
   },
   {
-   "id": "0254b078945f",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business…",
+   "id": "fe64bcefc279",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 22:23 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0254b078945f.html"
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 22:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/fe64bcefc279.html"
   },
   {
-   "id": "404e8f36cebf",
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy…",
+   "id": "0e570f4b2e8a",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 21:00 UTC",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 21:37 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/0e570f4b2e8a.html"
+  },
+  {
+   "id": "ab60c85c03ff",
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 20:52 UTC",
    "sources": "The Record",
-   "url": "story/404e8f36cebf.html"
-  },
-  {
-   "id": "341b9d0a6d95",
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 20:43 UTC",
-   "sources": "The Record",
-   "url": "story/341b9d0a6d95.html"
+   "url": "story/ab60c85c03ff.html"
   },
   {
    "id": "6d181fbae688",
@@ -801,36 +841,6 @@
    "url": "story/1a7483ef2441.html"
   },
   {
-   "id": "8909b3729689",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 22:27 UTC",
-   "sources": "Dark Reading",
-   "url": "story/8909b3729689.html"
-  },
-  {
-   "id": "fd16184607fc",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "15 Dec 2026, 22:23 UTC",
-   "sources": "Dark Reading",
-   "url": "story/fd16184607fc.html"
-  },
-  {
-   "id": "6ffc6b38cf17",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 20:53 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/6ffc6b38cf17.html"
-  },
-  {
    "id": "ff860fd60c75",
    "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
@@ -901,16 +911,6 @@
    "url": "story/a998381d83f7.html"
   },
   {
-   "id": "9971c216f084",
-   "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
-   "summary": "Affected software updated with new package information.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "11 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/9971c216f084.html"
-  },
-  {
    "id": "e5b1d3878f59",
    "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
    "summary": "Corrected security updates table. This is an informational change only.",
@@ -929,6 +929,16 @@
    "date": "11 Dec 2026, 15:01 UTC",
    "sources": "BleepingComputer",
    "url": "story/23ad25e8c432.html"
+  },
+  {
+   "id": "0c6ccb3ec762",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 21:07 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/0c6ccb3ec762.html"
   },
   {
    "id": "06bbc34dee48",
@@ -1071,34 +1081,34 @@
    "url": "story/e46542bc369e.html"
   },
   {
-   "id": "ee8af0999003",
-   "title": "Kritische PHP 8.x-Sicherheits-Updates veröffentlicht (17.12.2026)",
-   "summary": "Die PHP-Maintainer haben zum 16. Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17. Dezember 2026, für PHP angekündigt…",
+   "id": "0254b078945f",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 22:47 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/ee8af0999003.html"
-  },
-  {
-   "id": "15568c30b142",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "16 Dec 2026, 20:46 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/15568c30b142.html"
-  },
-  {
-   "id": "548c8e1007f2",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 20:38 UTC",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 22:23 UTC",
    "sources": "Dark Reading",
-   "url": "story/548c8e1007f2.html"
+   "url": "story/0254b078945f.html"
+  },
+  {
+   "id": "404e8f36cebf",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 21:00 UTC",
+   "sources": "The Record",
+   "url": "story/404e8f36cebf.html"
+  },
+  {
+   "id": "341b9d0a6d95",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 20:43 UTC",
+   "sources": "The Record",
+   "url": "story/341b9d0a6d95.html"
   },
   {
    "id": "d6014188e611",
@@ -1149,6 +1159,36 @@
    "date": "16 Dec 2026, 09:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/a8fd15d0d409.html"
+  },
+  {
+   "id": "8909b3729689",
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 22:27 UTC",
+   "sources": "Dark Reading",
+   "url": "story/8909b3729689.html"
+  },
+  {
+   "id": "fd16184607fc",
+   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "15 Dec 2026, 22:23 UTC",
+   "sources": "Dark Reading",
+   "url": "story/fd16184607fc.html"
+  },
+  {
+   "id": "6ffc6b38cf17",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 20:53 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/6ffc6b38cf17.html"
   },
   {
    "id": "5707298eb35a",
@@ -1601,14 +1641,34 @@
    "url": "story/7a2c7fe020c7.html"
   },
   {
-   "id": "901aa98df3c5",
-   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-   "summary": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine…",
+   "id": "ee8af0999003",
+   "title": "Kritische PHP 8.x-Sicherheits-Updates veröffentlicht (17.12.2026)",
+   "summary": "Die PHP-Maintainer haben zum 16. Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17. Dezember 2026, für PHP angekündigt…",
    "priority": "Standard",
-   "category": "Microsoft",
-   "date": "10 Dec 2026, 20:37 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/901aa98df3c5.html"
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 22:47 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/ee8af0999003.html"
+  },
+  {
+   "id": "15568c30b142",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "16 Dec 2026, 20:46 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/15568c30b142.html"
+  },
+  {
+   "id": "548c8e1007f2",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 20:38 UTC",
+   "sources": "Dark Reading",
+   "url": "story/548c8e1007f2.html"
   },
   {
    "id": "69f115acb15e",
@@ -1769,16 +1829,6 @@
    "date": "16 Dec 2026, 01:00 UTC",
    "sources": "Dark Reading",
    "url": "story/46a428503bb9.html"
-  },
-  {
-   "id": "0197306210e4",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 22:06 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0197306210e4.html"
   },
   {
    "id": "44d51d4265d8",
@@ -2181,14 +2231,14 @@
    "url": "story/a10399d12c89.html"
   },
   {
-   "id": "0588752629ed",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "id": "0197306210e4",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "10 Dec 2026, 21:43 UTC",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 22:06 UTC",
    "sources": "Dark Reading",
-   "url": "story/0588752629ed.html"
+   "url": "story/0197306210e4.html"
   },
   {
    "id": "3c273fc18a9a",
@@ -2609,46 +2659,6 @@
    "date": "11 Dec 2026, 07:19 UTC",
    "sources": "The Hacker News",
    "url": "story/b8d2019336fb.html"
-  },
-  {
-   "id": "1b4ba6ffeb55",
-   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "10 Dec 2026, 22:37 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/1b4ba6ffeb55.html"
-  },
-  {
-   "id": "7206042e032f",
-   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-   "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "10 Dec 2026, 22:01 UTC",
-   "sources": "The Record",
-   "url": "story/7206042e032f.html"
-  },
-  {
-   "id": "5e68968e1c4f",
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "10 Dec 2026, 21:38 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/5e68968e1c4f.html"
-  },
-  {
-   "id": "7d6af53ad999",
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "10 Dec 2026, 20:38 UTC",
-   "sources": "Dark Reading",
-   "url": "story/7d6af53ad999.html"
   }
  ]
 }

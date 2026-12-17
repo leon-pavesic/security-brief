@@ -1,29 +1,6 @@
 {
  "items": [
   {
-   "id": "bd9b3d478c77",
-   "source": "ars",
-   "source_name": "Ars Technica Security",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "published": "2026-12-10T21:02:53+00:00",
-   "summary": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as…",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "instructions": [
-    "If a system wasn’t patched on the 8th, it should probably be considered already compromised.”",
-    "This is notable because even if organizations apply Microsoft’s patches for CVE-2026-142748, threat actors would remain on their systems.",
-    "Administrators should ensure all machines are patched and carefully inspect their infrastructure for signs NemesIIS was exploited.",
-    "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "23e05a0a597a",
    "source": "ars",
    "source_name": "Ars Technica Security",
@@ -108,30 +85,6 @@
    "instructions": [
     "Cisco has already deployed mitigations that are within Cisco's management.\" Antworten",
     "IIS-Schwachstelle CVE-2026-105519: Microsoft veröffentlicht Notfall-Update News 12."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "57a2e214836a",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Windows Out-of-Band-Updates für IIS-Schwachstelle CVE-2026-105519 (10.12.2026)",
-   "link": "https://borncity.com/blog/2026/12/11/windows-out-of-band-updates-fuer-iis-schwachstelle-cve-2026-105519-10-12-2026/",
-   "published": "2026-12-10T23:02:30+00:00",
-   "summary": "Nur zwei Tage nach dem Dezember 2026-Patchday (8. Dezember 2026) hat Microsoft sogenannte Out-of-Band-Updates für verschiedene Windows-Versionen freigegeben. Diese sollen die Schwachstelle CVE-2026-105519 im Internet Information Server (IIS) schließen. Es ist ein separates Update zu den Updates vom 8.10.2026. Die ……",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Microsoft weist in nachfolgendem Tweet sowie dem Beitrag Customer guidance for the out-of-band IIS security update CVE-2026-105519 auf das außerplanmäßige Update hin.",
-    "Redmond empfiehlt Kunden dringend, das Update umgehend, beginnend mit IIS-Servern, die mit dem Internet verbunden sind, und/oder auf denen sensible oder geschäftskritische Anwendungen gehostet werden, zu installieren.",
-    "[Internet Information Services (IIS)] Sicherheit: Dieses außerplanmäßige Update behebt CVE-2026-105519, eine Sicherheitslücke in IIS, die es einem nicht authentifizierten Angreifer ermöglichen könnte, bestimmte Zugriffsbeschränkungen für Anwendungen zu umgehen.",
-    "Dezember 2026 veröffentlichten kumulativen Update für das .NET Framework, das die Sicherheitslücke CVE-2026-142748 behebt."
    ],
    "instructions_checked": true
   },
@@ -344,6 +297,25 @@
    "image_checked": true
   },
   {
+   "id": "3f11a0aeda25",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-109489"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "7bca85f1fdf7",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -396,6 +368,25 @@
     "CVE-2026-112720"
    ],
    "first_seen": "2026-12-17T20:31:01.582911+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "b5592cfd7d13",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-116716"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -458,6 +449,25 @@
    "instructions_checked": true
   },
   {
+   "id": "52577de29ebf",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-122186"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "9971c216f084",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -475,6 +485,82 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "2c7323d10abe",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-124115"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "81eed88c8e35",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-124132"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "2ae5c33204ca",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-125148"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "ab2201de9ee6",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-125457"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "e5b1d3878f59",
@@ -570,6 +656,44 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "86e697f51644",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-136560"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "bd99ae879e5d",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+   "published": "2026-12-17T16:00:00+00:00",
+   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+   "image": null,
+   "cves": [
+    "CVE-2026-139928"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "542d8be01716",
@@ -1088,27 +1212,6 @@
    "instructions_checked": true
   },
   {
-   "id": "901aa98df3c5",
-   "source": "msblog",
-   "source_name": "Microsoft Security Blog",
-   "official": false,
-   "source_type": "vendor_blog",
-   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-   "published": "2026-12-10T20:37:18+00:00",
-   "summary": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control. In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by…",
-   "image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LUFiTlMxVg?image-dimensions=999x560&amp;revision=5",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "instructions": [
-    "The Attack Investigation Agent reconstructs the full attack story, including Classification, Confidence level, timeline, affected entities, scope, and impact, and recommends next steps.",
-    "Run Extract threat intelligence on a relevant threat article to assess its relevance and get hunting queries and defensive recommendations.",
-    "These playbooks produce findings and ranked recommendations.",
-    "These milestones below provide a recommended adoption cadence, with actual timing dependent on your environment."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "c3ab90fb3a92",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1367,6 +1470,27 @@
    "instructions_checked": true
   },
   {
+   "id": "abc6c2fe5d52",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "published": "2026-12-17T19:48:21+00:00",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "instructions": [
+    "The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart their services.",
+    "Every 26.x release before 26.15.1 is affected, according to the security advisory .",
+    "The advisory offers no interim option for teams that cannot move yet.",
+    "\"The fix shipped in Node.js 26.15.1, a regular release, on December 12th,\" the advisory says, yet the release notes, the download index, and the GitHub release all date 26.15.1 to yesterday."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "d8320cc8fcca",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1527,7 +1651,14 @@
    "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg",
    "cves": [],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [
+    "Furthermore, it said Google made a deliberate decision to remove parents from the decision-making process by turning Gemini on by default and offered no way for parents or schools to disable AI mode integration in search results.",
+    "\"Google violated the FTC Act by failing to disclose that Gemini had not been tailored for children and their developmental needs and by requiring children using Google Search to interact with a Gemini-powered chatbot that parents and schools cannot disable.\"",
+    "\"But the choice to enable these features will belong to schools, with controls to choose the right Search experience for student groups they’ve defined, such as grade level.\"",
+    "Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f0b359787748",
@@ -2714,25 +2845,6 @@
    "instructions_checked": true
   },
   {
-   "id": "7206042e032f",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-   "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-   "published": "2026-12-10T22:01:00+00:00",
-   "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
-   "image": "https://cms.therecord.media/uploads/iphone_1_5b8ae2e305.jpg",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "image_checked": true,
-   "instructions": [
-    "“Citizen Lab’s findings indicate that these measures may not be enough to get rid of Paragon’s spyware,” she said via text. “Not only can it silently attack your phone, but you may not be able to remove it easily… This makes Paragon’s spyware extremely dangerous.”"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d696ab801f36",
    "source": "therecord",
    "source_name": "The Record",
@@ -2920,7 +3032,14 @@
    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [
+    "\"An attacker who successfully exploited this vulnerability could view heap memory from a privileged process running on the server,\" Microsoft said in a security advisory released on December 8.",
+    "IT administrators who can't immediately deploy patches for CVE-2026-145705 can disable both HTTP/2 and HTTP/3 in http.sys as a temporary workaround.",
+    "Additionally, patching does not invalidate previously stolen ASP.NET machineKeys, so they should also rotate potentially exposed secrets after addressing the underlying security issue.",
+    "Microsoft released security updates to patch the flaw during this month's Patch Tuesday, on December 8, tagging it as an information disclosure security issue."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "17c50380101b",
@@ -3370,28 +3489,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2a67482d8c89",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "published": "2026-12-10T23:15:51+00:00",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "image_checked": true,
-   "instructions": [
-    "SOCRadar recommends that FortiGate administrators audit their devices for unauthorized administrator accounts, suspicious configuration exports, and malicious automation rules, particularly those named \"Automatically Syncing\" or \"Forticloud-Sync.\"",
-    "Organizations that discover any evidence of a compromise are advised to rebuild affected devices, rotate administrator, VPN, and LDAP credentials, reissue VPN certificates, and restrict access to management interfaces.",
-    "The exposed server contained tools to steal additional credentials, access VMware vCenter servers, exploit Veeam backup infrastructure, and disable endpoint security software.",
-    "Emperador ransomware uses new SystemKiller tool to disable security"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "5d221824c4b5",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3769,50 +3866,6 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-17T16:04:38.534484+00:00"
-  },
-  {
-   "id": "1b4ba6ffeb55",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-   "published": "2026-12-10T22:37:40+00:00",
-   "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Palo Alto Networks says it is aware of attempts to exploit unpatched PAN-OS devices that lacked the recommended mitigations.",
-    "For users of the older releases or anyone who cannot apply the available updates immediately, the vendor recommends replacing SAML authentication with alternative authentication methods across affected services.",
-    "\"Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode,\" Palo Alto Networks says in a security advisory .",
-    "Palo Alto Networks also noted that a partial mitigation would be to restrict access to management interfaces and Captive Portal to trusted internal IP addresses."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "5e68968e1c4f",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "published": "2026-12-10T21:38:10+00:00",
-   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "image_checked": true,
-   "instructions": [
-    "One impacted water utility went offline, others lost system pressure and switched to manual operations, and some issued advisories instructing the public to boil the water for safety.",
-    "On July 30, CISA issued an advisory alerting the water sector to cyberattacks targeting exposed Rockwell Automation PLCs.",
-    "I think life in prison should be mandatory for these bad actors once convicted.",
-    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
-   ],
-   "instructions_checked": true
   },
   {
    "id": "8b4c150c767e",
@@ -4221,6 +4274,29 @@
    "instructions_checked": true
   },
   {
+   "id": "608a7b5f5d69",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability…",
+   "image": null,
+   "cves": [
+    "CVE-2026-133146",
+    "CVE-2026-151754",
+    "CVE-2026-154269"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "ef181c3e0394",
    "source": "cisa",
    "source_name": "CISA Cybersecurity Advisories",
@@ -4557,7 +4633,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ea5b4978a794",
@@ -4595,7 +4672,8 @@
     "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5947cea23992",
@@ -4634,7 +4712,14 @@
    "cves": [
     "CVE-2026-123793"
    ],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00"
+   "first_seen": "2026-12-17T20:31:01.582911+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
+    "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f55ad5cd998f",
@@ -4673,7 +4758,14 @@
    "cves": [
     "CVE-2026-144285"
    ],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00"
+   "first_seen": "2026-12-17T20:31:01.582911+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
+    "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1dee270ca712",
@@ -4741,7 +4833,14 @@
     "CVE-2026-149936",
     "CVE-2026-149937"
    ],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00"
+   "first_seen": "2026-12-17T20:31:01.582911+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
+    "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "15555283e1b4",
@@ -4792,11 +4891,11 @@
    "title": "Oxford Instruments Imaris Viewer",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "published": "2026-12-17T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments…",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford…",
    "image": null,
    "cves": [
-    "CVE-2026-1234",
-    "CVE-2026-12345"
+    "CVE-2026-155310",
+    "CVE-2026-155311"
    ],
    "first_seen": "2026-12-17T16:04:38.534484+00:00",
    "instructions": [
@@ -4838,6 +4937,22 @@
    "instructions_checked": true
   },
   {
+   "id": "166f2de1005a",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "published": "2026-12-17T21:30:07+00:00",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "0197306210e4",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -4866,6 +4981,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-17T02:50:53.623774+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "45b9ec9960f0",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "published": "2026-12-17T22:35:32+00:00",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -4998,22 +5129,6 @@
    "instructions_checked": true
   },
   {
-   "id": "0588752629ed",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "published": "2026-12-10T21:43:49+00:00",
-   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "f8741f938242",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5026,22 +5141,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "7d6af53ad999",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-   "published": "2026-12-10T20:38:29+00:00",
-   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5257,6 +5356,29 @@
    "image_checked": true
   },
   {
+   "id": "0c6ccb3ec762",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "published": "2026-12-17T21:07:16+00:00",
+   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-35.webp",
+   "cves": [
+    "CVE-2026-89788"
+   ],
+   "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "instructions": [
+    "December 11 26 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.",
+    "Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it.",
+    "The patch takes a second reference as soon as insertion succeeds, while the helper still holds the table lock.",
+    "A tree ID can be reused, so cleanup compares the pointer in the slot with the object it intends to remove while holding the lock."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "44ad4690a7ff",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -5332,7 +5454,8 @@
    "cves": [],
    "first_seen": "2026-12-17T16:04:38.534484+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b4969d426685",
@@ -5881,7 +6004,14 @@
    "cves": [
     "CVE-2026-145705"
    ],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [
+    "While BOD 26-04 only applies to federal agencies, all organizations should prioritize patching the flaws listed in CISA’s KEV.",
+    "If patching IIS2Bleed is not possible, they should consider temporarily disabling HTTP/2 and HTTP/3 in HTTP.sys, which could cause applications and services that depend on these protocols to stop working.",
+    "Organizations should also hunt for potential intrusions and rotate all potentially exposed secrets if application configuration information was compromised before patching.",
+    "They should also restrict access to the IIS server to trusted networks only."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "4682b140e99c",
