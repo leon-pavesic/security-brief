@@ -231,6 +231,28 @@
    "instructions_checked": true
   },
   {
+   "id": "f00fb69afdc0",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Windows 11 / Server 2025: Out-of-Band-(Hotpatch-)Updates gegen Startprobleme",
+   "link": "https://borncity.com/blog/2026/12/17/windows-11-server-2025-out-of-band-hotpatch-updates-gegen-startprobleme/",
+   "published": "2026-12-17T07:13:50+00:00",
+   "summary": "Noch ein kleiner Nachtrag von dieser Woche, der ggf. für Administratoren, die unter Windows 11 und Windows Server 2025 mit Hotpatch-Updates arbeiten. Microsoft hat bereits zum 14. Dezember 2026 außerplanmäßig sogenannte Out-of-Band-Updates veröffentlicht. Diese sollen potentielle Probleme beim Systemstart beheben. ……",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Windows-11-Update KB5135566: Installation scheitert bei 99 Prozent News 17.",
+    "Das dürften nur Systeme im Business-Umfeld sein, die nicht zur Update-Installation neu gebootet werden sollen.",
+    "Daher spreche ich diese Hotpatch-Update in den Beiträgen zum monatlichen Patchday bisher nicht an (siehe z.B.",
+    "Dezember 2026 hat Microsoft im Windows Release Health Message Center von Windows 11 und Windows Server 2025 den Supportbeitrag Out-of-band hotpatch update released to address potential issue during Windows startup eingestellt."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "70cdbce553f2",
    "source": "google-threat-intel",
    "source_name": "Google Threat Intelligence",
@@ -259,6 +281,23 @@
    "image": null,
    "cves": [],
    "first_seen": "2026-12-10T17:58:09.690463+00:00"
+  },
+  {
+   "id": "a7fa6db1575b",
+   "source": "grahamcluley",
+   "source_name": "Graham Cluley",
+   "official": false,
+   "source_type": "news",
+   "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+   "link": "https://grahamcluley.com/smashing-security-podcast-497/",
+   "published": "2026-12-17T07:27:23+00:00",
+   "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping in AI-generated goth girls. Danny Palmer…",
+   "image": "https://grahamcluley.com/wp-content/uploads/2026/12/ss-episode-497.webp",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "8d286c5d2a39",
@@ -938,7 +977,9 @@
    "cves": [
     "CVE-2026-142720"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "dbf0a418f3a0",
@@ -1027,7 +1068,9 @@
    "cves": [
     "CVE-2026-147852"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "37642d7eb0ce",
@@ -1043,7 +1086,9 @@
    "cves": [
     "CVE-2026-147853"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "631e7ce97d7c",
@@ -1407,20 +1452,6 @@
    "instructions_checked": true
   },
   {
-   "id": "921bc8301b09",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "published": "2026-12-10T07:27:01+00:00",
-   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s1600/apache-server.jpg",
-   "cves": [],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
-  },
-  {
    "id": "16cdedc1bf5d",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1456,20 +1487,6 @@
    "instructions_checked": true
   },
   {
-   "id": "5023c3acf983",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "published": "2026-12-10T06:41:22+00:00",
-   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg",
-   "cves": [],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
-  },
-  {
    "id": "9381a719dcc6",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1481,7 +1498,11 @@
    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Every secret reachable by an affected workflow and matching the harvester's filter should be treated as exposed, Socket said, urging the broader ecosystem to search CI logs for EXFILB64:: (which appear in the build logs) and for long unexplained Base64 runs."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "56a924eb7a65",
@@ -1626,6 +1647,27 @@
    "instructions_checked": true
   },
   {
+   "id": "d8320cc8fcca",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published": "2026-12-17T07:14:15+00:00",
+   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [
+    "The project's GraphQL advisory also recommends installing the core update.",
+    "\"This issue is being exploited in the wild,\" the team said in its security advisory , which rates the flaw critical, 17 out of 25 on the project's own severity scale .",
+    "The flaw is classified as information disclosure: attackers can read some data that should not be public.",
+    "The advisory records no ability to change data, and no code execution or site takeover is established."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "e783a32bf305",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1648,22 +1690,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d9556e38583a",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "published": "2026-12-10T06:25:53+00:00",
-   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
-   "cves": [
-    "CVE-2026-144435"
-   ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
-  },
-  {
    "id": "5276f906dc4f",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1675,7 +1701,14 @@
    "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Bitcoin signatures use a one-time secret number, called a nonce , that must stay unpredictable.",
+    "Taproot's signing standard, BIP340 , describes a way of making nonces that should prevent such a pattern, the researchers say.",
+    "The funds should go to a new recovery phrase or, at a minimum, to a different Bitcoin account or a bc1q address, according to the guidance.",
+    "Anyone holding Ordinals, Inscriptions, or Runes should first move them to a new recovery phrase using a wallet that supports them, so they are not permanently lost."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9aeecdebea99",
@@ -1806,20 +1839,68 @@
    "instructions_checked": true
   },
   {
-   "id": "226662514f44",
+   "id": "13cb8a387c28",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "published": "2026-12-10T06:20:08+00:00",
-   "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg",
-   "cves": [
-    "CVE-2026-131530"
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "published": "2026-12-17T08:01:26+00:00",
+   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [
+    "Patching alone does not remove access gained with stolen machine keys, which should be replaced where compromise is suspected, and temporary controls such as firewall rules do not replace the updates.",
+    "It reset the affected passwords and said it had seen no unauthorized logins with the leaked data so far.",
+    "Microsoft's technical guidance for the attacks is to install the December 8 .NET Framework update and the December 10 Windows and IIS update, which fixes a second exploited flaw, then reboot the server once."
    ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
+   "instructions_checked": true
+  },
+  {
+   "id": "7829509fb294",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "published": "2026-12-17T08:36:28+00:00",
+   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [
+    "All ESG firmware versions before 9.4.0.033 are affected, and the fix depends on the branch, according to the company's security advisory .",
+    "The company has automatically pushed the patch to appliances with automatic patching enabled and asks customers who have disabled that feature to apply it manually as soon as possible.",
+    "Bayesian databases from earlier versions are not used and must be retrained after the upgrade, and messages signed with rsa-sha1 now fail DKIM verification.",
+    "Customers who see them or otherwise suspect a breach should contact the company's support team."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "bd106659f970",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "published": "2026-12-17T05:16:22+00:00",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [
+    "Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fix by December 19, 2026.",
+    "It's also advised to take the management interface off the internet and rotate secrets if indicators of compromise (IoCs) are detected.",
+    "It's worth noting that updating FortiWeb instances closes the vulnerability but does not remove the backdoor accounts that have already been planted on the device.",
+    "CISA has also added the flaw to its KEV catalog, giving federal agencies time till December 19, 2026, to update their instances."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "ebb69547bdd2",
@@ -2332,6 +2413,24 @@
    "first_seen": "2026-12-16T03:39:28.988300+00:00"
   },
   {
+   "id": "f999c1ba40bf",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "published": "2026-12-17T08:30:11+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [
+    "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "b8d2019336fb",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2382,6 +2481,25 @@
     "\"AI developers may be underweighting this risk, and we recommend filtering pretraining data to reduce it.",
     "However, success requires a national endeavor, and we will not hesitate to go further should progress not meet the scale of the developing challenge.\"",
     "Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "7852360d63cf",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "published": "2026-12-17T08:47:35+00:00",
+   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [
+    "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.",
+    "Users are advised to prepare their environments to upgrade promptly once the releases become available."
    ],
    "instructions_checked": true
   },
@@ -2592,14 +2710,15 @@
    "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
    "published": "2026-12-16T07:00:00+00:00",
    "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/shai_pal_L_Jzggytty_MQ_unsplash_359e2f4185.jpg",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
     "RandReaper also lacks a trusted digital signature, meaning it should normally be blocked by Secure Boot, a security feature enabled by default on most computers with Windows 10 or Windows 11 that prevents untrusted software from running during startup.",
     "The software the hackers used to install RandReaper contained flaws and failed to properly deploy the malware on compromised computers."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f205f8addb90",
@@ -2645,11 +2764,12 @@
    "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
    "published": "2026-12-15T18:26:00+00:00",
    "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/metlife_building_vinny_weisman_unsplash_3269c3c21a.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "56c1b8662fd7",
@@ -2680,11 +2800,12 @@
    "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
    "published": "2026-12-15T19:31:00+00:00",
    "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/wu_huagang_3a1103ea77.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9def35a31bca",
@@ -2854,7 +2975,9 @@
    "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "ff6e448e6386",
@@ -3044,20 +3167,6 @@
     "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
    ],
    "instructions_checked": true
-  },
-  {
-   "id": "f42e019d3dca",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "published": "2026-12-10T08:40:20+00:00",
-   "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
    "id": "432a74b117e6",
@@ -3333,7 +3442,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
    "published": "2026-12-16T08:29:14+00:00",
    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
@@ -3342,7 +3451,8 @@
     "In a Tuesday update to its list of actively exploited vulnerabilities, CISA said CVE-2023-20867 is now known to be used in ransomware campaigns but didn't provide more details about these attacks.",
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bded8154ecec",
@@ -3432,20 +3542,6 @@
     "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
    ],
    "instructions_checked": true
-  },
-  {
-   "id": "e25416299ef7",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "published": "2026-12-10T07:35:31+00:00",
-   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
   },
   {
    "id": "0d092bdeb2f4",
@@ -3765,7 +3861,14 @@
    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "To defend against Hostile Harbor and similar kits, Huntress recommends adopting phishing-resistant MFA such as FIDO2 security keys and passkeys, using Conditional Access policies, and restricting OAuth applications.",
+    "Monitoring should be set for unexpected authenticator registrations, multiple account sign-ins from the same datacenter IP address, unusual OAuth authentication failures, rapid session handoffs, and suspicious inbox rules.",
+    "In cases where a compromise is confirmed, all active sessions should be revoked, tokens refreshed, and passwords reset.",
+    "The kit uses this capability to register an attacker-controlled TOTP authenticator named ‘NO_DEVICE,’ enabling persistent access to the account even after a password reset or session revocation."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1a7483ef2441",
@@ -3777,13 +3880,14 @@
    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
    "published": "2026-12-16T07:19:18+00:00",
    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/MetLife-HQ.jpg",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "fe64bcefc279",
@@ -3961,7 +4065,14 @@
    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00"
+   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "instructions": [
+    "To defend against Hostile Harbor and similar kits, Huntress recommends adopting phishing-resistant MFA such as FIDO2 security keys and passkeys, using Conditional Access policies, and restricting OAuth applications.",
+    "Monitoring should be set for unexpected authenticator registrations, multiple account sign-ins from the same datacenter IP address, unusual OAuth authentication failures, rapid session handoffs, and suspicious inbox rules.",
+    "In cases where a compromise is confirmed, all active sessions should be revoked, tokens refreshed, and passwords reset.",
+    "The kit uses this capability to register an attacker-controlled TOTP authenticator named ‘NO_DEVICE,’ enabling persistent access to the account even after a password reset or session revocation."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "3dc86ab79ec4",
@@ -4082,20 +4193,6 @@
    "instructions_checked": true
   },
   {
-   "id": "081b0cf5ae6e",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "published": "2026-12-10T08:01:11+00:00",
-   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
-  },
-  {
    "id": "d258602b7fee",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4150,7 +4247,14 @@
    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Administrators are strongly advised to install Microsoft's December 8 .NET Framework security updates and the December 10 emergency IIS updates, and then reboot servers.",
+    "Organizations should also investigate previously exposed servers for signs of compromise and rotate ASP.NET machine keys, as installing security updates will not detect or mitigate previous breaches.",
+    "In a statement to BleepingComputer, Trend Micro confirmed that the compromised server was a resource server for Japan and that the breach was discovered during efforts to patch and mitigate the NemesIIS vulnerability.",
+    "\"Trend Micro is actively ensuring that its SaaS products and services have been properly mitigated and protected.\""
+   ],
+   "instructions_checked": true
   },
   {
    "id": "77674185e21a",
@@ -5086,6 +5190,22 @@
    "instructions_checked": true
   },
   {
+   "id": "abbda4a40d39",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "published": "2026-12-17T06:00:00+00:00",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "01529c923133",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5381,13 +5501,14 @@
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "published": "2026-12-15T19:15:00+00:00",
    "summary": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path…",
-   "image": null,
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/KuppingerCole-2.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [
     "December 11 25 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance Microsoft is tracking active exploitation of CVE-2026-142748 (ASP."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "44ad4690a7ff",
@@ -5623,11 +5744,12 @@
    "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
    "published": "2026-12-15T16:32:56+00:00",
    "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "3049ecb46af9",
@@ -5699,22 +5821,6 @@
    "instructions_checked": true
   },
   {
-   "id": "421b0cb417cb",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "published": "2026-12-10T07:40:54+00:00",
-   "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek.",
-   "image": null,
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "first_seen": "2026-12-10T17:58:09.690463+00:00"
-  },
-  {
    "id": "31e7110cd77f",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5740,7 +5846,7 @@
    "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
    "published": "2026-12-16T08:18:44+00:00",
    "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg",
    "cves": [],
    "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [
@@ -5748,7 +5854,8 @@
     "Although BOD 26-04 only applies to federal agencies, all organizations are advised to patch their vCenter deployments as soon as possible.",
     "They should also check for rogue administrator accounts, which provide persistent access independent of CVE-2026-123903, and reset all credentials and secrets if they uncover any signs of compromise."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "7b41a388b859",
@@ -5805,13 +5912,14 @@
    "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
    "published": "2026-12-15T17:26:33+00:00",
    "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Doppel.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [
     "The company uses Claude for cyber defenses, relying on self-healing agents that analyze each identified attack to update their detection logic in real time, evolving at the same pace as the attackers."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5ace6f632b7e",
@@ -6028,6 +6136,23 @@
    "instructions": [
     "Intel said it worked with industry partners to implement patches and mitigations ahead of public disclosure."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e46542bc369e",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "published": "2026-12-17T05:31:30+00:00",
+   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-17T09:37:35.749644+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -6400,7 +6525,11 @@
    "summary": "I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering this right as ChatGPT Astra 6.3 dropped and people started building (even more) amazing things with…",
    "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/2026-12-15_16-12-08.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Breaches flagged as sensitive never appear in public results so should also never end up in a Rewind link, but if someone reconstructs the URL and manually adds them in, they'll be filtered out before the Rewind plays anyway."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "de4944140ae7",

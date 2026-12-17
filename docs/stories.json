@@ -1,14 +1,14 @@
 {
  "stories": [
   {
-   "id": "b8d645fae336",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow…",
+   "id": "bd106659f970",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "16 Dec 2026, 19:04 UTC",
-   "sources": "BleepingComputer, The Hacker News, CISA Cybersecurity Advisories, SecurityWeek, Microsoft Security Blog, Born's IT and Windows Blog, Ars Technica Security, Microsoft Security Response Center",
-   "url": "story/b8d645fae336.html"
+   "date": "17 Dec 2026, 05:16 UTC",
+   "sources": "The Hacker News, BleepingComputer, SecurityWeek, CISA Cybersecurity Advisories, Microsoft Security Blog, Born's IT and Windows Blog, Ars Technica Security, Microsoft Security Response Center",
+   "url": "story/bd106659f970.html"
   },
   {
    "id": "bded8154ecec",
@@ -31,14 +31,14 @@
    "url": "story/8d286c5d2a39.html"
   },
   {
-   "id": "5d221824c4b5",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.",
+   "id": "b8d645fae336",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "11 Dec 2026, 09:34 UTC",
-   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
-   "url": "story/5d221824c4b5.html"
+   "date": "16 Dec 2026, 19:04 UTC",
+   "sources": "BleepingComputer, The Hacker News",
+   "url": "story/b8d645fae336.html"
   },
   {
    "id": "968842a2ced4",
@@ -81,6 +81,16 @@
    "url": "story/31e7110cd77f.html"
   },
   {
+   "id": "d8320cc8fcca",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 07:14 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d8320cc8fcca.html"
+  },
+  {
    "id": "3749dfefdf53",
    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese…",
@@ -111,16 +121,6 @@
    "url": "story/df5ee73f28a9.html"
   },
   {
-   "id": "e25416299ef7",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "10 Dec 2026, 07:35 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/e25416299ef7.html"
-  },
-  {
    "id": "25817a02b56c",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
@@ -129,16 +129,6 @@
    "date": "17 Dec 2026, 01:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/25817a02b56c.html"
-  },
-  {
-   "id": "c267cac1c798",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 14:22 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/c267cac1c798.html"
   },
   {
    "id": "70cdbce553f2",
@@ -161,6 +151,16 @@
    "url": "story/f52831b73035.html"
   },
   {
+   "id": "5d221824c4b5",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "11 Dec 2026, 09:34 UTC",
+   "sources": "BleepingComputer, SecurityWeek",
+   "url": "story/5d221824c4b5.html"
+  },
+  {
    "id": "e0da2740761a",
    "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
    "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted…",
@@ -179,6 +179,16 @@
    "date": "10 Dec 2026, 12:00 UTC",
    "sources": "CISA Cybersecurity Advisories",
    "url": "story/9c1670c01a95.html"
+  },
+  {
+   "id": "13cb8a387c28",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 08:01 UTC",
+   "sources": "The Hacker News",
+   "url": "story/13cb8a387c28.html"
   },
   {
    "id": "d48dfdfb3e97",
@@ -271,6 +281,46 @@
    "url": "story/01529c923133.html"
   },
   {
+   "id": "7852360d63cf",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "17 Dec 2026, 08:47 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7852360d63cf.html"
+  },
+  {
+   "id": "7829509fb294",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 08:36 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7829509fb294.html"
+  },
+  {
+   "id": "a7fa6db1575b",
+   "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+   "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 07:27 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/a7fa6db1575b.html"
+  },
+  {
+   "id": "f00fb69afdc0",
+   "title": "Windows 11 / Server 2025: Out-of-Band-(Hotpatch-)Updates gegen Startprobleme",
+   "summary": "Noch ein kleiner Nachtrag von dieser Woche, der ggf. für Administratoren, die unter Windows 11 und Windows Server 2025 mit Hotpatch-Updates arbeiten. Microsoft hat…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "17 Dec 2026, 07:13 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/f00fb69afdc0.html"
+  },
+  {
    "id": "fe64bcefc279",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
@@ -299,16 +349,6 @@
    "date": "16 Dec 2026, 20:52 UTC",
    "sources": "The Record",
    "url": "story/ab60c85c03ff.html"
-  },
-  {
-   "id": "05223b703a89",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 20:42 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/05223b703a89.html"
   },
   {
    "id": "6d181fbae688",
@@ -369,36 +409,6 @@
    "date": "16 Dec 2026, 10:54 UTC",
    "sources": "BleepingComputer",
    "url": "story/caa85775738d.html"
-  },
-  {
-   "id": "5f79b1219512",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 09:30 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/5f79b1219512.html"
-  },
-  {
-   "id": "cebddd228adc",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 08:29 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/cebddd228adc.html"
-  },
-  {
-   "id": "1a7483ef2441",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 07:19 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/1a7483ef2441.html"
   },
   {
    "id": "ff860fd60c75",
@@ -551,14 +561,34 @@
    "url": "story/022f09b65baf.html"
   },
   {
-   "id": "a8fd15d0d409",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial…",
+   "id": "5f79b1219512",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 09:30 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/5f79b1219512.html"
+  },
+  {
+   "id": "cebddd228adc",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 08:29 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/cebddd228adc.html"
+  },
+  {
+   "id": "1a7483ef2441",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 09:34 UTC",
+   "date": "16 Dec 2026, 07:19 UTC",
    "sources": "BleepingComputer",
-   "url": "story/a8fd15d0d409.html"
+   "url": "story/1a7483ef2441.html"
   },
   {
    "id": "8909b3729689",
@@ -679,26 +709,6 @@
    "date": "15 Dec 2026, 09:54 UTC",
    "sources": "BleepingComputer",
    "url": "story/8a136bc71d88.html"
-  },
-  {
-   "id": "b45df9eb9880",
-   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "15 Dec 2026, 08:47 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/b45df9eb9880.html"
-  },
-  {
-   "id": "4941ee6ec476",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 07:29 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/4941ee6ec476.html"
   },
   {
    "id": "1f785d376082",
@@ -849,6 +859,36 @@
    "date": "10 Dec 2026, 10:00 UTC",
    "sources": "SecurityWeek",
    "url": "story/b26483ad6207.html"
+  },
+  {
+   "id": "f999c1ba40bf",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 08:30 UTC",
+   "sources": "The Hacker News",
+   "url": "story/f999c1ba40bf.html"
+  },
+  {
+   "id": "abbda4a40d39",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 06:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/abbda4a40d39.html"
+  },
+  {
+   "id": "e46542bc369e",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "17 Dec 2026, 05:31 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/e46542bc369e.html"
   },
   {
    "id": "ee8af0999003",
@@ -1011,24 +1051,14 @@
    "url": "story/55f7efff6057.html"
   },
   {
-   "id": "c8ae27052736",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "16 Dec 2026, 07:14 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c8ae27052736.html"
-  },
-  {
-   "id": "9afa20649552",
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network…",
+   "id": "a8fd15d0d409",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 07:00 UTC",
-   "sources": "The Record",
-   "url": "story/9afa20649552.html"
+   "date": "16 Dec 2026, 09:34 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/a8fd15d0d409.html"
   },
   {
    "id": "44d51d4265d8",
@@ -1249,6 +1279,26 @@
    "date": "15 Dec 2026, 11:00 UTC",
    "sources": "The Hacker News",
    "url": "story/62a49de440a9.html"
+  },
+  {
+   "id": "b45df9eb9880",
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "15 Dec 2026, 08:47 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/b45df9eb9880.html"
+  },
+  {
+   "id": "4941ee6ec476",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 07:29 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4941ee6ec476.html"
   },
   {
    "id": "8b4c150c767e",
@@ -1681,14 +1731,24 @@
    "url": "story/6decf2022111.html"
   },
   {
-   "id": "921bc8301b09",
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to…",
+   "id": "c8ae27052736",
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "10 Dec 2026, 07:27 UTC",
+   "category": "Industry & Research",
+   "date": "16 Dec 2026, 07:14 UTC",
    "sources": "The Hacker News",
-   "url": "story/921bc8301b09.html"
+   "url": "story/c8ae27052736.html"
+  },
+  {
+   "id": "9afa20649552",
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 07:00 UTC",
+   "sources": "The Record",
+   "url": "story/9afa20649552.html"
   },
   {
    "id": "46a428503bb9",
@@ -1819,26 +1879,6 @@
    "date": "15 Dec 2026, 11:14 UTC",
    "sources": "BleepingComputer",
    "url": "story/c6540ec126c0.html"
-  },
-  {
-   "id": "c3ab90fb3a92",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "15 Dec 2026, 08:46 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c3ab90fb3a92.html"
-  },
-  {
-   "id": "c5bd04e3d0a0",
-   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 07:56 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/c5bd04e3d0a0.html"
   },
   {
    "id": "dfc31c910864",
@@ -2129,6 +2169,26 @@
    "date": "10 Dec 2026, 11:00 UTC",
    "sources": "SecurityWeek",
    "url": "story/d315ea190eeb.html"
+  },
+  {
+   "id": "c3ab90fb3a92",
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "15 Dec 2026, 08:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c3ab90fb3a92.html"
+  },
+  {
+   "id": "c5bd04e3d0a0",
+   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "15 Dec 2026, 07:56 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/c5bd04e3d0a0.html"
   },
   {
    "id": "a0ba47e25fe0",
@@ -2579,26 +2639,6 @@
    "date": "10 Dec 2026, 11:01 UTC",
    "sources": "Graham Cluley",
    "url": "story/dd1a2b99b743.html"
-  },
-  {
-   "id": "081b0cf5ae6e",
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "10 Dec 2026, 08:01 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/081b0cf5ae6e.html"
-  },
-  {
-   "id": "5023c3acf983",
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "10 Dec 2026, 06:41 UTC",
-   "sources": "The Hacker News",
-   "url": "story/5023c3acf983.html"
   }
  ]
 }
