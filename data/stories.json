@@ -197,7 +197,14 @@
    "cves": [
     "CVE-2026-131524"
    ],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [
+    "Stefan R. zu Windows 11: Microsofts Workaround für Error 0x800f081f bei Update KB5135566",
+    "R.S. zu Windows 11: Microsofts Workaround für Error 0x800f081f bei Update KB5135566",
+    "Workarounds beschreibt, wenn ein Patch nicht installiert werden kann.",
+    "Im englischen heißt es \"Workaround\", was im deutschen Text \"Abhilfemaßnahmen\" geworden ist."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f00fb69afdc0",
@@ -218,6 +225,27 @@
     "Das dürften nur Systeme im Business-Umfeld sein, die nicht zur Update-Installation neu gebootet werden sollen.",
     "Daher spreche ich diese Hotpatch-Update in den Beiträgen zum monatlichen Patchday bisher nicht an (siehe z.B.",
     "Dezember 2026 hat Microsoft im Windows Release Health Message Center von Windows 11 und Windows Server 2025 den Supportbeitrag Out-of-band hotpatch update released to address potential issue during Windows startup eingestellt."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e58c4b1bbb10",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "VMware Workstation Pro 26H2 mit Sicherheitspatches",
+   "link": "https://borncity.com/blog/2026/12/18/vmware-workstation-pro-26h2-mit-sicherheitspatches/",
+   "published": "2026-12-18T00:30:07+00:00",
+   "summary": "VMware by Broadcom hat zum 17. Dezember 2026 die VMware Workstation Pro 26H2 (26.5.0.25993741) mit Sicherheitspatches veröffentlicht. Diese Version unterstützt Windows 11 26H2. Die Korrekturen dieser Version lassen sich in den Release Notes VMware Workstation Pro 26H2 Release Notes nachlesen. Diese Version ……",
+   "image": "https://borncity.com/blog/wp-content/uploads/2025/03/image-9.png",
+   "cves": [],
+   "first_seen": "2026-12-18T05:05:31.638685+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Stefan R. zu Windows 11: Microsofts Workaround für Error 0x800f081f bei Update KB5135566",
+    "R.S. zu Windows 11: Microsofts Workaround für Error 0x800f081f bei Update KB5135566",
+    "Neueste Kommentare cmks zu Microsofts Key-Rotate-Script Reset-ExchangeAspNetKeys.ps1"
    ],
    "instructions_checked": true
   },
@@ -934,7 +962,9 @@
    "cves": [
     "CVE-2026-147854"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "253fac5f3ab1",
@@ -950,7 +980,9 @@
    "cves": [
     "CVE-2026-147855"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "d99da650afdb",
@@ -966,7 +998,9 @@
    "cves": [
     "CVE-2026-147856"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "594ba07396d2",
@@ -982,7 +1016,9 @@
    "cves": [
     "CVE-2026-147917"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "9d9dddb74378",
@@ -998,7 +1034,9 @@
    "cves": [
     "CVE-2026-147918"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "1bc15fee3992",
@@ -1014,7 +1052,9 @@
    "cves": [
     "CVE-2026-147919"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "c4ac91b143d7",
@@ -1030,7 +1070,9 @@
    "cves": [
     "CVE-2026-147921"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "0e690706ff35",
@@ -1046,7 +1088,9 @@
    "cves": [
     "CVE-2026-147922"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "b2df2642589f",
@@ -1062,7 +1106,9 @@
    "cves": [
     "CVE-2026-147965"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "69331b57a2fa",
@@ -1078,7 +1124,9 @@
    "cves": [
     "CVE-2026-147988"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7482a5a67d47",
@@ -1094,7 +1142,9 @@
    "cves": [
     "CVE-2026-147990"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "364c644d823f",
@@ -1110,7 +1160,9 @@
    "cves": [
     "CVE-2026-147991"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "ff860fd60c75",
@@ -1126,7 +1178,9 @@
    "cves": [
     "CVE-2026-147993"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "e128d2e5609c",
@@ -1142,7 +1196,9 @@
    "cves": [
     "CVE-2026-147994"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "136b9e3f0d3b",
@@ -1158,7 +1214,9 @@
    "cves": [
     "CVE-2026-147995"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "f32fb37d2a66",
@@ -1971,29 +2029,6 @@
     "The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse.",
     "Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine.",
     "The rest of the report's hardening advice consists of Defender product settings and a firewall rule to block or restrict outbound RDP connections to public networks."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "9675ffafb6da",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "published": "2026-12-11T05:03:54+00:00",
-   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "first_seen": "2026-12-11T09:06:59.262087+00:00",
-   "instructions": [
-    "\"Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint,\" Microsoft said in an advisory.",
-    "\"We're aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts,\" Microsoft said.",
-    "Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by December 13, 2026.",
-    "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild."
    ],
    "instructions_checked": true
   },
@@ -3865,7 +3900,14 @@
    "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [
+    "To minimize these risks, users are advised to avoid sideloading apps from outside official stores.",
+    "If installing an app from an unofficial source is necessary, users should first check if the publisher is trustworthy.",
+    "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
+    "Microsoft: Users may need to reinstall Windows to fix update failures"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8b4c150c767e",
@@ -4294,7 +4336,8 @@
     "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
     "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ef181c3e0394",
@@ -4696,7 +4739,8 @@
     "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "0b45e1f95ce7",
@@ -4719,7 +4763,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f55ad5cd998f",
@@ -4742,7 +4787,8 @@
     "Vendor fix Lantronix has provided a fix and recommends users update EDS5000 device server firmware to v2.3.0.1R1.",
     "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "0f2ed5b9666d",
@@ -4765,7 +4811,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "1dee270ca712",
@@ -4789,7 +4836,8 @@
     "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bb877131d17d",
@@ -4812,7 +4860,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "2953cf3dbc33",
@@ -4840,7 +4889,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "15555283e1b4",
@@ -4880,7 +4930,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "cbc26c00e41a",
@@ -4904,7 +4955,8 @@
     "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "2695eb3bd9fb",
@@ -5527,7 +5579,9 @@
    "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "0bfc6bbd4394",
@@ -5660,7 +5714,14 @@
    "cves": [
     "CVE-2026-131524"
    ],
-   "first_seen": "2026-12-17T16:04:38.534484+00:00"
+   "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "instructions": [
+    "Cisco strongly recommends that customers upgrade to a fixed software release to remediate this vulnerability,” Cisco notes.",
+    "In a December 16 advisory , Cisco explains that improper handling of an internal buffer allows attackers to send crafted HTTP requests that either trigger a crash, causing a denial-of-service (DoS) condition, or execute arbitrary code with root privileges.",
+    "According to the company, only devices with the IKEv2 remote access VPN (with client services) or SSL VPN features enabled are vulnerable, and there is no workaround. “In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability.",
+    "In line with BOD 26-04, federal civilian agencies are required to patch the flaw by December 19 and perform forensic triage."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "31e7110cd77f",
@@ -6000,7 +6061,7 @@
    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
    "published": "2026-12-17T11:53:15+00:00",
    "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/exploit-cyberattack-hacking.webp",
    "cves": [
     "CVE-2026-145705"
    ],
@@ -6011,7 +6072,8 @@
     "Organizations should also hunt for potential intrusions and rotate all potentially exposed secrets if application configuration information was compromised before patching.",
     "They should also restrict access to the IIS server to trusted networks only."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "4682b140e99c",

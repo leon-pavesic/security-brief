@@ -31,16 +31,6 @@
    "url": "story/399e2435fe2b.html"
   },
   {
-   "id": "8d286c5d2a39",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S…",
-   "priority": "Critical",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 03:00 UTC",
-   "sources": "KrebsOnSecurity, The Hacker News, BleepingComputer, Ars Technica Security",
-   "url": "story/8d286c5d2a39.html"
-  },
-  {
    "id": "bd106659f970",
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS…",
@@ -49,6 +39,16 @@
    "date": "17 Dec 2026, 05:16 UTC",
    "sources": "The Hacker News, BleepingComputer, SecurityWeek",
    "url": "story/bd106659f970.html"
+  },
+  {
+   "id": "8d286c5d2a39",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S…",
+   "priority": "Critical",
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 03:00 UTC",
+   "sources": "KrebsOnSecurity, The Hacker News, BleepingComputer, Ars Technica Security",
+   "url": "story/8d286c5d2a39.html"
   },
   {
    "id": "4c83a0ad4a3d",
@@ -121,16 +121,6 @@
    "url": "story/166f2de1005a.html"
   },
   {
-   "id": "25817a02b56c",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 01:34 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/25817a02b56c.html"
-  },
-  {
    "id": "3749dfefdf53",
    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese…",
@@ -139,16 +129,6 @@
    "date": "16 Dec 2026, 10:32 UTC",
    "sources": "The Record",
    "url": "story/3749dfefdf53.html"
-  },
-  {
-   "id": "2c7323d10abe",
-   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
-   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/2c7323d10abe.html"
   },
   {
    "id": "b5592cfd7d13",
@@ -161,6 +141,16 @@
    "url": "story/b5592cfd7d13.html"
   },
   {
+   "id": "2c7323d10abe",
+   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/2c7323d10abe.html"
+  },
+  {
    "id": "83d6fe601a08",
    "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
    "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data…",
@@ -169,6 +159,16 @@
    "date": "17 Dec 2026, 14:15 UTC",
    "sources": "The Record",
    "url": "story/83d6fe601a08.html"
+  },
+  {
+   "id": "25817a02b56c",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
+   "priority": "High",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 01:34 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/25817a02b56c.html"
   },
   {
    "id": "03ae1b5cd947",
@@ -191,6 +191,16 @@
    "url": "story/dc804eb1f524.html"
   },
   {
+   "id": "3f11a0aeda25",
+   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/3f11a0aeda25.html"
+  },
+  {
    "id": "7bca85f1fdf7",
    "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -211,14 +221,14 @@
    "url": "story/1a833768fe59.html"
   },
   {
-   "id": "944b28c4520d",
-   "title": "CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "id": "86e697f51644",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/944b28c4520d.html"
+   "url": "story/86e697f51644.html"
   },
   {
    "id": "bd99ae879e5d",
@@ -229,16 +239,6 @@
    "date": "17 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/bd99ae879e5d.html"
-  },
-  {
-   "id": "86e697f51644",
-   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/86e697f51644.html"
   },
   {
    "id": "13cb8a387c28",
@@ -289,6 +289,16 @@
    "date": "11 Dec 2026, 09:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/5d221824c4b5.html"
+  },
+  {
+   "id": "e58c4b1bbb10",
+   "title": "VMware Workstation Pro 26H2 mit Sicherheitspatches",
+   "summary": "VMware by Broadcom hat zum 17. Dezember 2026 die VMware Workstation Pro 26H2 (26.5.0.25993741) mit Sicherheitspatches veröffentlicht. Diese Version unterstützt Windows…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 00:30 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/e58c4b1bbb10.html"
   },
   {
    "id": "45b9ec9960f0",
@@ -1821,16 +1831,6 @@
    "url": "story/9afa20649552.html"
   },
   {
-   "id": "46a428503bb9",
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 01:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/46a428503bb9.html"
-  },
-  {
    "id": "44d51d4265d8",
    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
    "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and…",
@@ -2229,6 +2229,16 @@
    "date": "11 Dec 2026, 08:13 UTC",
    "sources": "The Hacker News",
    "url": "story/a10399d12c89.html"
+  },
+  {
+   "id": "46a428503bb9",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 01:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/46a428503bb9.html"
   },
   {
    "id": "0197306210e4",
