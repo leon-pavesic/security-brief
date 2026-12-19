@@ -11,16 +11,6 @@
    "url": "story/bded8154ecec.html"
   },
   {
-   "id": "018756289380",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 11:53 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News, Microsoft Security Blog",
-   "url": "story/018756289380.html"
-  },
-  {
    "id": "399e2435fe2b",
    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
    "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls…",
@@ -49,6 +39,16 @@
    "date": "18 Dec 2026, 11:04 UTC",
    "sources": "SecurityWeek, CISA Cybersecurity Advisories",
    "url": "story/c738d75e21f6.html"
+  },
+  {
+   "id": "018756289380",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 11:53 UTC",
+   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News",
+   "url": "story/018756289380.html"
   },
   {
    "id": "bd106659f970",
@@ -121,16 +121,6 @@
    "url": "story/3a41d3cb0e15.html"
   },
   {
-   "id": "e20f692d93d6",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 05:21 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e20f692d93d6.html"
-  },
-  {
    "id": "31e7110cd77f",
    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
    "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE…",
@@ -139,6 +129,16 @@
    "date": "14 Dec 2026, 13:30 UTC",
    "sources": "SecurityWeek, The Hacker News",
    "url": "story/31e7110cd77f.html"
+  },
+  {
+   "id": "e20f692d93d6",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 05:21 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e20f692d93d6.html"
   },
   {
    "id": "92642746f4c0",
@@ -211,16 +211,6 @@
    "url": "story/166f2de1005a.html"
   },
   {
-   "id": "25817a02b56c",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 01:34 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/25817a02b56c.html"
-  },
-  {
    "id": "3749dfefdf53",
    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese…",
@@ -241,14 +231,14 @@
    "url": "story/7174ad189a40.html"
   },
   {
-   "id": "d827bca03572",
-   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
+   "id": "cca179ff6171",
+   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "18 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/d827bca03572.html"
+   "url": "story/cca179ff6171.html"
   },
   {
    "id": "3ae866dfddc0",
@@ -289,6 +279,16 @@
    "date": "17 Dec 2026, 14:15 UTC",
    "sources": "The Record",
    "url": "story/83d6fe601a08.html"
+  },
+  {
+   "id": "25817a02b56c",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 01:34 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/25817a02b56c.html"
   },
   {
    "id": "01529c923133",
@@ -379,26 +379,6 @@
    "date": "18 Dec 2026, 10:20 UTC",
    "sources": "BleepingComputer",
    "url": "story/f23de44869f1.html"
-  },
-  {
-   "id": "559a1aa04ff3",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 05:18 UTC",
-   "sources": "The Hacker News",
-   "url": "story/559a1aa04ff3.html"
-  },
-  {
-   "id": "e58c4b1bbb10",
-   "title": "VMware Workstation Pro 26H2 mit Sicherheitspatches",
-   "summary": "VMware by Broadcom hat zum 17. Dezember 2026 die VMware Workstation Pro 26H2 (26.5.0.25993741) mit Sicherheitspatches veröffentlicht. Diese Version unterstützt Windows…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 00:30 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/e58c4b1bbb10.html"
   },
   {
    "id": "03ae1b5cd947",
@@ -599,6 +579,26 @@
    "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
    "url": "story/8a086d7abc34.html"
+  },
+  {
+   "id": "559a1aa04ff3",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 05:18 UTC",
+   "sources": "The Hacker News",
+   "url": "story/559a1aa04ff3.html"
+  },
+  {
+   "id": "e58c4b1bbb10",
+   "title": "VMware Workstation Pro 26H2 mit Sicherheitspatches",
+   "summary": "VMware by Broadcom hat zum 17. Dezember 2026 die VMware Workstation Pro 26H2 (26.5.0.25993741) mit Sicherheitspatches veröffentlicht. Diese Version unterstützt Windows…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 00:30 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/e58c4b1bbb10.html"
   },
   {
    "id": "45b9ec9960f0",
