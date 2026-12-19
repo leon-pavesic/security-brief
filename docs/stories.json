@@ -61,16 +61,6 @@
    "url": "story/018756289380.html"
   },
   {
-   "id": "76687b0fff96",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 17:44 UTC",
-   "sources": "The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/76687b0fff96.html"
-  },
-  {
    "id": "73d77e45cf9b",
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG)…",
@@ -89,6 +79,16 @@
    "date": "17 Dec 2026, 14:27 UTC",
    "sources": "BleepingComputer, SecurityWeek, The Hacker News",
    "url": "story/4c83a0ad4a3d.html"
+  },
+  {
+   "id": "76687b0fff96",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 17:44 UTC",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories",
+   "url": "story/76687b0fff96.html"
   },
   {
    "id": "7c0546592b7a",
@@ -221,16 +221,6 @@
    "url": "story/7174ad189a40.html"
   },
   {
-   "id": "cca179ff6171",
-   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/cca179ff6171.html"
-  },
-  {
    "id": "890f0950b343",
    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
    "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other…",
@@ -249,26 +239,6 @@
    "date": "18 Dec 2026, 14:31 UTC",
    "sources": "SecurityWeek, BleepingComputer, The Hacker News",
    "url": "story/4c319c4a75e3.html"
-  },
-  {
-   "id": "b5592cfd7d13",
-   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
-   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/b5592cfd7d13.html"
-  },
-  {
-   "id": "2c7323d10abe",
-   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
-   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/2c7323d10abe.html"
   },
   {
    "id": "25817a02b56c",
@@ -321,14 +291,14 @@
    "url": "story/f2bf7c7ca86f.html"
   },
   {
-   "id": "301d059be026",
-   "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
-   "summary": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages…",
+   "id": "cca179ff6171",
+   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 18:30 UTC",
-   "sources": "Graham Cluley",
-   "url": "story/301d059be026.html"
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/cca179ff6171.html"
   },
   {
    "id": "3ae866dfddc0",
@@ -351,64 +321,24 @@
    "url": "story/03ae1b5cd947.html"
   },
   {
-   "id": "dc804eb1f524",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "17 Dec 2026, 18:55 UTC",
-   "sources": "The Hacker News",
-   "url": "story/dc804eb1f524.html"
-  },
-  {
-   "id": "3f11a0aeda25",
-   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
-   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+   "id": "b5592cfd7d13",
+   "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+   "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/3f11a0aeda25.html"
+   "url": "story/b5592cfd7d13.html"
   },
   {
-   "id": "7bca85f1fdf7",
-   "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "id": "2c7323d10abe",
+   "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+   "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "17 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/7bca85f1fdf7.html"
-  },
-  {
-   "id": "1a833768fe59",
-   "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/1a833768fe59.html"
-  },
-  {
-   "id": "86e697f51644",
-   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/86e697f51644.html"
-  },
-  {
-   "id": "bd99ae879e5d",
-   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
-   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/bd99ae879e5d.html"
+   "url": "story/2c7323d10abe.html"
   },
   {
    "id": "83d6fe601a08",
@@ -511,14 +441,14 @@
    "url": "story/96d4e41f6a10.html"
   },
   {
-   "id": "715f3b40e6ac",
-   "title": "Accelerating the transition to stronger cryptography",
-   "summary": "We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk. Cryptography underpins…",
+   "id": "301d059be026",
+   "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
+   "summary": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 17:00 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/715f3b40e6ac.html"
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 18:30 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/301d059be026.html"
   },
   {
    "id": "cd999295a3b5",
@@ -621,34 +551,64 @@
    "url": "story/abc6c2fe5d52.html"
   },
   {
-   "id": "2dd4c3192c33",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
+   "id": "dc804eb1f524",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 19:24 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/2dd4c3192c33.html"
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 18:55 UTC",
+   "sources": "The Hacker News",
+   "url": "story/dc804eb1f524.html"
   },
   {
-   "id": "1f016bd4d8b2",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve…",
+   "id": "3f11a0aeda25",
+   "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+   "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 18:35 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/1f016bd4d8b2.html"
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/3f11a0aeda25.html"
   },
   {
-   "id": "4c405e0a3b38",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely…",
+   "id": "7bca85f1fdf7",
+   "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 16:38 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/4c405e0a3b38.html"
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/7bca85f1fdf7.html"
+  },
+  {
+   "id": "1a833768fe59",
+   "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/1a833768fe59.html"
+  },
+  {
+   "id": "86e697f51644",
+   "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/86e697f51644.html"
+  },
+  {
+   "id": "bd99ae879e5d",
+   "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+   "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/bd99ae879e5d.html"
   },
   {
    "id": "13cb8a387c28",
@@ -811,54 +771,14 @@
    "url": "story/80944e86e423.html"
   },
   {
-   "id": "60eaf6ccf8c8",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities…",
+   "id": "715f3b40e6ac",
+   "title": "Accelerating the transition to stronger cryptography",
+   "summary": "We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk. Cryptography underpins…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "18 Dec 2026, 18:38 UTC",
-   "sources": "Dark Reading",
-   "url": "story/60eaf6ccf8c8.html"
-  },
-  {
-   "id": "842f889b3c36",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 18:32 UTC",
-   "sources": "The Record",
-   "url": "story/842f889b3c36.html"
-  },
-  {
-   "id": "3f7cfb7c7d37",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 17:45 UTC",
-   "sources": "The Hacker News",
-   "url": "story/3f7cfb7c7d37.html"
-  },
-  {
-   "id": "e54c613aa544",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "summary": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 17:23 UTC",
-   "sources": "Ars Technica Security",
-   "url": "story/e54c613aa544.html"
-  },
-  {
-   "id": "479426669976",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "summary": "Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change? On December 2…",
-   "priority": "Standard",
-   "category": "Microsoft",
    "date": "18 Dec 2026, 17:00 UTC",
    "sources": "Microsoft Security Blog",
-   "url": "story/479426669976.html"
+   "url": "story/715f3b40e6ac.html"
   },
   {
    "id": "21ab7510fabb",
@@ -889,6 +809,36 @@
    "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
    "url": "story/8a086d7abc34.html"
+  },
+  {
+   "id": "2dd4c3192c33",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 19:24 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/2dd4c3192c33.html"
+  },
+  {
+   "id": "1f016bd4d8b2",
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 18:35 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/1f016bd4d8b2.html"
+  },
+  {
+   "id": "4c405e0a3b38",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 16:38 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4c405e0a3b38.html"
   },
   {
    "id": "9620e9e43540",
@@ -1421,14 +1371,54 @@
    "url": "story/557dc367cbc9.html"
   },
   {
-   "id": "d39a5d4bbfae",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters…",
+   "id": "60eaf6ccf8c8",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 18:38 UTC",
+   "sources": "Dark Reading",
+   "url": "story/60eaf6ccf8c8.html"
+  },
+  {
+   "id": "842f889b3c36",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 18:32 UTC",
+   "sources": "The Record",
+   "url": "story/842f889b3c36.html"
+  },
+  {
+   "id": "3f7cfb7c7d37",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "12 Dec 2026, 17:50 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/d39a5d4bbfae.html"
+   "date": "18 Dec 2026, 17:45 UTC",
+   "sources": "The Hacker News",
+   "url": "story/3f7cfb7c7d37.html"
+  },
+  {
+   "id": "e54c613aa544",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "summary": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 17:23 UTC",
+   "sources": "Ars Technica Security",
+   "url": "story/e54c613aa544.html"
+  },
+  {
+   "id": "479426669976",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "summary": "Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change? On December 2…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "18 Dec 2026, 17:00 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/479426669976.html"
   },
   {
    "id": "6538180a1b23",
@@ -1549,36 +1539,6 @@
    "date": "17 Dec 2026, 21:07 UTC",
    "sources": "Microsoft Security Blog",
    "url": "story/0c6ccb3ec762.html"
-  },
-  {
-   "id": "06bbc34dee48",
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 19:33 UTC",
-   "sources": "The Record",
-   "url": "story/06bbc34dee48.html"
-  },
-  {
-   "id": "1fb003b9e78f",
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 17:45 UTC",
-   "sources": "The Record",
-   "url": "story/1fb003b9e78f.html"
-  },
-  {
-   "id": "099115c88672",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 17:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/099115c88672.html"
   },
   {
    "id": "d5942b39bff0",
@@ -2119,6 +2079,36 @@
    "date": "13 Dec 2026, 15:26 UTC",
    "sources": "BleepingComputer",
    "url": "story/ee9febba20f1.html"
+  },
+  {
+   "id": "06bbc34dee48",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 19:33 UTC",
+   "sources": "The Record",
+   "url": "story/06bbc34dee48.html"
+  },
+  {
+   "id": "1fb003b9e78f",
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 17:45 UTC",
+   "sources": "The Record",
+   "url": "story/1fb003b9e78f.html"
+  },
+  {
+   "id": "099115c88672",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 17:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/099115c88672.html"
   },
   {
    "id": "eb8595599a0a",

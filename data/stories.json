@@ -1005,7 +1005,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "7482a5a67d47",
@@ -1023,7 +1024,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "364c644d823f",
@@ -1041,7 +1043,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ff860fd60c75",
@@ -1059,7 +1062,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "e128d2e5609c",
@@ -1077,7 +1081,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "136b9e3f0d3b",
@@ -1095,7 +1100,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f32fb37d2a66",
@@ -1113,7 +1119,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "c9596b5acb42",
@@ -1131,7 +1138,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "e464c12ae83f",
@@ -2539,7 +2547,14 @@
    "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "Update to version 4.39.1 or later and watch for the security alert in the app.",
+    "Updating to version 4.39.1 or later is how a user finds out whether malware is on their computer: the update detects the malware, shows a security alert in the app, and removes it.",
+    "Version 4.39.1 came out over the weekend and is listed in the release notes as an important security update.",
+    "Users should not reinstall 4.38.2 or reuse an old installer."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9fcdb2188011",
@@ -2958,7 +2973,14 @@
    "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "CI/CD workflows with production access should be governed like any other privileged identity.",
+    "To complete its task, a deployment job has to retrieve a secret and use it, so the secret must be available to the job in a usable form while it runs.",
+    "Organizations should require review for any change to deployment workflows or the scripts they call, especially with changes that add new actions, alter what triggers a workflow or expand a job's permissions.",
+    "Organizations should limit which actions can run, review their source code and pin each one to a specific reviewed version using its full commit hash rather than a tag that can be moved."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6be4848a9339",
@@ -3562,11 +3584,12 @@
    "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
    "published": "2026-12-15T14:05:00+00:00",
    "summary": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/sbu_scam_center_crackdown_2026_61958573d9.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "404e8f36cebf",
@@ -3721,7 +3744,14 @@
    "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "In March, it had to pull a buggy Windows 11 non-security preview update (KB5079391) because of 0x80073712 errors during installation and, in May, it fixed installation failures and 0x800f0922 errors when deploying the May 2026 Windows 11 security update ( KB5089549 ).",
+    "This follows widespread user reports that the KB5135566 Windows 11 cumulative update fails to install and displays error code 0x800f081f.",
+    "\"This issue might occur on devices after a Windows update released on or after October 28, 2026 (such as KB5127936) has been installed.\"",
+    "Last week, it also fixed a known issue that breaks printing after installing the November 2026 Windows security updates and, on Friday, it released emergency out-of-band updates to resolve a known issue causing Bluetooth hands-free calling problems after installing this month's KB5135566 security update."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8a136bc71d88",
@@ -3778,7 +3808,14 @@
    "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "In October, Microsoft also announced that devices running Windows 11 24H2 Home and Pro editions have stopped receiving updates and advised users to upgrade to Windows 11 26H2 by installing the Windows 11 2026 Update.",
+    "Before Windows Server 2016 reaches end of support, Microsoft advised IT administrators to switch to Windows Server 2025 , which rolled out to Windows Insiders in January 2024 and reached general availability in November 2024 .",
+    "On Friday, it also reminded users that they can enroll in the Extended Security Updates (ESU) program after Windows 10 Enterprise LTSC 2021 (a stripped-down Windows 10 edition for mission-critical devices) reaches its end of mainstream support in January, until they can upgrade to Windows 11 Enterprise LTSC 2024 .",
+    "\"On January 13, 2027, all editions of Windows Server 2016 will reach the end of extended support,\" Microsoft said in a Friday message center update."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "d188e5713eff",
@@ -4048,7 +4085,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
    "published": "2026-12-15T15:01:11+00:00",
    "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/posts/2026/12/14/Keys-can",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [
@@ -4057,7 +4094,8 @@
     "Repos created after July 15, 2026 include the owner and repo IDs in the subject line, so you should check which format each trust expects.",
     "Your investigation window should start on December 5, the day HashiCorp identified malicious activity involving its CI systems."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ee9febba20f1",
@@ -4137,7 +4175,14 @@
    "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "Deloitte has nearly 500,000 employees and provides audit, consulting, tax and advisory services to more than 9,000 US companies and almost 90% of the Fortune 500.",
+    "\"Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts.",
+    "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6183de788c54",
@@ -4162,24 +4207,23 @@
    "instructions_checked": true
   },
   {
-   "id": "d39a5d4bbfae",
+   "id": "f595eb2636fc",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "published": "2026-12-12T17:50:56+00:00",
-   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "published": "2026-12-19T15:26:32+00:00",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
    "cves": [],
-   "first_seen": "2026-12-13T06:58:08.462393+00:00",
+   "first_seen": "2026-12-19T19:44:52.428256+00:00",
    "image_checked": true,
    "instructions": [
-    "Players who experience harassment, threats, or exposure of their real-world identities as a result of the breach are advised to contact the game's customer support team.",
-    "Although Fenris says passwords were not exposed, the company is urging players to enable two-factor authentication on their gaming and email accounts, change passwords reused across other services, and be wary of phishing attempts that use their in-game character names to appear legitimate.",
-    "BleepingComputer contacted Fenris Creations with questions about the breach and will update this article if we receive a response.",
-    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+    "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
+    "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -5744,7 +5788,9 @@
    "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "166f2de1005a",
@@ -6232,7 +6278,9 @@
    "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "2328275b7d04",
@@ -6424,7 +6472,9 @@
    "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "5f79b1219512",
@@ -6546,13 +6596,14 @@
    "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
    "published": "2026-12-15T13:24:51+00:00",
    "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [
     "Meanwhile, the country’s National Emergency Management Agency, which normally advises New Zealanders on how to prepare for natural disasters, issued guidance Monday about readiness for a wide-ranging technology disruption."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "022f09b65baf",
@@ -6583,7 +6634,9 @@
    "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7a0e6cce6bf1",
@@ -6786,7 +6839,9 @@
    "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "c66761e38d57",
@@ -6997,7 +7052,11 @@
    "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "Evermore also said that the Social Security Administration’s action could underscore the scale of the cyberattacks. “If the SSA thinks that they’re somehow going to get contaminated by touching these systems, the hack must have been pretty enormous,” she said."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8dd5a2defac9",
@@ -7106,7 +7165,13 @@
    "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "A patch report will flag nearly every Windows server, but only internet-facing IIS servers running ASP.NET can be reached by an outside attacker.",
+    "Block the exploit at the edge until those servers are patched and restarted.",
+    "Then check them for signs of compromise, because a patch doesn’t remove an attacker who’s already in,” Noy said."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "4181c01c2849",
