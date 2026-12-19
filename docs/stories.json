@@ -1,16 +1,6 @@
 {
  "stories": [
   {
-   "id": "018756289380",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 11:53 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News, Microsoft Security Blog",
-   "url": "story/018756289380.html"
-  },
-  {
    "id": "bded8154ecec",
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and…",
@@ -19,6 +9,16 @@
    "date": "16 Dec 2026, 15:28 UTC",
    "sources": "BleepingComputer, SecurityWeek, The Hacker News, CISA Cybersecurity Advisories",
    "url": "story/bded8154ecec.html"
+  },
+  {
+   "id": "018756289380",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 11:53 UTC",
+   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News, Microsoft Security Blog",
+   "url": "story/018756289380.html"
   },
   {
    "id": "399e2435fe2b",
@@ -161,16 +161,6 @@
    "url": "story/ad4e33f9e9d7.html"
   },
   {
-   "id": "166f2de1005a",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft…",
-   "priority": "High",
-   "category": "AI Risk Lab",
-   "date": "17 Dec 2026, 21:30 UTC",
-   "sources": "Dark Reading",
-   "url": "story/166f2de1005a.html"
-  },
-  {
    "id": "f5301bb035a0",
    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
@@ -211,6 +201,16 @@
    "url": "story/4c319c4a75e3.html"
   },
   {
+   "id": "166f2de1005a",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft…",
+   "priority": "High",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 21:30 UTC",
+   "sources": "Dark Reading",
+   "url": "story/166f2de1005a.html"
+  },
+  {
    "id": "25817a02b56c",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
@@ -229,6 +229,26 @@
    "date": "16 Dec 2026, 10:32 UTC",
    "sources": "The Record",
    "url": "story/3749dfefdf53.html"
+  },
+  {
+   "id": "7174ad189a40",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 21:36 UTC",
+   "sources": "Dark Reading",
+   "url": "story/7174ad189a40.html"
+  },
+  {
+   "id": "d827bca03572",
+   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/d827bca03572.html"
   },
   {
    "id": "3ae866dfddc0",
@@ -279,6 +299,16 @@
    "date": "14 Dec 2026, 22:32 UTC",
    "sources": "Dark Reading",
    "url": "story/01529c923133.html"
+  },
+  {
+   "id": "f2bf7c7ca86f",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 22:41 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/f2bf7c7ca86f.html"
   },
   {
    "id": "301d059be026",
@@ -369,16 +399,6 @@
    "date": "18 Dec 2026, 00:30 UTC",
    "sources": "Born's IT and Windows Blog",
    "url": "story/e58c4b1bbb10.html"
-  },
-  {
-   "id": "45b9ec9960f0",
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 22:35 UTC",
-   "sources": "Dark Reading",
-   "url": "story/45b9ec9960f0.html"
   },
   {
    "id": "03ae1b5cd947",
@@ -531,6 +551,16 @@
    "url": "story/42c9ac6e168d.html"
   },
   {
+   "id": "96d4e41f6a10",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 21:11 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/96d4e41f6a10.html"
+  },
+  {
    "id": "715f3b40e6ac",
    "title": "Accelerating the transition to stronger cryptography",
    "summary": "We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk. Cryptography underpins…",
@@ -569,6 +599,16 @@
    "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
    "url": "story/8a086d7abc34.html"
+  },
+  {
+   "id": "45b9ec9960f0",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 22:35 UTC",
+   "sources": "Dark Reading",
+   "url": "story/45b9ec9960f0.html"
   },
   {
    "id": "abc6c2fe5d52",
@@ -721,26 +761,6 @@
    "url": "story/f00fb69afdc0.html"
   },
   {
-   "id": "fe64bcefc279",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 22:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/fe64bcefc279.html"
-  },
-  {
-   "id": "0e570f4b2e8a",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 21:37 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/0e570f4b2e8a.html"
-  },
-  {
    "id": "d48dfdfb3e97",
    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute…",
@@ -759,26 +779,6 @@
    "date": "16 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/d6688a6a8e80.html"
-  },
-  {
-   "id": "1a8c90dac72f",
-   "title": "Chromium CVE-2026-126882: Information leak",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/1a8c90dac72f.html"
-  },
-  {
-   "id": "ff860fd60c75",
-   "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "15 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/ff860fd60c75.html"
   },
   {
    "id": "62d3a9ee5217",
@@ -849,6 +849,16 @@
    "date": "12 Dec 2026, 10:10 UTC",
    "sources": "The Hacker News",
    "url": "story/a998381d83f7.html"
+  },
+  {
+   "id": "488f7b79062c",
+   "title": "Friday Squid Blogging: Two Hours of Squid",
+   "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 22:03 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/488f7b79062c.html"
   },
   {
    "id": "89e6da27de6d",
@@ -1011,46 +1021,6 @@
    "url": "story/2621a255233d.html"
   },
   {
-   "id": "bfad511bbafd",
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 00:00 UTC",
-   "sources": "The Record",
-   "url": "story/bfad511bbafd.html"
-  },
-  {
-   "id": "85e5cc2b88fd",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 22:55 UTC",
-   "sources": "Dark Reading",
-   "url": "story/85e5cc2b88fd.html"
-  },
-  {
-   "id": "3818f5121552",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 22:55 UTC",
-   "sources": "Dark Reading",
-   "url": "story/3818f5121552.html"
-  },
-  {
-   "id": "0c6ccb3ec762",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 21:07 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/0c6ccb3ec762.html"
-  },
-  {
    "id": "d5942b39bff0",
    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune…",
@@ -1201,14 +1171,24 @@
    "url": "story/cbc26c00e41a.html"
   },
   {
-   "id": "0254b078945f",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business…",
+   "id": "fe64bcefc279",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "16 Dec 2026, 22:23 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0254b078945f.html"
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 22:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/fe64bcefc279.html"
+  },
+  {
+   "id": "0e570f4b2e8a",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "16 Dec 2026, 21:37 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/0e570f4b2e8a.html"
   },
   {
    "id": "ab60c85c03ff",
@@ -1641,24 +1621,44 @@
    "url": "story/d304b035c868.html"
   },
   {
-   "id": "e9ebbfc5f7fe",
-   "title": "Windows: Microsoft bestätigt Windows Hello-Probleme nach Dez. 2026-Update KB5135566",
-   "summary": "Kleiner Nachtrag zum Dezember 2026-Patchday bei Microsoft. Es gab hier im Blog Hinweise, dass im Anschluss an die Update-Installation Windows Hello for Business (WHfB)…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "11 Dec 2026, 23:01 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/e9ebbfc5f7fe.html"
-  },
-  {
-   "id": "7576f24162a6",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
+   "id": "bfad511bbafd",
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "11 Dec 2026, 21:13 UTC",
+   "date": "18 Dec 2026, 00:00 UTC",
+   "sources": "The Record",
+   "url": "story/bfad511bbafd.html"
+  },
+  {
+   "id": "85e5cc2b88fd",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "17 Dec 2026, 22:55 UTC",
    "sources": "Dark Reading",
-   "url": "story/7576f24162a6.html"
+   "url": "story/85e5cc2b88fd.html"
+  },
+  {
+   "id": "3818f5121552",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "17 Dec 2026, 22:55 UTC",
+   "sources": "Dark Reading",
+   "url": "story/3818f5121552.html"
+  },
+  {
+   "id": "0c6ccb3ec762",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 21:07 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/0c6ccb3ec762.html"
   },
   {
    "id": "06bbc34dee48",
@@ -1801,14 +1801,14 @@
    "url": "story/e46542bc369e.html"
   },
   {
-   "id": "ee8af0999003",
-   "title": "Kritische PHP 8.x-Sicherheits-Updates veröffentlicht (17.12.2026)",
-   "summary": "Die PHP-Maintainer haben zum 16. Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17. Dezember 2026, für PHP angekündigt…",
+   "id": "0254b078945f",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 22:47 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/ee8af0999003.html"
+   "category": "AI Risk Lab",
+   "date": "16 Dec 2026, 22:23 UTC",
+   "sources": "Dark Reading",
+   "url": "story/0254b078945f.html"
   },
   {
    "id": "404e8f36cebf",
@@ -1879,6 +1879,16 @@
    "date": "16 Dec 2026, 09:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/a8fd15d0d409.html"
+  },
+  {
+   "id": "2521ae12e0fd",
+   "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
+   "summary": "Information published.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 05:35 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/2521ae12e0fd.html"
   },
   {
    "id": "44d51d4265d8",
@@ -2209,6 +2219,16 @@
    "date": "12 Dec 2026, 10:06 UTC",
    "sources": "SecurityWeek",
    "url": "story/0bfc6bbd4394.html"
+  },
+  {
+   "id": "ee8af0999003",
+   "title": "Kritische PHP 8.x-Sicherheits-Updates veröffentlicht (17.12.2026)",
+   "summary": "Die PHP-Maintainer haben zum 16. Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17. Dezember 2026, für PHP angekündigt…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 22:47 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/ee8af0999003.html"
   },
   {
    "id": "15568c30b142",
@@ -2669,26 +2689,6 @@
    "date": "12 Dec 2026, 11:48 UTC",
    "sources": "The Hacker News",
    "url": "story/eb9f99f2e292.html"
-  },
-  {
-   "id": "04627befd7b6",
-   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-   "summary": "Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "11 Dec 2026, 22:06 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/04627befd7b6.html"
-  },
-  {
-   "id": "170d055c0731",
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "11 Dec 2026, 21:22 UTC",
-   "sources": "The Record",
-   "url": "story/170d055c0731.html"
   }
  ]
 }

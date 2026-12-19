@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "d777bc779d55",
+   "title": "SharePoint: Target news notifications to a specific audience",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
+   "summary": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to…",
+   "published": "2026-12-18T23:15:16+00:00",
+   "products": [
+    "SharePoint"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "81a9b11d3b9c",
+   "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+   "summary": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users…",
+   "published": "2026-12-18T23:15:16+00:00",
+   "products": [
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "7b23a1f356a7",
+   "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
+   "summary": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching the app has no…",
+   "published": "2026-12-18T23:15:16+00:00",
+   "products": [
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "f4256ee33c8c",
+   "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573622",
+   "summary": "The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so ISVs can reach a wider market. Some features move to the…",
+   "published": "2026-12-18T23:07:57+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "e6798f58d604",
    "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
@@ -73,56 +121,6 @@
    "feature_id": null
   },
   {
-   "id": "56bd17b6142a",
-   "title": "SharePoint: Prompt Gallery in Copilot",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
-   "summary": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users can open the Prompt Gallery from the Copilot button in the…",
-   "published": "2026-12-16T00:15:09+00:00",
-   "products": [
-    "SharePoint",
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "10ae77f74b63",
-   "title": "Dynamics 365 Contact Center: Human assist",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576304",
-   "summary": "Empower contact center representatives with AI-powered assistance during customer conversations. Human assist analyzes the ongoing interaction and uses your configured knowledge, instructions, and tools to provide contextual suggested responses, resolution guidance, and recommended actions directly within the…",
-   "published": "2026-12-16T00:12:24+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "fa97dec10719",
-   "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
-   "summary": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026",
-   "published": "2026-12-16T00:11:17+00:00",
-   "products": [
-    "Teams",
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "e85d89fd0713",
-   "title": "Power Automate: Built-in Power Automate credential vault",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579908",
-   "summary": "Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an external credential store, while organizations can continue…",
-   "published": "2026-12-16T00:11:06+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "3e694bf5aaa7",
    "title": "Work IQ: Enterprise profiles in Work IQ",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
@@ -159,25 +157,13 @@
    "feature_id": null
   },
   {
-   "id": "e2bddeda0612",
-   "title": "Microsoft Teams: Focus on the conversation while Facilitator in Teams mobile takes the notes, now with speaker attribution",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579864",
-   "summary": "Use Facilitator in Teams mobile to turn in-person conversations into useful notes and follow-ups with speaker attribution. Start note-taking from your phone and let Facilitator capture and transcribe the ad hoc discussion, with speaker attribution helping distinguish who said what. Facilitator uses the conversation to…",
-   "published": "2026-11-19T00:35:27+00:00",
+   "id": "37e6fbf40297",
+   "title": "Microsoft Teams: Tenant policy controls who can record and transcribe",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579860",
+   "summary": "Teams administrators can use meeting policies to control who can start recording and transcription, helping organizations apply consistent meeting settings. Administrators can restrict these permissions to organizers and co-organizers or extend them to presenters. They can also determine whether meeting organizers can…",
+   "published": "2026-11-11T00:56:01+00:00",
    "products": [
     "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "00f9a8f7ce8d",
-   "title": "Microsoft Copilot (Microsoft 365): Copilot Code",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571887",
-   "summary": "Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ. Projects can be published as managed apps on Copilot Managed Runtime with IT in…",
-   "published": "2026-11-17T18:36:41+00:00",
-   "products": [
-    "Copilot"
    ],
    "stage": null,
    "feature_id": null
@@ -208,18 +194,6 @@
    "feature_id": null
   },
   {
-   "id": "a0a83fce90a4",
-   "title": "Microsoft Viva: Glint - Teams notification customization",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577175",
-   "summary": "Viva Glint admins can now customize the Microsoft Teams notifications sent for surveys. Admins can edit the title, message, and button label in each survey language and see their changes in a live preview. Teams and email messages stay consistent and match your organization's voice, which helps more employees see the…",
-   "published": "2026-10-21T23:02:10+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "5deb2c393d7b",
    "title": "Microsoft Teams: Expanded Markdown support in Microsoft Teams",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576199",
@@ -244,6 +218,18 @@
    "feature_id": null
   },
   {
+   "id": "d1d5302d4f0a",
+   "title": "PowerApps: Building modern apps - Modernize model-driven apps with the header and navigation refresh feature",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576781",
+   "summary": "The header and navigation refresh feature delivers a modern, intuitive, and efficient model app experience across the app shell, form pages, and view pages. This update improves visual clarity, reduces vertical space usage, and aligns with modern Microsoft 365 design patterns. As the feature transitions to general…",
+   "published": "2026-10-16T19:08:59+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "5bf8218ff622",
    "title": "Microsoft Teams: Event Chat now available for Events optimized for a large audience in GCC, GCC High and DoD",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573625",
@@ -256,10 +242,10 @@
    "feature_id": null
   },
   {
-   "id": "f4d4b46d4434",
-   "title": "Microsoft Copilot (Microsoft 365): Use Dataverse Business Skills in Sales Agent",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571394",
-   "summary": "Business Skills are natural language instructions authored and stored in Microsoft Dataverse that teach Sales Agent how work gets done within a specific organization. Business Skills enable organizations to create natural language instructions for Sales Agent to follow, which represent their business processes…",
+   "id": "9890fe2a0f20",
+   "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
+   "summary": "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins. GA date: December…",
    "published": "2026-10-02T22:01:21+00:00",
    "products": [
     "Copilot"
@@ -275,6 +261,19 @@
    "published": "2026-08-17T22:52:47+00:00",
    "products": [
     "Outlook"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "9e6b60601e0f",
+   "title": "SharePoint: HTML pages",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
+   "summary": "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages. GA date…",
+   "published": "2026-08-11T22:53:53+00:00",
+   "products": [
+    "SharePoint",
+    "Copilot"
    ],
    "stage": null,
    "feature_id": null
@@ -317,18 +316,6 @@
    "feature_id": null
   },
   {
-   "id": "2f663ea7b1e9",
-   "title": "Microsoft Purview: Data Loss Prevention - Rule-based tagging and auto-resolution of alerts based on business needs of the customer.",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=568371",
-   "summary": "Alert auto-resolution & tagging rules let you tell DLP, in advance, how to handle predictable alerts. You define a rule once, and from then on DLP applies it automatically to every new alert: ● Resolve alerts you don't need to see - e.g., Low-severity alerts for mail sent only to your trusted partner domains, so they…",
-   "published": "2026-07-28T22:43:45+00:00",
-   "products": [
-    "Purview"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "2774dfe1fb42",
    "title": "Thumbnail view for PDFs is available in OneDrive and SharePoint on the web",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566696",
@@ -355,13 +342,13 @@
    "feature_id": null
   },
   {
-   "id": "6798cb7ccb0f",
-   "title": "SharePoint: Governance Hub for Site Owners",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=560541",
-   "summary": "Site owners have a critical role to play in ensuring accuracy of site information, including the site's necessity, its owners, members, permissions, and sharing settings. We’re introducing the Governance Hub in Private Preview, a centralized view where site owners can see all pending site governance reviews…",
-   "published": "2026-04-21T23:00:01+00:00",
+   "id": "7d19f0a78c15",
+   "title": "Microsoft Edge: Allow M365 authentication popups in work profiles",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=561035",
+   "summary": "When users are signed in with a work account, some Microsoft 365 sites (for example, microsoft.com, cloud.microsoft, and microsoft365.com) may open authentication pop-up windows to Microsoft sign-in endpoints such as login.microsoftonline.com, login.live.com, or login.microsoft.com. These pop-ups are required to…",
+   "published": "2026-05-12T23:00:33+00:00",
    "products": [
-    "SharePoint"
+    "Microsoft 365"
    ],
    "stage": null,
    "feature_id": null
@@ -425,6 +412,18 @@
    "published": "2026-01-17T01:15:10+00:00",
    "products": [
     "Purview"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "f98eae4bc5e4",
+   "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
+   "summary": "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered…",
+   "published": "2025-10-27T23:15:26+00:00",
+   "products": [
+    "Copilot"
    ],
    "stage": null,
    "feature_id": null
