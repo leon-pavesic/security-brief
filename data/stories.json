@@ -796,7 +796,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "37642d7eb0ce",
@@ -814,7 +815,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "631e7ce97d7c",
@@ -832,7 +834,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "253fac5f3ab1",
@@ -1556,7 +1559,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9b663915532f",
@@ -1574,7 +1578,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ca55b690dd03",
@@ -1592,7 +1597,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "88fe52d05a71",
@@ -1610,7 +1616,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "6d1d83fb8a65",
@@ -1628,7 +1635,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "df4fcf2d9b94",
@@ -1646,7 +1654,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "3be2ceb72688",
@@ -1664,7 +1673,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bad285bbc1f2",
@@ -1682,7 +1692,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "fc8ea88924b6",
@@ -1700,7 +1711,8 @@
    ],
    "first_seen": "2026-12-19T00:22:38.610066+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "c3ab90fb3a92",
@@ -2126,6 +2138,26 @@
    "instructions_checked": true
   },
   {
+   "id": "2bccd7938749",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "published": "2026-12-19T06:57:04+00:00",
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+   "cves": [],
+   "first_seen": "2026-12-19T11:01:19.581903+00:00",
+   "instructions": [
+    "\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said .",
+    "Users who have downloaded one of the aforementioned apps are advised to uninstall them with immediate effect, sign out of other sessions from a trusted device, and change their account passwords.",
+    "\"Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time.\""
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "5276f906dc4f",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2155,7 +2187,7 @@
    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "published": "2026-12-18T05:18:19+00:00",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS…",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
    "cves": [
     "CVE-2026-149556"
@@ -2230,6 +2262,27 @@
     "\"Google violated the FTC Act by failing to disclose that Gemini had not been tailored for children and their developmental needs and by requiring children using Google Search to interact with a Gemini-powered chatbot that parents and schools cannot disable.\"",
     "\"But the choice to enable these features will belong to schools, with controls to choose the right Search experience for student groups they’ve defined, such as grade level.\"",
     "Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash ."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a325a7c33da2",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "published": "2026-12-19T07:23:54+00:00",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+   "cves": [],
+   "first_seen": "2026-12-19T11:01:19.581903+00:00",
+   "instructions": [
+    "Installing the package is not enough on its own: the host must be rebooted into the new kernel.",
+    "A memory-error detector called KASAN then recorded the kernel reading freed memory in its IPv4 options code, the same use-after-free the October patch fixes.",
+    "Ubuntu: 5.15.0-203.213 for 22.04 LTS, 6.8.0-149.149 for 24.04 LTS, and 7.0.0-43.43 for 26.04 LTS, per the distribution's package status page and update notice .",
+    "Red Hat Enterprise Linux: match the installed release to its kernel update through Red Hat's security bulletin ."
    ],
    "instructions_checked": true
   },
@@ -2377,6 +2430,27 @@
    "instructions_checked": true
   },
   {
+   "id": "fb7a1aeafc60",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "published": "2026-12-19T06:49:06+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+   "cves": [],
+   "first_seen": "2026-12-19T11:01:19.581903+00:00",
+   "instructions": [
+    "Customers who are running version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix.",
+    "Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the fixes on January 1, 2027, pursuant to Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk.",
+    "As previously reported by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that \"CVE-2026-152070 and CVE-2026-152079 are exploited in the wild.\"",
+    "\"Before you install this update, update Acronis Cyber Cloud and the protection agent to version C26.11,\" Acronis said ."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "2621a255233d",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2394,27 +2468,6 @@
     "CVE-2026-152079 ( advisory entry ) is an operating system command injection flaw, a class of bug in which text an attacker controls ends up inside a command the server runs.",
     "\"Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in the wild,\" the Canadian Centre for Cyber Security said in its security alert , which encourages users to apply the updates.",
     "Nothing in the advisories or catalog records ties the four flaws to one attacker or one campaign."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "9fa454409913",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "published": "2026-12-12T10:53:27+00:00",
-   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "instructions": [
-    "Yesterday's update to its security bulletin is the first to report that customers were affected.",
-    "They advise making a list of the credentials stored in workspace variables and variable sets, looking for secrets in Terraform state, and noting which user, team, organization, and agent tokens are in use.",
-    "Before yesterday's update, the Aikido researchers published readiness steps for HCP Terraform customers.",
-    "The steps are preparation: they let a customer rotate credentials quickly if the company confirms that customer secrets were taken."
    ],
    "instructions_checked": true
   },
@@ -2508,26 +2561,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d304b035c868",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "published": "2026-12-12T09:44:28+00:00",
-   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "instructions": [
-    "The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse.",
-    "Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine.",
-    "The rest of the report's hardening advice consists of Defender product settings and a firewall rule to block or restrict outbound RDP connections to public networks."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "42c9ac6e168d",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2543,27 +2576,6 @@
    "instructions": [
     "\"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should apply the available mitigations to reduce exposure to exploitation without delay and/or take appropriate actions to reduce risk to their deployments,\" Mitel said in an advisory.",
     "Mitel also said it's currently developing security updates to address the issues, urging customers to apply the mitigations until they are available."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a998381d83f7",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "published": "2026-12-12T10:10:06+00:00",
-   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "instructions": [
-    "\"Key generation alone is not completed rotation,\" the guidance says: every node must use the new keys, and users may need to sign in again.",
-    "If you cannot install the updates yet, restrict access to the servers, apply the Azure WAF rules published by the company, and, for NemesIIS, turn off legacy path handling in .NET Framework 4.x applications.",
-    "The company's advice is to apply those temporary controls while planning an upgrade.",
-    "The provider advises taking the sites offline or removing them from the internet."
    ],
    "instructions_checked": true
   },
@@ -5057,7 +5069,14 @@
     "CVE-2026-101194",
     "CVE-2026-101199"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+    "It is advised to follow recommended security practices in order to run the devices in a protected IT environment.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-706153 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9dae1759e84f",
@@ -5077,7 +5096,14 @@
     "CVE-2026-6306",
     "CVE-2026-6361"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens has released a new version for COMOS and recommends to update to the latest version.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-442511 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "993bf72a4871",
@@ -5097,7 +5123,14 @@
     "CVE-2026-33860",
     "CVE-2026-33861"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-143746 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6094a408a0c1",
@@ -5113,7 +5146,14 @@
    "cves": [
     "CVE-2026-114938"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-489635 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory.",
+    "As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "fcfc1b4ea8da",
@@ -5130,7 +5170,14 @@
     "CVE-2026-101197",
     "CVE-2026-101198"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens recommends mitigations for products where fixes are not or not yet available.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-778413 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "193061f2018e",
@@ -5146,7 +5193,14 @@
    "cves": [
     "CVE-2026-98432"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-427637 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "ef54b160f733",
@@ -5162,7 +5216,14 @@
    "cves": [
     "CVE-2026-121879"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.",
+    "Siemens strongly recommends applying the provided security updates using the corresponding tooling and documented procedures made available with the product.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-924499 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "04a7cf3ac94c",
@@ -5180,7 +5241,14 @@
     "CVE-2026-135681",
     "CVE-2026-136204"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Siemens has released new versions for several affected products and recommends to update to the latest versions.",
+    "Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+    "Mitigation Deactivate the Web Server: If the integrated web server is not required for operation, deactivate it in the hardware configuration via TIA Portal.",
+    "Mitigation If you are not using the previous web pages or user-defined pages via AWP, enable the option \"Permit data access only via Web API\"."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8dcf99356458",
@@ -5197,7 +5265,13 @@
     "CVE-2026-64978",
     "CVE-2026-64979"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Siemens has released new versions for several affected products and recommends to update to the latest versions.",
+    "Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+    "Mitigation Do not deploy the webserver of affected products behind a reverse proxy"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "409c5507b523",
@@ -5214,7 +5288,14 @@
     "CVE-2026-136161",
     "CVE-2026-136162"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+    "Siemens has released new firmware versions for affected products and recommends updating to the latest versions.",
+    "Mitigation Do not enable the insecure PUT/GET server in the product",
+    "Mitigation Ensure that only trusted devices can communicate with the product's PUT/GET server via the product's TCP port 102"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "c36d7b0e99ef",
@@ -5231,7 +5312,14 @@
     "CVE-2026-121004",
     "CVE-2026-121005"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-471625 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "66f9073e55af",
@@ -5251,7 +5339,14 @@
     "CVE-2026-81575",
     "CVE-2026-81576"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-909171 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory.",
+    "Siemens has released new versions for several of the affected products and recommends updating to the latest versions."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9805d51c4e0e",
@@ -5267,7 +5362,14 @@
    "cves": [
     "CVE-2026-137897"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "Siemens has released a new version for debsbom and recommends to update to the latest version.",
+    "This ICSA is a verbatim republication of Siemens ProductCERT SSA-008010 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
+    "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "58e0f1a22027",
@@ -5520,7 +5622,14 @@
    "cves": [
     "CVE-2026-146700"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies .",
+    "CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.",
+    "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
+    "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "b361d2655869",
@@ -6196,23 +6305,6 @@
    "image_checked": true
   },
   {
-   "id": "0bfc6bbd4394",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-   "published": "2026-12-12T10:06:50+00:00",
-   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "986159cb2074",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6224,7 +6316,9 @@
    "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "5e88928fac88",
@@ -6937,7 +7031,13 @@
    "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "SecurityWeek has reached out to Kryptos Logic for comment and will update this article if the company responds.",
+    "UPDATE: Kryptos Logic has provided the following statement to SecurityWeek : Kryptos Logic complies with laws and regulations in the jurisdictions where we operate and does not condone unlawful surveillance or targeting.",
+    "We continue to enforce extra vigilant efforts, including through our KYC efforts consistent with industry best practices and legal guidance, to ensure business is not conducted with restricted entities operating as themselves or proxies."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "fa5dc94dd95b",
@@ -6970,7 +7070,9 @@
    "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "d2237014d21e",
