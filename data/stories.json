@@ -853,7 +853,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "d99da650afdb",
@@ -871,7 +872,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "594ba07396d2",
@@ -889,7 +891,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9d9dddb74378",
@@ -907,7 +910,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "1bc15fee3992",
@@ -925,7 +929,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "c4ac91b143d7",
@@ -943,7 +948,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "0e690706ff35",
@@ -961,7 +967,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b2df2642589f",
@@ -979,7 +986,8 @@
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "69331b57a2fa",
@@ -1726,7 +1734,12 @@
    "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "November 2026 - Add an \"UNINSTALL_EXTENSION\" command that causes the add-on to clear its storage and remove itself from the host without a confirmation dialog.",
+    "According to a blog post published by the bank, the attacks involve the criminals approaching targets via email, SMS, WhatsApp, or a phone call to get them to install malware or a browser extension by pretending to be support personnel."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "1cd8a463c6b1",
@@ -2027,7 +2040,14 @@
    "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Developer endpoints, CI/CD pipelines, and application runtimes should retrieve credentials from governed stores when needed.",
+    "Credentials exposed on these surfaces should be treated as potentially compromised.",
+    "Preventive controls should keep credentials within governed stores, allowing working surfaces to access secrets as needed.",
+    "Centrally governed secrets managers should remain the preferred storage location for enterprise credentials."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "3ae866dfddc0",
@@ -2508,27 +2528,6 @@
    "instructions_checked": true
   },
   {
-   "id": "eb9f99f2e292",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "published": "2026-12-12T11:48:35+00:00",
-   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "instructions": [
-    "The recommended destination is a new recovery phrase generated on the device running version 2.6.0.",
-    "Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected.",
-    "They should move Taproot funds now to a Native SegWit (bc1q) account, with a fee high enough to confirm quickly, and not use Taproot on the old account again.",
-    "Holders of Ordinals, inscriptions, or Runes should first move those to a new recovery phrase with a wallet that supports Ordinals, and then move the remaining bitcoin."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "e79eb756a4d3",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2673,7 +2672,11 @@
    "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "Users who have downloaded the affected MCP server are advised to revert to a safe version, block known network indicators, and rotate every possible secret the machine could reach from a clean device."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "a82e564db209",
@@ -2766,7 +2769,9 @@
    "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "97523fa24044",
@@ -2782,7 +2787,9 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "7ad7d1ad5b67",
@@ -3468,7 +3475,9 @@
    "summary": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "06bbc34dee48",
@@ -3588,7 +3597,11 @@
    "summary": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company. Read more in my article on the Hot for Security blog.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "Another Kimi K3 bot spun the same Tetris block 4,003 times without ever letting it fall."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "301d059be026",
@@ -3687,7 +3700,14 @@
    "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Last month, it pushed another set of emergency hotpatches to fix Windows Server 2025 crashes triggered by the November 2026 security hotpatch update (KB5131077) one week after confirming that the same update was behind installation and launch issues affecting Office and third-party applications.",
+    "\"After installing the December 2026 Windows hotpatch update, a limited number of enterprise devices failed to start and displayed error 0xC0000428.",
+    "This issue occurs when a device restarts and Windows can't verify the signatures of certain hotpatched drivers that load during startup,\" Microsoft said in a Monday message center update .",
+    "Not a word from Microsoft or Dell that make the issue clear, though I can hope this patch actually does something."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "b498d000705f",
@@ -3715,7 +3735,14 @@
    "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "If your device has installed a Hotpatch update, you must uninstall it and install the corresponding standard Windows cumulative update for the KIR to apply,\" Microsoft added.",
+    "While it's still investigating the reports, Microsoft has provided a temporary workaround which requires enabling TPM 2.0 on affected devices.",
+    "\"You will also need to restart your device(s) to apply the Group Policy setting.",
+    "On Monday, Microsoft also confirmed it is investigating December 2026 security update failures caused by Windows updates released since October, following widespread user reports that the KB5135566 Windows 11 cumulative update fails to install with error 0x800f081f."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "d38ef773975d",
@@ -3811,25 +3838,6 @@
     "Users should also check for malicious persistence in Windows Startup and Group Policy locations, and review network logs to determine whether data was exfiltrated.",
     "Organizations are advised to rotate potentially exposed passwords, SSH keys, cloud credentials, and remote-access secrets, revoke active sessions and refresh tokens, rebuild confirmed compromised systems, and investigate subsequent account activity for signs of abuse.",
     "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "eb2a7f886e20",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "published": "2026-12-12T15:16:54+00:00",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
    ],
    "instructions_checked": true
   },
@@ -4240,6 +4248,27 @@
    "instructions_checked": true
   },
   {
+   "id": "854a0a1dc090",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "published": "2026-12-19T15:26:32+00:00",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+   "cves": [],
+   "first_seen": "2026-12-19T15:49:36.303226+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
+    "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "25c4a64832de",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4253,7 +4282,14 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "If immediate application of the security updates isn't possible, administrators should restrict external access and implement web application firewall (WAF) mitigations to temporarily reduce exposure.",
+    "Administrators are advised to install the December 8 .NET Framework security updates as well as the December 10 emergency IIS updates and reboot affected servers.",
+    "It is also recommended to examine previously exposed servers for signs of compromise and rotate any ASP.NET machine keys.",
+    "According to ESET researchers, NemesIIS Autohunt uses the legitimate Ipdeny service to retrieve country-specific IP address ranges and randomly select a /16 network block to scan on ports 80 and 443 using 512 concurrent threads."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "6ffc6b38cf17",
@@ -4405,6 +4441,28 @@
    "image_checked": true
   },
   {
+   "id": "dd53c142f6d7",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published": "2026-12-19T15:17:34+00:00",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+   "cves": [],
+   "first_seen": "2026-12-19T15:49:36.303226+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The current recommended action is to be cautious about unsolicited communications that may impersonate the firm or its services.",
+    "“Please exercise caution and refrain from accessing any URLs provided, replying, or disclosing personal information,” Konami advised .",
+    "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "fe64bcefc279",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4438,24 +4496,12 @@
    "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
-  },
-  {
-   "id": "45b7d51f5c3c",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "published": "2026-12-12T14:10:19+00:00",
-   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps.",
-   "image": "https://www.bleepstatic.com/content/posts/2026/12/09/mobile-app-attack.jpg",
-   "cves": [],
-   "first_seen": "2026-12-12T17:08:49.463970+00:00",
-   "image_checked": true,
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
    "instructions": [
-    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+    "The cybersecurity company reported its findings to the Microsoft Security Response Center (MSRC) on November 9, and the tech giant deployed a fix on December 6, acknowledging the issue via a security advisory published December 10.",
+    "However, it recommends that organizations sign all outbound emails using DKIM, configure DMARC with a quarantine or reject policy once legitimate mail sources are properly authenticated, and regularly review DMARC aggregate reports for unauthorized sending activity.",
+    "Microsoft explicitly advises against turning off Enhanced Filtering for Connectors in response to the issue.",
+    "Due to active exploitation, Microsoft pushed an out-of-band fix for the SoftSeal vulnerability before this month’s Patch Tuesday."
    ],
    "instructions_checked": true
   },
@@ -4808,7 +4854,12 @@
    "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e34630868a0a",
@@ -6455,7 +6506,14 @@
    "cves": [
     "CVE-2026-140097"
    ],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [
+    "Vite users are advised to apply the available patches as soon as possible and to rotate any long-lived API keys, cloud credentials, and source code held on systems running dev servers that might have been compromised.",
+    "Per Vite’s advisory , the issue impacts the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules and can be exploited via HTTP requests to the dev server.",
+    "Responding to Garrity’s post, other researchers said their honeypots caught exploitation attempts roughly two weeks before the CVE was published, but one week after Vite’s advisory, which includes proof-of-concept (PoC) details.",
+    "A CVE identifier for the vulnerability was published on November 30, and the US cybersecurity agency CISA added CVE-2026-140097 to its Known Exploited Vulnerabilities (KEV) catalog on December 11, urging federal agencies to patch it within three days, in line with BOD 26-04 requirements."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f48f74f09b9e",
@@ -6599,6 +6657,28 @@
    "instructions_checked": true
   },
   {
+   "id": "bfbb9f36e580",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "published": "2026-12-19T12:58:06+00:00",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-19T15:49:36.303226+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Users running version 1.9.4 of the plugin are advised to downgrade to version 1.9.3 until a patch is released for them.",
+    "Acronis published an advisory on December 15 and updated it on December 17 to warn that the two flaws have been exploited in limited, targeted attacks.",
+    "On Friday, the US cybersecurity agency CISA added both flaws to its Known Exploited Vulnerabilities ( KEV ) catalog, instructing federal civilian agencies to patch them by January 1, 2027.",
+    "The update patches three other high-severity bugs and one medium-severity weakness."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "55f7efff6057",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6627,7 +6707,12 @@
    "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00"
+   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [
+    "The country is small in size and in population, and — more than most countries — must live on its wits to survive. “From a headcount perspective,” he commented, “Israel has more enemies than Israelis.” This simple reality helps explain two national characteristics.",
+    "Defenders must operate continuously while attackers need only succeed once."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "890f0950b343",
@@ -6715,7 +6800,9 @@
    "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "018756289380",
@@ -6860,6 +6947,23 @@
    "instructions_checked": true
   },
   {
+   "id": "c4a250f127c4",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "published": "2026-12-19T12:24:27+00:00",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-19T15:49:36.303226+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "c738d75e21f6",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6945,7 +7049,9 @@
    "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00"
+   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "24a591902784",

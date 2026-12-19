@@ -21,16 +21,6 @@
    "url": "story/8d286c5d2a39.html"
   },
   {
-   "id": "c738d75e21f6",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:04 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
-   "url": "story/c738d75e21f6.html"
-  },
-  {
    "id": "399e2435fe2b",
    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
    "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls…",
@@ -41,14 +31,14 @@
    "url": "story/399e2435fe2b.html"
   },
   {
-   "id": "018756289380",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
+   "id": "c738d75e21f6",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 11:53 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News",
-   "url": "story/018756289380.html"
+   "date": "18 Dec 2026, 11:04 UTC",
+   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
+   "url": "story/c738d75e21f6.html"
   },
   {
    "id": "bd106659f970",
@@ -61,14 +51,14 @@
    "url": "story/bd106659f970.html"
   },
   {
-   "id": "4c83a0ad4a3d",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+   "id": "018756289380",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 14:27 UTC",
-   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
-   "url": "story/4c83a0ad4a3d.html"
+   "date": "17 Dec 2026, 11:53 UTC",
+   "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News",
+   "url": "story/018756289380.html"
   },
   {
    "id": "76687b0fff96",
@@ -91,6 +81,16 @@
    "url": "story/73d77e45cf9b.html"
   },
   {
+   "id": "4c83a0ad4a3d",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 14:27 UTC",
+   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
+   "url": "story/4c83a0ad4a3d.html"
+  },
+  {
    "id": "7c0546592b7a",
    "title": "Schneider Electric Google Brotli Decoder",
    "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the…",
@@ -101,16 +101,6 @@
    "url": "story/7c0546592b7a.html"
   },
   {
-   "id": "52eb28b41ea4",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:41 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/52eb28b41ea4.html"
-  },
-  {
    "id": "31e7110cd77f",
    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
    "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE…",
@@ -119,6 +109,16 @@
    "date": "14 Dec 2026, 13:30 UTC",
    "sources": "SecurityWeek, The Hacker News",
    "url": "story/31e7110cd77f.html"
+  },
+  {
+   "id": "52eb28b41ea4",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 11:41 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/52eb28b41ea4.html"
   },
   {
    "id": "3a41d3cb0e15",
@@ -141,6 +141,16 @@
    "url": "story/e20f692d93d6.html"
   },
   {
+   "id": "bfbb9f36e580",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "19 Dec 2026, 12:58 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/bfbb9f36e580.html"
+  },
+  {
    "id": "92642746f4c0",
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
    "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable”…",
@@ -149,36 +159,6 @@
    "date": "18 Dec 2026, 15:22 UTC",
    "sources": "The Record",
    "url": "story/92642746f4c0.html"
-  },
-  {
-   "id": "f5301bb035a0",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 11:19 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/f5301bb035a0.html"
-  },
-  {
-   "id": "890f0950b343",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 14:36 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/890f0950b343.html"
-  },
-  {
-   "id": "4c319c4a75e3",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 14:31 UTC",
-   "sources": "SecurityWeek, BleepingComputer, The Hacker News",
-   "url": "story/4c319c4a75e3.html"
   },
   {
    "id": "ad4e33f9e9d7",
@@ -199,6 +179,16 @@
    "date": "17 Dec 2026, 21:30 UTC",
    "sources": "Dark Reading",
    "url": "story/166f2de1005a.html"
+  },
+  {
+   "id": "f5301bb035a0",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 11:19 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/f5301bb035a0.html"
   },
   {
    "id": "d8320cc8fcca",
@@ -241,14 +231,24 @@
    "url": "story/cca179ff6171.html"
   },
   {
-   "id": "3ae866dfddc0",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider…",
+   "id": "890f0950b343",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 12:02 UTC",
-   "sources": "The Hacker News",
-   "url": "story/3ae866dfddc0.html"
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 14:36 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/890f0950b343.html"
+  },
+  {
+   "id": "4c319c4a75e3",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 14:31 UTC",
+   "sources": "SecurityWeek, BleepingComputer, The Hacker News",
+   "url": "story/4c319c4a75e3.html"
   },
   {
    "id": "b5592cfd7d13",
@@ -271,16 +271,6 @@
    "url": "story/2c7323d10abe.html"
   },
   {
-   "id": "83d6fe601a08",
-   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-   "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 14:15 UTC",
-   "sources": "The Record",
-   "url": "story/83d6fe601a08.html"
-  },
-  {
    "id": "25817a02b56c",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting…",
@@ -299,6 +289,16 @@
    "date": "14 Dec 2026, 22:32 UTC",
    "sources": "Dark Reading",
    "url": "story/01529c923133.html"
+  },
+  {
+   "id": "dd53c142f6d7",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "19 Dec 2026, 15:17 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/dd53c142f6d7.html"
   },
   {
    "id": "a325a7c33da2",
@@ -331,54 +331,14 @@
    "url": "story/301d059be026.html"
   },
   {
-   "id": "cd999295a3b5",
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 15:21 UTC",
-   "sources": "The Record",
-   "url": "story/cd999295a3b5.html"
-  },
-  {
-   "id": "f05550628616",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "18 Dec 2026, 12:53 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/f05550628616.html"
-  },
-  {
-   "id": "9616900b4a35",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto…",
+   "id": "3ae866dfddc0",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 12:20 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/9616900b4a35.html"
-  },
-  {
-   "id": "12db1dfe5357",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 11:37 UTC",
+   "date": "18 Dec 2026, 12:02 UTC",
    "sources": "The Hacker News",
-   "url": "story/12db1dfe5357.html"
-  },
-  {
-   "id": "da5dc26b98a4",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 11:26 UTC",
-   "sources": "The Record",
-   "url": "story/da5dc26b98a4.html"
+   "url": "story/3ae866dfddc0.html"
   },
   {
    "id": "03ae1b5cd947",
@@ -449,6 +409,16 @@
    "date": "17 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/bd99ae879e5d.html"
+  },
+  {
+   "id": "83d6fe601a08",
+   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+   "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 14:15 UTC",
+   "sources": "The Record",
+   "url": "story/83d6fe601a08.html"
   },
   {
    "id": "f52831b73035",
@@ -551,34 +521,54 @@
    "url": "story/715f3b40e6ac.html"
   },
   {
-   "id": "21ab7510fabb",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda…",
+   "id": "cd999295a3b5",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 15:00 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/21ab7510fabb.html"
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 15:21 UTC",
+   "sources": "The Record",
+   "url": "story/cd999295a3b5.html"
   },
   {
-   "id": "2328275b7d04",
-   "title": "AI Used to Recover Shredded Documents",
-   "summary": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four…",
+   "id": "f05550628616",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 12:01 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/2328275b7d04.html"
+   "category": "Microsoft",
+   "date": "18 Dec 2026, 12:53 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/f05550628616.html"
   },
   {
-   "id": "8a086d7abc34",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an…",
+   "id": "9616900b4a35",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 11:25 UTC",
+   "date": "18 Dec 2026, 12:20 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/9616900b4a35.html"
+  },
+  {
+   "id": "12db1dfe5357",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 11:37 UTC",
    "sources": "The Hacker News",
-   "url": "story/8a086d7abc34.html"
+   "url": "story/12db1dfe5357.html"
+  },
+  {
+   "id": "da5dc26b98a4",
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 11:26 UTC",
+   "sources": "The Record",
+   "url": "story/da5dc26b98a4.html"
   },
   {
    "id": "f23de44869f1",
@@ -659,66 +649,6 @@
    "date": "17 Dec 2026, 16:38 UTC",
    "sources": "BleepingComputer",
    "url": "story/4c405e0a3b38.html"
-  },
-  {
-   "id": "9620e9e43540",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "17 Dec 2026, 15:29 UTC",
-   "sources": "BleepingComputer, The Hacker News",
-   "url": "story/9620e9e43540.html"
-  },
-  {
-   "id": "0a2deefea720",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 15:01 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/0a2deefea720.html"
-  },
-  {
-   "id": "a82e564db209",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 14:55 UTC",
-   "sources": "The Hacker News",
-   "url": "story/a82e564db209.html"
-  },
-  {
-   "id": "6183de788c54",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 13:24 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/6183de788c54.html"
-  },
-  {
-   "id": "4181c01c2849",
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:34 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/4181c01c2849.html"
-  },
-  {
-   "id": "d38ef773975d",
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "17 Dec 2026, 12:21 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/d38ef773975d.html"
   },
   {
    "id": "13cb8a387c28",
@@ -809,6 +739,26 @@
    "date": "14 Dec 2026, 11:03 UTC",
    "sources": "SecurityWeek",
    "url": "story/5ff47bf48594.html"
+  },
+  {
+   "id": "854a0a1dc090",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "19 Dec 2026, 15:26 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/854a0a1dc090.html"
+  },
+  {
+   "id": "c4a250f127c4",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "19 Dec 2026, 12:24 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/c4a250f127c4.html"
   },
   {
    "id": "fb7a1aeafc60",
@@ -911,204 +861,94 @@
    "url": "story/479426669976.html"
   },
   {
-   "id": "6538180a1b23",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "summary": "If your team can't report time to ownership, you need to build that metric.",
+   "id": "21ab7510fabb",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda…",
    "priority": "Standard",
-   "category": "Industry & Research",
+   "category": "AI Risk Lab",
    "date": "18 Dec 2026, 15:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/6538180a1b23.html"
-  },
-  {
-   "id": "f0c924e34cbd",
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 14:20 UTC",
-   "sources": "The Record",
-   "url": "story/f0c924e34cbd.html"
-  },
-  {
-   "id": "24098f0ad556",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 14:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/24098f0ad556.html"
-  },
-  {
-   "id": "6536eaddc32d",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:24 UTC",
    "sources": "BleepingComputer",
-   "url": "story/6536eaddc32d.html"
+   "url": "story/21ab7510fabb.html"
   },
   {
-   "id": "e1dc9bae8138",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:13 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e1dc9bae8138.html"
-  },
-  {
-   "id": "d5942b39bff0",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 14:49 UTC",
-   "sources": "The Hacker News",
-   "url": "story/d5942b39bff0.html"
-  },
-  {
-   "id": "b386514133bf",
-   "title": "Google agrees to $1 billion fine for requiring AI search for children",
-   "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the…",
+   "id": "2328275b7d04",
+   "title": "AI Used to Recover Shredded Documents",
+   "summary": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "17 Dec 2026, 14:30 UTC",
-   "sources": "The Record",
-   "url": "story/b386514133bf.html"
+   "date": "18 Dec 2026, 12:01 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/2328275b7d04.html"
   },
   {
-   "id": "f585c5791cb6",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says…",
+   "id": "8a086d7abc34",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "17 Dec 2026, 14:24 UTC",
+   "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
-   "url": "story/f585c5791cb6.html"
+   "url": "story/8a086d7abc34.html"
   },
   {
-   "id": "09daa46bdf04",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While…",
+   "id": "9620e9e43540",
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 15:29 UTC",
+   "sources": "BleepingComputer, The Hacker News",
+   "url": "story/9620e9e43540.html"
+  },
+  {
+   "id": "0a2deefea720",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 15:01 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/0a2deefea720.html"
+  },
+  {
+   "id": "a82e564db209",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 14:55 UTC",
+   "sources": "The Hacker News",
+   "url": "story/a82e564db209.html"
+  },
+  {
+   "id": "6183de788c54",
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 12:40 UTC",
-   "sources": "The Hacker News",
-   "url": "story/09daa46bdf04.html"
+   "date": "17 Dec 2026, 13:24 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/6183de788c54.html"
   },
   {
-   "id": "58e0f1a22027",
-   "title": "Crebri Technologies ERP",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri…",
+   "id": "4181c01c2849",
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/58e0f1a22027.html"
+   "date": "17 Dec 2026, 12:34 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/4181c01c2849.html"
   },
   {
-   "id": "ea5b4978a794",
-   "title": "DPS Telecom NetGuardian832-G5",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom…",
+   "id": "d38ef773975d",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/ea5b4978a794.html"
-  },
-  {
-   "id": "5947cea23992",
-   "title": "Inductive Automation Ignition",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/5947cea23992.html"
-  },
-  {
-   "id": "0b45e1f95ce7",
-   "title": "LPD-MAX LPD-503",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/0b45e1f95ce7.html"
-  },
-  {
-   "id": "f55ad5cd998f",
-   "title": "Lantronix Inc. EDS5000",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/f55ad5cd998f.html"
-  },
-  {
-   "id": "0f2ed5b9666d",
-   "title": "Netis Systems MW5360",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/0f2ed5b9666d.html"
-  },
-  {
-   "id": "1dee270ca712",
-   "title": "Tenda Technology Co. HG15",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/1dee270ca712.html"
-  },
-  {
-   "id": "bb877131d17d",
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/bb877131d17d.html"
-  },
-  {
-   "id": "2953cf3dbc33",
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/2953cf3dbc33.html"
-  },
-  {
-   "id": "b361d2655869",
-   "title": "OFFIS DCMTK",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/b361d2655869.html"
-  },
-  {
-   "id": "cbc26c00e41a",
-   "title": "Oxford Instruments Imaris Viewer",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/cbc26c00e41a.html"
+   "category": "Microsoft",
+   "date": "17 Dec 2026, 12:21 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d38ef773975d.html"
   },
   {
    "id": "8d05e35d6bc5",
@@ -1591,6 +1431,56 @@
    "url": "story/d39a5d4bbfae.html"
   },
   {
+   "id": "6538180a1b23",
+   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "summary": "If your team can't report time to ownership, you need to build that metric.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 15:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/6538180a1b23.html"
+  },
+  {
+   "id": "f0c924e34cbd",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 14:20 UTC",
+   "sources": "The Record",
+   "url": "story/f0c924e34cbd.html"
+  },
+  {
+   "id": "24098f0ad556",
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 14:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/24098f0ad556.html"
+  },
+  {
+   "id": "6536eaddc32d",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 11:24 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/6536eaddc32d.html"
+  },
+  {
+   "id": "e1dc9bae8138",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 11:13 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e1dc9bae8138.html"
+  },
+  {
    "id": "8f64ba1416ff",
    "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
    "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research…",
@@ -1691,74 +1581,154 @@
    "url": "story/099115c88672.html"
   },
   {
-   "id": "eb8595599a0a",
-   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-   "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 14:59 UTC",
-   "sources": "The Record",
-   "url": "story/eb8595599a0a.html"
-  },
-  {
-   "id": "8b06de24739f",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 14:41 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/8b06de24739f.html"
-  },
-  {
-   "id": "20121af2d2fe",
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+   "id": "d5942b39bff0",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 14:28 UTC",
-   "sources": "The Record",
-   "url": "story/20121af2d2fe.html"
+   "date": "17 Dec 2026, 14:49 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d5942b39bff0.html"
   },
   {
-   "id": "7df030751b5e",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to…",
+   "id": "b386514133bf",
+   "title": "Google agrees to $1 billion fine for requiring AI search for children",
+   "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 14:30 UTC",
+   "sources": "The Record",
+   "url": "story/b386514133bf.html"
+  },
+  {
+   "id": "f585c5791cb6",
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 14:24 UTC",
+   "sources": "The Hacker News",
+   "url": "story/f585c5791cb6.html"
+  },
+  {
+   "id": "09daa46bdf04",
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 12:40 UTC",
+   "sources": "The Hacker News",
+   "url": "story/09daa46bdf04.html"
+  },
+  {
+   "id": "58e0f1a22027",
+   "title": "Crebri Technologies ERP",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "17 Dec 2026, 13:51 UTC",
-   "sources": "The Hacker News",
-   "url": "story/7df030751b5e.html"
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/58e0f1a22027.html"
   },
   {
-   "id": "ea27dcd337a5",
-   "title": "Germany commandeers Android malware to alert victims to device infections",
-   "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send…",
+   "id": "ea5b4978a794",
+   "title": "DPS Telecom NetGuardian832-G5",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 13:00 UTC",
-   "sources": "The Record",
-   "url": "story/ea27dcd337a5.html"
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/ea5b4978a794.html"
   },
   {
-   "id": "f0b359787748",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves…",
+   "id": "5947cea23992",
+   "title": "Inductive Automation Ignition",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 12:57 UTC",
-   "sources": "The Hacker News",
-   "url": "story/f0b359787748.html"
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/5947cea23992.html"
   },
   {
-   "id": "f1f2690fdbd5",
-   "title": "New Cryptanalytic Results Against ECC",
-   "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another…",
+   "id": "0b45e1f95ce7",
+   "title": "LPD-MAX LPD-503",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration…",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 12:06 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/f1f2690fdbd5.html"
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/0b45e1f95ce7.html"
+  },
+  {
+   "id": "f55ad5cd998f",
+   "title": "Lantronix Inc. EDS5000",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/f55ad5cd998f.html"
+  },
+  {
+   "id": "0f2ed5b9666d",
+   "title": "Netis Systems MW5360",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/0f2ed5b9666d.html"
+  },
+  {
+   "id": "1dee270ca712",
+   "title": "Tenda Technology Co. HG15",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/1dee270ca712.html"
+  },
+  {
+   "id": "bb877131d17d",
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/bb877131d17d.html"
+  },
+  {
+   "id": "2953cf3dbc33",
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/2953cf3dbc33.html"
+  },
+  {
+   "id": "b361d2655869",
+   "title": "OFFIS DCMTK",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/b361d2655869.html"
+  },
+  {
+   "id": "cbc26c00e41a",
+   "title": "Oxford Instruments Imaris Viewer",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/cbc26c00e41a.html"
   },
   {
    "id": "0254b078945f",
@@ -2151,24 +2121,74 @@
    "url": "story/ee9febba20f1.html"
   },
   {
-   "id": "eb2a7f886e20",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying…",
+   "id": "eb8595599a0a",
+   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+   "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "12 Dec 2026, 15:16 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/eb2a7f886e20.html"
+   "category": "Industry & Research",
+   "date": "17 Dec 2026, 14:59 UTC",
+   "sources": "The Record",
+   "url": "story/eb8595599a0a.html"
   },
   {
-   "id": "45b7d51f5c3c",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing…",
+   "id": "8b06de24739f",
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "12 Dec 2026, 14:10 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/45b7d51f5c3c.html"
+   "category": "Industry & Research",
+   "date": "17 Dec 2026, 14:41 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/8b06de24739f.html"
+  },
+  {
+   "id": "20121af2d2fe",
+   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+   "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 14:28 UTC",
+   "sources": "The Record",
+   "url": "story/20121af2d2fe.html"
+  },
+  {
+   "id": "7df030751b5e",
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 13:51 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7df030751b5e.html"
+  },
+  {
+   "id": "ea27dcd337a5",
+   "title": "Germany commandeers Android malware to alert victims to device infections",
+   "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 13:00 UTC",
+   "sources": "The Record",
+   "url": "story/ea27dcd337a5.html"
+  },
+  {
+   "id": "f0b359787748",
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 12:57 UTC",
+   "sources": "The Hacker News",
+   "url": "story/f0b359787748.html"
+  },
+  {
+   "id": "f1f2690fdbd5",
+   "title": "New Cryptanalytic Results Against ECC",
+   "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "17 Dec 2026, 12:06 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/f1f2690fdbd5.html"
   },
   {
    "id": "94b0f5e33b2f",
@@ -2669,16 +2689,6 @@
    "date": "13 Dec 2026, 01:49 UTC",
    "sources": "Born's IT and Windows Blog",
    "url": "story/2c029086a4b3.html"
-  },
-  {
-   "id": "eb9f99f2e292",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "12 Dec 2026, 11:48 UTC",
-   "sources": "The Hacker News",
-   "url": "story/eb9f99f2e292.html"
   }
  ]
 }
