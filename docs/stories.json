@@ -171,16 +171,6 @@
    "url": "story/ad4e33f9e9d7.html"
   },
   {
-   "id": "166f2de1005a",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft…",
-   "priority": "High",
-   "category": "AI Risk Lab",
-   "date": "17 Dec 2026, 21:30 UTC",
-   "sources": "Dark Reading",
-   "url": "story/166f2de1005a.html"
-  },
-  {
    "id": "f5301bb035a0",
    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
@@ -211,16 +201,6 @@
    "url": "story/3749dfefdf53.html"
   },
   {
-   "id": "7174ad189a40",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 21:36 UTC",
-   "sources": "Dark Reading",
-   "url": "story/7174ad189a40.html"
-  },
-  {
    "id": "890f0950b343",
    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
    "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other…",
@@ -239,6 +219,16 @@
    "date": "18 Dec 2026, 14:31 UTC",
    "sources": "SecurityWeek, BleepingComputer, The Hacker News",
    "url": "story/4c319c4a75e3.html"
+  },
+  {
+   "id": "166f2de1005a",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "17 Dec 2026, 21:30 UTC",
+   "sources": "Dark Reading",
+   "url": "story/166f2de1005a.html"
   },
   {
    "id": "25817a02b56c",
@@ -263,7 +253,7 @@
   {
    "id": "dd53c142f6d7",
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
    "date": "19 Dec 2026, 15:17 UTC",
@@ -291,6 +281,16 @@
    "url": "story/f2bf7c7ca86f.html"
   },
   {
+   "id": "7174ad189a40",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 21:36 UTC",
+   "sources": "Dark Reading",
+   "url": "story/7174ad189a40.html"
+  },
+  {
    "id": "cca179ff6171",
    "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
    "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
@@ -309,16 +309,6 @@
    "date": "18 Dec 2026, 12:02 UTC",
    "sources": "The Hacker News",
    "url": "story/3ae866dfddc0.html"
-  },
-  {
-   "id": "03ae1b5cd947",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 20:19 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/03ae1b5cd947.html"
   },
   {
    "id": "b5592cfd7d13",
@@ -431,16 +421,6 @@
    "url": "story/2bccd7938749.html"
   },
   {
-   "id": "96d4e41f6a10",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 21:11 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/96d4e41f6a10.html"
-  },
-  {
    "id": "301d059be026",
    "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
    "summary": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages…",
@@ -541,14 +521,14 @@
    "url": "story/45b9ec9960f0.html"
   },
   {
-   "id": "abc6c2fe5d52",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately…",
+   "id": "03ae1b5cd947",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 19:48 UTC",
-   "sources": "The Hacker News",
-   "url": "story/abc6c2fe5d52.html"
+   "category": "Attacks & Breaches",
+   "date": "17 Dec 2026, 20:19 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/03ae1b5cd947.html"
   },
   {
    "id": "dc804eb1f524",
@@ -701,14 +681,14 @@
    "url": "story/5ff47bf48594.html"
   },
   {
-   "id": "854a0a1dc090",
-   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "id": "f595eb2636fc",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have…",
    "priority": "Standard",
    "category": "AI Risk Lab",
    "date": "19 Dec 2026, 15:26 UTC",
    "sources": "BleepingComputer",
-   "url": "story/854a0a1dc090.html"
+   "url": "story/f595eb2636fc.html"
   },
   {
    "id": "c4a250f127c4",
@@ -731,44 +711,14 @@
    "url": "story/fb7a1aeafc60.html"
   },
   {
-   "id": "488f7b79062c",
-   "title": "Friday Squid Blogging: Two Hours of Squid",
-   "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident…",
+   "id": "96d4e41f6a10",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their…",
    "priority": "Standard",
    "category": "Industry & Research",
-   "date": "18 Dec 2026, 22:03 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/488f7b79062c.html"
-  },
-  {
-   "id": "89e6da27de6d",
-   "title": "State Department takes systems offline amid cybersecurity investigation",
-   "summary": "According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some of its systems offline after an undisclosed \"potential security…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 20:48 UTC",
-   "sources": "Ars Technica Security",
-   "url": "story/89e6da27de6d.html"
-  },
-  {
-   "id": "8e65929329f3",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 20:12 UTC",
+   "date": "18 Dec 2026, 21:11 UTC",
    "sources": "BleepingComputer",
-   "url": "story/8e65929329f3.html"
-  },
-  {
-   "id": "80944e86e423",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 19:54 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/80944e86e423.html"
+   "url": "story/96d4e41f6a10.html"
   },
   {
    "id": "715f3b40e6ac",
@@ -809,6 +759,16 @@
    "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
    "url": "story/8a086d7abc34.html"
+  },
+  {
+   "id": "abc6c2fe5d52",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 19:48 UTC",
+   "sources": "The Hacker News",
+   "url": "story/abc6c2fe5d52.html"
   },
   {
    "id": "2dd4c3192c33",
@@ -1371,6 +1331,46 @@
    "url": "story/557dc367cbc9.html"
   },
   {
+   "id": "488f7b79062c",
+   "title": "Friday Squid Blogging: Two Hours of Squid",
+   "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 22:03 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/488f7b79062c.html"
+  },
+  {
+   "id": "89e6da27de6d",
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "summary": "According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some of its systems offline after an undisclosed \"potential security…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "18 Dec 2026, 20:48 UTC",
+   "sources": "Ars Technica Security",
+   "url": "story/89e6da27de6d.html"
+  },
+  {
+   "id": "8e65929329f3",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 20:12 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/8e65929329f3.html"
+  },
+  {
+   "id": "80944e86e423",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 19:54 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/80944e86e423.html"
+  },
+  {
    "id": "60eaf6ccf8c8",
    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities…",
@@ -1529,16 +1529,6 @@
    "date": "17 Dec 2026, 22:55 UTC",
    "sources": "Dark Reading",
    "url": "story/3818f5121552.html"
-  },
-  {
-   "id": "0c6ccb3ec762",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 21:07 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/0c6ccb3ec762.html"
   },
   {
    "id": "d5942b39bff0",
@@ -2079,6 +2069,16 @@
    "date": "13 Dec 2026, 15:26 UTC",
    "sources": "BleepingComputer",
    "url": "story/ee9febba20f1.html"
+  },
+  {
+   "id": "0c6ccb3ec762",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 21:07 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/0c6ccb3ec762.html"
   },
   {
    "id": "06bbc34dee48",

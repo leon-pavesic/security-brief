@@ -109,7 +109,7 @@
    "link": "https://borncity.com/blog/2026/12/15/iis-nightmare-microsoft-informiert-wurm-und-malware-agieren-und-trend-micro-tangiert/",
    "published": "2026-12-15T12:27:51+00:00",
    "summary": "Hier noch ein Sammelbeitrag zum Thema Cyber Armageddon: Es geht um die Infektionswelle, die die Microsoft Windows-Welt momentan über die Internet Information Server (IIS) befällt. Es gibt Tausende an infizierten Systemen weltweit, die NASA, viele US-Behörden und Trend Micro hat … Weiterlesen → Quelle",
-   "image": null,
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [
@@ -118,7 +118,8 @@
     "Gehärtet, Update-Policy \"Brutal\", das heißt, an jedem Standort sobald die Updates am Patchday zur Verfügung stehenen, die erste Hälfte der DCs, sobald die wieder \"Up and Green\" sind, der Rest.",
     "Sorge macht mir die hohe Update-Frequenz und die vielfältigen Fehlerbilder bei Microsoft Windows."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ee8af0999003",
@@ -4493,7 +4494,7 @@
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "published": "2026-12-19T15:17:34+00:00",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.",
    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
    "cves": [],
    "first_seen": "2026-12-19T15:49:36.303226+00:00",
@@ -4925,7 +4926,8 @@
     "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
     "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5699739de272",
@@ -5055,7 +5057,8 @@
     "When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available.",
     "CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics ."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "964f2f499f7e",
@@ -5078,7 +5081,8 @@
     "Mitigation For customers of the affected product, Mitsubishi Electric recommends using a computer with the affected product within a LAN and blocking remote logins from untrusted networks, hosts, and users, to minimize the risk of exploitation of this vulnerability.",
     "Mitigation For customers of the affected product, Mitsubishi Electric recommends using a firewall, virtual private network (VPN), etc., to prevent unauthorized access, and allowing remote login only for trusted users when internet access is required, to minimize the risk of exploitation of this vulnerability."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "7c0546592b7a",
@@ -5101,7 +5105,8 @@
     "In the meantime, ensure the following mitigations are implemented to reduce the risk of exploitation: • Apply network segmentation and appropriate access controls to the device so that connectivity is restricted to authorized users and trusted systems.",
     "In the meantime, ensure the following mitigations are implemented to reduce the risk of exploitation: Apply network segmentation and appropriate access controls to engineering workstations so that connectivity is restricted to authorized users and trusted systems."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "baa8b775c766",
@@ -5124,7 +5129,8 @@
     "To help ensure alignment with industry cybersecurity best practices, we strongly recommend following the guidance outlined in the [Recommended Cybersecurity Best Practices](https://www.se.com/ww/en/download/document/7EN52-0390/) document.",
     "This document summarizes the identified vulnerability or vulnerabilities and the recommended mitigation actions."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "6889123e11b6",
@@ -5147,7 +5153,8 @@
     "This document summarizes the identified vulnerability or vulnerabilities and the recommended mitigation actions.",
     "This ICSA is a verbatim republication of Schneider Electric CPCERT SEVD-2026-342-02 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9e9c476c9df1",
@@ -5171,7 +5178,8 @@
     "It is advised to follow recommended security practices in order to run the devices in a protected IT environment.",
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-706153 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9dae1759e84f",
@@ -6264,7 +6272,8 @@
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "366391dfd5e0",
@@ -6667,11 +6676,12 @@
    "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
    "published": "2026-12-15T13:19:29+00:00",
    "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/03/sanctions.jpeg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "4c319c4a75e3",
@@ -7090,11 +7100,12 @@
    "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
    "published": "2026-12-15T12:54:33+00:00",
    "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/10/supply-chain-attack.jpeg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b39a79c95080",
@@ -7220,14 +7231,15 @@
    "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
    "published": "2026-12-15T12:28:46+00:00",
    "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/09/Apple-MacBook-iPhone.jpeg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [
     "Apple on Monday published 10 new security advisories covering 347 unique vulnerabilities, including one known to have been exploited against Chrome users.",
     "However, there appears to be no evidence of exploitation against Apple users, and the tech giant’s advisories do not flag any of the vulnerabilities as exploited."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "0775052771dd",
