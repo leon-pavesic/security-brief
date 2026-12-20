@@ -3083,6 +3083,23 @@
    "instructions_checked": true
   },
   {
+   "id": "9b26e0db5744",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "published": "2026-12-20T16:22:00+00:00",
+   "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "image": "https://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg",
+   "cves": [],
+   "first_seen": "2026-12-20T17:52:17.060346+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "077d449a00e8",
    "source": "therecord",
    "source_name": "The Record",
@@ -3429,6 +3446,25 @@
    "instructions": [
     "The National Security Agency, FBI and other agencies released an advisory in December 2025 about Russian hacktivists targeting critical infrastructure systems, identifying Sector16, CARR and other Russian groups as opportunistically targeting water, food and energy organizations.",
     "They also tried to disable the Ukrainian electrical grid for three days."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e31a255f46a9",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "published": "2026-12-20T16:43:00+00:00",
+   "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "image": "https://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg",
+   "cves": [],
+   "first_seen": "2026-12-20T17:52:17.060346+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Administration officials in recent weeks argued 702 must be renewed this month to allow them to begin the certification process again."
    ],
    "instructions_checked": true
   },
@@ -4051,28 +4087,6 @@
    "image_checked": true
   },
   {
-   "id": "ee9febba20f1",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "published": "2026-12-13T15:26:13+00:00",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg",
-   "cves": [],
-   "first_seen": "2026-12-13T22:45:37.976437+00:00",
-   "image_checked": true,
-   "instructions": [
-    "“For over a year, we’ve challenged the mandate, presenting expert reports and other evidence to support our position that we should not be required to rearchitect a public DNS resolver like 1.1.1.1 for content blocking,” Cloudflare explains .",
-    "Typically, DNS-based blocking requires resolvers to stop resolving targeted domains, but users can circumvent these restrictions by switching to resolvers that do not enforce the blocks.",
-    "Cloudflare’s exit from Belgium follows a similar move by nonprofit DNS provider Quad9, which withdrew its services from France on November 24, after a court order demanded it block sports-piracy domains.",
-    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "0d092bdeb2f4",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4126,7 +4140,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
    "published": "2026-12-14T10:40:07+00:00",
    "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/deloitte__headpic.jpg",
    "cves": [],
    "first_seen": "2026-12-15T07:49:38.557481+00:00",
    "instructions": [
@@ -4135,7 +4149,8 @@
     "Microsoft: Users may need to reinstall Windows to fix update failures",
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "6183de788c54",
@@ -4260,6 +4275,26 @@
    "image_checked": true,
    "instructions": [
     "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
+    "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "4c1e91f01a2e",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "published": "2026-12-20T15:26:44+00:00",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
+   "cves": [],
+   "first_seen": "2026-12-20T17:52:17.060346+00:00",
+   "image_checked": true,
+   "instructions": [
     "Microsoft: Users may need to reinstall Windows to fix update failures",
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
@@ -6010,6 +6045,22 @@
    "instructions_checked": true
   },
   {
+   "id": "d01a38becf65",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "published": "2026-12-18T20:11:56+00:00",
+   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-20T17:52:17.060346+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "fd16184607fc",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -6450,11 +6501,12 @@
    "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
    "published": "2026-12-14T11:00:00+00:00",
    "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
    "cves": [],
    "first_seen": "2026-12-15T07:49:38.557481+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5f79b1219512",
