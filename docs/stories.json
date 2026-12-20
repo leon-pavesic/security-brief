@@ -31,16 +31,6 @@
    "url": "story/399e2435fe2b.html"
   },
   {
-   "id": "c738d75e21f6",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:04 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
-   "url": "story/c738d75e21f6.html"
-  },
-  {
    "id": "bd106659f970",
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS…",
@@ -51,6 +41,16 @@
    "url": "story/bd106659f970.html"
   },
   {
+   "id": "c738d75e21f6",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 11:04 UTC",
+   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
+   "url": "story/c738d75e21f6.html"
+  },
+  {
    "id": "018756289380",
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
    "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
@@ -59,16 +59,6 @@
    "date": "17 Dec 2026, 11:53 UTC",
    "sources": "SecurityWeek, CISA Cybersecurity Advisories, The Hacker News",
    "url": "story/018756289380.html"
-  },
-  {
-   "id": "73d77e45cf9b",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG)…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 08:56 UTC",
-   "sources": "The Hacker News",
-   "url": "story/73d77e45cf9b.html"
   },
   {
    "id": "4c83a0ad4a3d",
@@ -89,6 +79,16 @@
    "date": "18 Dec 2026, 17:44 UTC",
    "sources": "The Hacker News, CISA Cybersecurity Advisories",
    "url": "story/76687b0fff96.html"
+  },
+  {
+   "id": "73d77e45cf9b",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG)…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 08:56 UTC",
+   "sources": "The Hacker News",
+   "url": "story/73d77e45cf9b.html"
   },
   {
    "id": "7c0546592b7a",
@@ -141,16 +141,6 @@
    "url": "story/e20f692d93d6.html"
   },
   {
-   "id": "bfbb9f36e580",
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "19 Dec 2026, 12:58 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/bfbb9f36e580.html"
-  },
-  {
    "id": "92642746f4c0",
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
    "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable”…",
@@ -159,16 +149,6 @@
    "date": "18 Dec 2026, 15:22 UTC",
    "sources": "The Record",
    "url": "story/92642746f4c0.html"
-  },
-  {
-   "id": "ad4e33f9e9d7",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 09:12 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/ad4e33f9e9d7.html"
   },
   {
    "id": "f5301bb035a0",
@@ -201,6 +181,16 @@
    "url": "story/3749dfefdf53.html"
   },
   {
+   "id": "bfbb9f36e580",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "19 Dec 2026, 12:58 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/bfbb9f36e580.html"
+  },
+  {
    "id": "890f0950b343",
    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
    "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other…",
@@ -219,6 +209,16 @@
    "date": "18 Dec 2026, 14:31 UTC",
    "sources": "SecurityWeek, BleepingComputer, The Hacker News",
    "url": "story/4c319c4a75e3.html"
+  },
+  {
+   "id": "ad4e33f9e9d7",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 09:12 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/ad4e33f9e9d7.html"
   },
   {
    "id": "166f2de1005a",
@@ -261,16 +261,6 @@
    "url": "story/dd53c142f6d7.html"
   },
   {
-   "id": "a325a7c33da2",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "19 Dec 2026, 07:23 UTC",
-   "sources": "The Hacker News",
-   "url": "story/a325a7c33da2.html"
-  },
-  {
    "id": "7174ad189a40",
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -289,16 +279,6 @@
    "date": "18 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/cca179ff6171.html"
-  },
-  {
-   "id": "3ae866dfddc0",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 12:02 UTC",
-   "sources": "The Hacker News",
-   "url": "story/3ae866dfddc0.html"
   },
   {
    "id": "b5592cfd7d13",
@@ -401,6 +381,16 @@
    "url": "story/42c9ac6e168d.html"
   },
   {
+   "id": "a325a7c33da2",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "19 Dec 2026, 07:23 UTC",
+   "sources": "The Hacker News",
+   "url": "story/a325a7c33da2.html"
+  },
+  {
    "id": "f2bf7c7ca86f",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45…",
@@ -431,54 +421,14 @@
    "url": "story/cd999295a3b5.html"
   },
   {
-   "id": "f05550628616",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "18 Dec 2026, 12:53 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/f05550628616.html"
-  },
-  {
-   "id": "9616900b4a35",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto…",
+   "id": "3ae866dfddc0",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 12:20 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/9616900b4a35.html"
-  },
-  {
-   "id": "12db1dfe5357",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 11:37 UTC",
+   "date": "18 Dec 2026, 12:02 UTC",
    "sources": "The Hacker News",
-   "url": "story/12db1dfe5357.html"
-  },
-  {
-   "id": "da5dc26b98a4",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 11:26 UTC",
-   "sources": "The Record",
-   "url": "story/da5dc26b98a4.html"
-  },
-  {
-   "id": "f23de44869f1",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 10:20 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/f23de44869f1.html"
+   "url": "story/3ae866dfddc0.html"
   },
   {
    "id": "03ae1b5cd947",
@@ -641,6 +591,16 @@
    "url": "story/5ff47bf48594.html"
   },
   {
+   "id": "d79cdbe81e4a",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "20 Dec 2026, 11:00 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/d79cdbe81e4a.html"
+  },
+  {
    "id": "f595eb2636fc",
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have…",
@@ -649,16 +609,6 @@
    "date": "19 Dec 2026, 15:26 UTC",
    "sources": "BleepingComputer",
    "url": "story/f595eb2636fc.html"
-  },
-  {
-   "id": "c4a250f127c4",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "19 Dec 2026, 12:24 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/c4a250f127c4.html"
   },
   {
    "id": "2bccd7938749",
@@ -701,24 +651,54 @@
    "url": "story/21ab7510fabb.html"
   },
   {
-   "id": "2328275b7d04",
-   "title": "AI Used to Recover Shredded Documents",
-   "summary": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four…",
+   "id": "f05550628616",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 12:01 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/2328275b7d04.html"
+   "category": "Microsoft",
+   "date": "18 Dec 2026, 12:53 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/f05550628616.html"
   },
   {
-   "id": "8a086d7abc34",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an…",
+   "id": "9616900b4a35",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "18 Dec 2026, 11:25 UTC",
+   "date": "18 Dec 2026, 12:20 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/9616900b4a35.html"
+  },
+  {
+   "id": "12db1dfe5357",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 11:37 UTC",
    "sources": "The Hacker News",
-   "url": "story/8a086d7abc34.html"
+   "url": "story/12db1dfe5357.html"
+  },
+  {
+   "id": "da5dc26b98a4",
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 11:26 UTC",
+   "sources": "The Record",
+   "url": "story/da5dc26b98a4.html"
+  },
+  {
+   "id": "f23de44869f1",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 10:20 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/f23de44869f1.html"
   },
   {
    "id": "559a1aa04ff3",
@@ -1311,6 +1291,16 @@
    "url": "story/17c50380101b.html"
   },
   {
+   "id": "c4a250f127c4",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "19 Dec 2026, 12:24 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/c4a250f127c4.html"
+  },
+  {
    "id": "fb7a1aeafc60",
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin…",
@@ -1441,44 +1431,24 @@
    "url": "story/24098f0ad556.html"
   },
   {
-   "id": "6536eaddc32d",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
+   "id": "2328275b7d04",
+   "title": "AI Used to Recover Shredded Documents",
+   "summary": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:24 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/6536eaddc32d.html"
+   "category": "AI Risk Lab",
+   "date": "18 Dec 2026, 12:01 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/2328275b7d04.html"
   },
   {
-   "id": "e1dc9bae8138",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery…",
+   "id": "8a086d7abc34",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:13 UTC",
+   "category": "AI Risk Lab",
+   "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
-   "url": "story/e1dc9bae8138.html"
-  },
-  {
-   "id": "8f64ba1416ff",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 09:17 UTC",
-   "sources": "The Record",
-   "url": "story/8f64ba1416ff.html"
-  },
-  {
-   "id": "8dd5a2defac9",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 09:06 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/8dd5a2defac9.html"
+   "url": "story/8a086d7abc34.html"
   },
   {
    "id": "d5942b39bff0",
@@ -2019,6 +1989,46 @@
    "date": "13 Dec 2026, 15:26 UTC",
    "sources": "BleepingComputer",
    "url": "story/ee9febba20f1.html"
+  },
+  {
+   "id": "6536eaddc32d",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 11:24 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/6536eaddc32d.html"
+  },
+  {
+   "id": "e1dc9bae8138",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 11:13 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e1dc9bae8138.html"
+  },
+  {
+   "id": "8f64ba1416ff",
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 09:17 UTC",
+   "sources": "The Record",
+   "url": "story/8f64ba1416ff.html"
+  },
+  {
+   "id": "8dd5a2defac9",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 09:06 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/8dd5a2defac9.html"
   },
   {
    "id": "2621a255233d",
