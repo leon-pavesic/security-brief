@@ -79,27 +79,6 @@
    "instructions_checked": true
   },
   {
-   "id": "557dc367cbc9",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Windows Autopatch: Client Broker-Retirement",
-   "link": "https://borncity.com/blog/2026/12/13/windows-autopatch-client-broker-retirement/",
-   "published": "2026-12-12T23:05:30+00:00",
-   "summary": "Noch eine kurze Information zur Windows Autopatch-Funktion, die ich nachhole. Microsoft hat bereits Anfang Dezember 2026 bekannt gegeben, dass der Client Broker für Windows Autopatch nicht mehr erforderlich sei. Der Client Broker wird daher \"in Ruhestand\" geschickt und Microsoft will … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-13T06:58:08.462393+00:00",
-   "image_checked": true,
-   "instructions": [
-    "An optional removal experience is now temporarily available to remove Client Broker from Microsoft Intune.",
-    "A future app auto-update mechanism will remove Client Broker from devices completely in or after February 2027.",
-    "Microsoft will den Client Broker im Februar 2027 per Update von den Clients entfernen."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "44251f3d79f5",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -5206,7 +5185,8 @@
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-442511 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "993bf72a4871",
@@ -5233,7 +5213,8 @@
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-143746 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "6094a408a0c1",
@@ -5256,7 +5237,8 @@
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory.",
     "As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "fcfc1b4ea8da",
@@ -5280,7 +5262,8 @@
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-778413 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "193061f2018e",
@@ -5303,7 +5286,8 @@
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-427637 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ef54b160f733",
@@ -5326,7 +5310,8 @@
     "Siemens strongly recommends applying the provided security updates using the corresponding tooling and documented procedures made available with the product.",
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-924499 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "04a7cf3ac94c",
@@ -5351,7 +5336,8 @@
     "Mitigation Deactivate the Web Server: If the integrated web server is not required for operation, deactivate it in the hardware configuration via TIA Portal.",
     "Mitigation If you are not using the previous web pages or user-defined pages via AWP, enable the option \"Permit data access only via Web API\"."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "8dcf99356458",
@@ -5374,7 +5360,8 @@
     "Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
     "Mitigation Do not deploy the webserver of affected products behind a reverse proxy"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "409c5507b523",
@@ -5398,7 +5385,8 @@
     "Mitigation Do not enable the insecure PUT/GET server in the product",
     "Mitigation Ensure that only trusted devices can communicate with the product's PUT/GET server via the product's TCP port 102"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "c36d7b0e99ef",
@@ -5422,7 +5410,8 @@
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-471625 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "66f9073e55af",
@@ -5449,7 +5438,8 @@
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory.",
     "Siemens has released new versions for several of the affected products and recommends updating to the latest versions."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9805d51c4e0e",
@@ -5472,7 +5462,8 @@
     "This ICSA is a verbatim republication of Siemens ProductCERT SSA-008010 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory.",
     "CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "58e0f1a22027",
