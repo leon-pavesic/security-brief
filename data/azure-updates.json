@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "90ac63c53e47",
+   "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+   "link": "https://azure.microsoft.com/updates?id=583697",
+   "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
+   "published": "2026-12-21T17:59:04+00:00"
+  },
+  {
+   "id": "66a6aec70d60",
+   "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+   "link": "https://azure.microsoft.com/updates?id=583702",
+   "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+   "published": "2026-12-21T17:58:24+00:00"
+  },
+  {
    "id": "2851357ad738",
    "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
    "link": "https://azure.microsoft.com/updates?id=583590",
@@ -160,20 +174,6 @@
    "link": "https://azure.microsoft.com/updates?id=582171",
    "summary": "Azure Site Recovery now supports Zone-to-Zone Disaster Recovery (Zonal DR) for Azure Ultra disks. Customers can protect performance-intensive virtual machines across Availability Zones against zonal disruptions by replication and recovering them to anothe",
    "published": "2026-11-24T17:48:22+00:00"
-  },
-  {
-   "id": "b255e5ecd1c0",
-   "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
-   "link": "https://azure.microsoft.com/updates?id=581483",
-   "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and function-calling tool descri",
-   "published": "2026-11-24T16:52:07+00:00"
-  },
-  {
-   "id": "f2c7084d8f6c",
-   "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
-   "link": "https://azure.microsoft.com/updates?id=581498",
-   "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en",
-   "published": "2026-11-24T16:50:47+00:00"
   }
  ]
 }

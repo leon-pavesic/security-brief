@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "id": "57a79923fdd3",
+   "title": "MC1459130: Improved capabilities for files with Copilot in OneDrive Web",
+   "link": "https://mc.merill.net/message/MC1459130",
+   "summary": "Copilot in OneDrive Web now offers enhanced file capabilities, enabling users with a Microsoft 365 Copilot license to find, analyze, summarize, and create content using natural language without opening files. It respects existing permissions and governance, rolled out globally by October 2026 with tenant-level preview…",
+   "published": "2026-12-21T21:50:39+00:00"
+  },
+  {
+   "id": "ff91b054a467",
+   "title": "MC1602135: Generate workflow field values with AI",
+   "link": "https://mc.merill.net/message/MC1602135",
+   "summary": "AI in Microsoft Teams Workflows app will generate values for supported fields using natural language descriptions and prior workflow data, enabling dynamic workflows with less manual setup. This feature rolls out worldwide mid to late January 2027, requires no admin action, and aligns with existing data policies.",
+   "published": "2026-12-21T21:15:39+00:00"
+  },
+  {
+   "id": "bfac65b1d572",
+   "title": "MC1602122: Add Microsoft 365 Copilot to your Teams Workflows",
+   "link": "https://mc.merill.net/message/MC1602122",
+   "summary": "Microsoft 365 Copilot will be integrated into Teams Workflows by late February 2027, enabling users to automate content summarization, generation, and transformation with options for human review. No admin action is needed, but organizations should update user guidance and review AI data policies accordingly.",
+   "published": "2026-12-21T21:13:44+00:00"
+  },
+  {
+   "id": "654c49b5b55c",
+   "title": "MC1602078: NOTICE: Microsoft-managed CA policy coming to your tenant: Block high-risk service principals",
+   "link": "https://mc.merill.net/message/MC1602078",
+   "summary": "Introduction As part of Microsoft's ongoing efforts to strengthen identity security and help organizations protect their applications and resources, Microsoft will be rolling out a new Microsoft-managed Conditional Access policy—Block high-risk service principals—in your tenant. This policy helps protect your…",
+   "published": "2026-12-21T20:13:15+00:00"
+  },
+  {
+   "id": "de591028f2d5",
+   "title": "MC1602018: NOTICE: Microsoft-managed CA policy coming to your tenant: Block high-risk service principals",
+   "link": "https://mc.merill.net/message/MC1602018",
+   "summary": "Introduction As part of Microsoft's ongoing efforts to strengthen identity security and help organizations protect their applications and resources, Microsoft will be rolling out a new Microsoft-managed Conditional Access policy—Block high-risk service principals—in your tenant. This policy helps protect your…",
+   "published": "2026-12-21T20:12:35+00:00"
+  },
+  {
+   "id": "278ad83b88c5",
+   "title": "MC1601982: (Microsoft Copilot): MAI Work Flash model rolling out in Copilot Chat",
+   "link": "https://mc.merill.net/message/MC1601982",
+   "summary": "Microsoft is rolling out the MAI Work Flash model in Microsoft Copilot Chat for North America Frontier users with a Microsoft 365 Copilot subscription starting mid-December 2026. It offers fast, efficient responses, selectable in Chat, with no separate admin controls, and is covered by existing Microsoft compliance…",
+   "published": "2026-12-21T19:20:20+00:00"
+  },
+  {
+   "id": "cbd527c89d15",
+   "title": "MC1601860: Updates available for Microsoft 365 Apps for Current Channel",
+   "link": "https://mc.merill.net/message/MC1601860",
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Current Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 21st, 2026 (PST). How this will affect your organization: If your Microsoft 365 Apps…",
+   "published": "2026-12-21T19:00:41+00:00"
+  },
+  {
+   "id": "a0c7e0565cff",
+   "title": "MC1601847: (Preview) Microsoft 365 admin center – Usage reports: Microsoft Clipchamp usage",
+   "link": "https://mc.merill.net/message/MC1601847",
+   "summary": "A new Microsoft Clipchamp usage report is launching in public preview late December 2026, showing organization-wide and user-level video creation, editing, and viewing activity. It includes detailed metrics, export options, and will be accessible in the Microsoft 365 admin center under Reports > Usage > Clipchamp.",
+   "published": "2026-12-21T18:38:54+00:00"
+  },
+  {
+   "id": "09abb4b33bcb",
+   "title": "MC1601732: Microsoft Purview eDiscovery: Clarification of direct export expiration scope (MC1217141)",
+   "link": "https://mc.merill.net/message/MC1601732",
+   "summary": "This message clarifies the scope of the direct export expiration described in MC1217141 (\"Microsoft Purview eDiscovery | Direct export expiration change\", published January 13, 2026). The 14-day expiration applies to all direct exports, including those created before February 16, 2026, as described in the Microsoft…",
+   "published": "2026-12-21T15:17:50+00:00"
+  },
+  {
    "id": "9538cfa13504",
    "title": "MC1575962: Microsoft 365 Copilot: New language preference setting for Voice conversations",
    "link": "https://mc.merill.net/message/MC1575962",
@@ -356,69 +419,6 @@
    "link": "https://mc.merill.net/message/MC1446796",
    "summary": "Exchange Web Services (EWS) deprecation starts October 1, 2026, affecting cross-tenant Free/Busy, MailTips, and Calendar Sharing. Migration to Microsoft 365 Cross-Tenant Access Policy is required by early December 2026 to maintain these features. Hybrid/on-premises scenarios are excluded; follow provided guidance to…",
    "published": "2026-12-15T17:44:46+00:00"
-  },
-  {
-   "id": "30858b55cbc9",
-   "title": "MC1574658: Reactions support for 100,000 person Events",
-   "link": "https://mc.merill.net/message/MC1574658",
-   "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2027. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
-   "published": "2026-12-15T17:11:16+00:00"
-  },
-  {
-   "id": "701d4e18a90b",
-   "title": "MC1464926: Upcoming changes to classic publishing sites, classic user-created pages and custom scripting in SharePoint Online",
-   "link": "https://mc.merill.net/message/MC1464926",
-   "summary": "Microsoft will disable creation of classic publishing sites and pages in SharePoint Online starting March 1, 2027, and make existing classic user-created pages read-only by October 1, 2028. Custom scripting will be disabled. Organizations should assess usage and plan phased modernization to modern SharePoint…",
-   "published": "2026-12-15T17:08:37+00:00"
-  },
-  {
-   "id": "3b22e57e014f",
-   "title": "MC1594320: Content Editor web part removes script from linked files",
-   "link": "https://mc.merill.net/message/MC1594320",
-   "summary": "Note! This Message Center communication may be updated as more details are confirmed. As mentioned in the Service Health Dashboard communication published under SP1585383, we're providing guidance on how admins can take action to restore the affected rendering functionality on any impacted SharePoint Classic sites…",
-   "published": "2026-12-15T15:35:52+00:00"
-  },
-  {
-   "id": "12766e741992",
-   "title": "MC1593036: Microsoft Teams: Pages (Loop) shared in chats and channels will open in Teams by default",
-   "link": "https://mc.merill.net/message/MC1593036",
-   "summary": "Pages (Loop) shared in Microsoft Teams chats and channels will open by default within Teams, allowing users to edit and discuss content directly in the main or a separate Teams window. Rollout begins mid-January 2027, with general availability by early February 2027. Users can still choose to open Pages in a browser.",
-   "published": "2026-12-15T04:25:27+00:00"
-  },
-  {
-   "id": "519145f97c23",
-   "title": "MC1593034: Microsoft Teams: Set and manage meeting timers in Teams Rooms on Windows",
-   "link": "https://mc.merill.net/message/MC1593034",
-   "summary": "Microsoft Teams Rooms on Windows will introduce a shared countdown timer, controllable via the room's touch console, visible to all participants, and integrated with Copilot-created agendas. This feature requires a Teams Rooms Pro license and will roll out globally from mid-January to early February 2027.",
-   "published": "2026-12-15T04:22:19+00:00"
-  },
-  {
-   "id": "0d03e3543b06",
-   "title": "MC1593033: Microsoft Excel: Review and undo Copilot edits with the new Review edits feature",
-   "link": "https://mc.merill.net/message/MC1593033",
-   "summary": "Microsoft Excel's Copilot introduces a Review edits feature, allowing users to see, navigate, and undo individual or all changes made by Copilot. Rolling out globally from mid-December 2026 to late January 2027, it requires no admin action but users should be informed to verify edits before sharing workbooks.",
-   "published": "2026-12-15T04:21:25+00:00"
-  },
-  {
-   "id": "1ffe7c2c58c7",
-   "title": "MC1593030: Microsoft Purview | Security Copilot contextual summarization turned off in Communication Compliance",
-   "link": "https://mc.merill.net/message/MC1593030",
-   "summary": "Security Copilot contextual summarization in Microsoft Purview Communication Compliance is turned off to address content provenance requirements. Reviewers cannot generate these summaries but can continue using existing review workflows. No admin action is needed; inform reviewers and update related guidance. The…",
-   "published": "2026-12-15T04:19:26+00:00"
-  },
-  {
-   "id": "fc22a78544a1",
-   "title": "MC1593027: Microsoft Teams: Explicit consent for Copilot for PSTN participants in meetings and 1:1 calls",
-   "link": "https://mc.merill.net/message/MC1593027",
-   "summary": "Microsoft Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls, combining consent for recording, transcription, and Copilot into a single prompt. Rollout begins mid-January 2027. Participants press 1 to consent or 2 to decline and remain muted until consenting.",
-   "published": "2026-12-15T04:18:10+00:00"
-  },
-  {
-   "id": "0e718e86c536",
-   "title": "MC1593018: Microsoft 365 Copilot: Copilot Chat and usage report updates in M365 admin center and Viva Insights Copilot Dashboard",
-   "link": "https://mc.merill.net/message/MC1593018",
-   "summary": "Microsoft 365 Copilot usage reports will now count users as licensed only if the \"Microsoft Copilot with Graph-grounded chat\" service plan is enabled. This update, rolling out by January 2027, affects reporting but not licenses or user experience. Admins should review and adjust service plans as needed.",
-   "published": "2026-12-15T04:15:19+00:00"
   }
  ]
 }

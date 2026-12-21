@@ -39,29 +39,6 @@
    "instructions_checked": true
   },
   {
-   "id": "23e05a0a597a",
-   "source": "ars",
-   "source_name": "Ars Technica Security",
-   "official": false,
-   "source_type": "news",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "published": "2026-12-14T21:38:06+00:00",
-   "summary": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the…",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "instructions": [
-    "As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised.",
-    "Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence of that recommendation.",
-    "Anyone who administers a Windows server that has IIS installed should ensure that it is fully patched and check logs for indications it has been compromised .",
-    "As reported last week , NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "44251f3d79f5",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -2461,20 +2438,23 @@
    "instructions_checked": true
   },
   {
-   "id": "9fcdb2188011",
+   "id": "dfc95b7439e7",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "published": "2026-12-14T17:01:55+00:00",
-   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published": "2026-12-21T18:53:31+00:00",
+   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [
-    "If approved, we'll enable the Inbound connector from your on-premises organization.\""
+    "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.",
+    "There is no restoration estimate: the advisory says the company does not want to give customers \"a date we cannot stand behind.\"",
+    "Nomios said in its SOC advisory that its monitoring detected misuse starting at about 01:38 UTC on Sunday: failed and successful sign-ins using application credentials against Microsoft Entra applications linked to Ivanti ITSM integrations.",
+    "Ivanti's disruption timeline opened with a global VPN outage on Friday, and at 22:19 UTC that night the company cut access to all environments in its WAZ region, saying it did so \"to protect our customer environments.\" The advisory says the company itself stopped VPN and two other services during containment."
    ],
    "instructions_checked": true
   },
@@ -2603,22 +2583,6 @@
    "instructions_checked": true
   },
   {
-   "id": "1f785d376082",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "published": "2026-12-14T16:52:05+00:00",
-   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "0c4016648d80",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2661,6 +2625,25 @@
    "instructions_checked": true
   },
   {
+   "id": "9559a4de8ece",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "published": "2026-12-21T18:09:44+00:00",
+   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "instructions": [
+    "The app keeps only the last part of a filename when its own send feature is used, so the crafted attachment must be sent directly through the RCS service.",
+    "Because the fixes ship in the Google Messages app rather than in an Android security update, the only way to get them is to keep the app current through the Play Store, and phones with automatic updates enabled will already have them."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "97523fa24044",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2675,6 +2658,22 @@
     "CVE-2026-142748"
    ],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "9adcd3568737",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "published": "2026-12-21T18:33:29+00:00",
+   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -2754,6 +2753,22 @@
    "instructions": [
     "The backdoor, built with .NET Native AOT, is installed as a LaunchAgent masquerading as an update checker and periodically contacts an external server for shell, download, and upload tasks."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "31472bf1e922",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "published": "2026-12-21T17:56:57+00:00",
+   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2852,23 +2867,6 @@
     "You should set an end date, after which peers won’t be able to connect using classical-only key exchange.",
     "A key nobody answers for should immediately go to the top of the list."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "6be4848a9339",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "International law enforcement maneuver takes down Akira ransomware gang",
-   "link": "https://therecord.media/akira-ransomware-takedown",
-   "published": "2026-12-14T17:09:00+00:00",
-   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
-   "image": "https://cms.therecord.media/uploads/AKIRA_ransomware_takedown_splash_page_20261214_37104f8074.jpg",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3353,23 +3351,6 @@
    "image_checked": true
   },
   {
-   "id": "ff6e448e6386",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "published": "2026-12-14T20:00:00+00:00",
-   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "image": "https://cms.therecord.media/uploads/Kazu_seizure_761fe741f0.jpg",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "bfad511bbafd",
    "source": "therecord",
    "source_name": "The Record",
@@ -3406,6 +3387,23 @@
    "instructions": [
     "Administration officials in recent weeks argued 702 must be renewed this month to allow them to begin the certification process again."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "4dd8e20cb6ef",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "published": "2026-12-21T21:20:00+00:00",
+   "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+   "image": "https://cms.therecord.media/uploads/doj_logo_green_code_f20ed46844.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3667,6 +3665,26 @@
    "instructions_checked": true
   },
   {
+   "id": "58779bbaf7ae",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "published": "2026-12-21T19:02:59+00:00",
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/chip-fab.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "image_checked": true,
+   "instructions": [
+    "After establishing access, AI agents created new accounts for persistence and reset passwords and multi-factor authentication (MFA) factors on privileged accounts to lock out legitimate administrators.",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "44d51d4265d8",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3686,23 +3704,6 @@
     "Organizations are advised to rotate potentially exposed passwords, SSH keys, cloud credentials, and remote-access secrets, revoke active sessions and refresh tokens, rebuild confirmed compromised systems, and investigate subsequent account activity for signs of abuse.",
     "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "898ba13ce58d",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "published": "2026-12-14T16:36:17+00:00",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/akira.jpg",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3911,6 +3912,27 @@
    "instructions_checked": true
   },
   {
+   "id": "7bc36d9fc6b6",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "published": "2026-12-21T15:26:55+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "image_checked": true,
+   "instructions": [
+    "However, the information accessed could be used to impersonate you, for example to open accounts or apply for services in your name, or to make fraudulent emails, calls, or messages more convincing,\" it added.",
+    "Update December 21, 14:16 EST: Revised the title to clarify that the data breach was not due to a Coinbase incident.",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "922b219737d5",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3929,28 +3951,6 @@
     "Given the release of a public exploit code and reports of suspected attacks, administrators should install the security updates as soon as possible.",
     "The post's title was subsequently changed to remove the claim of active exploitation.",
     "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "0d092bdeb2f4",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "published": "2026-12-14T19:32:22+00:00",
-   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Python.jpg",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Karne proposes upgrading to Python 3.14 or later, which defaults to a stricter TAR extraction policy, as a temporary mitigation until an official patch is released.",
-    "Avoid extracting untrusted TAR archives with fastcore, and instead use extraction implementations that enforce directory boundaries and reject unsafe inputs before writing files.",
-    "Update 15/12 - VulnCheck told BleepingComputer that the library maintainers never responded to their reports.",
-    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
    ],
    "instructions_checked": true
   },
@@ -4235,28 +4235,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a0ba47e25fe0",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "published": "2026-12-14T21:56:54+00:00",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Website owners and administrators are strongly recommended to update to version 1.25.0 from outside the WordPress dashboard.",
-    "Therefore, it is advisable to clear any cached malicious notices and thoroughly examine the website for unauthorized accounts and backdoors.",
-    "The JS payload, hosted on look-alike domains (wpopupmakerr[.]com), leveraged the administrator’s authenticated session to install and activate a rogue plugin that targets account credentials.",
-    "Although 1.25.0 is not impacted by this attack, updating to it does not remove malicious plugins, rogue administrator accounts, or other remnants of a compromise."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "0e570f4b2e8a",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4448,24 +4426,21 @@
    "image_checked": true
   },
   {
-   "id": "8b4c150c767e",
+   "id": "4280acacd89b",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "published": "2026-12-14T20:59:49+00:00",
-   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "published": "2026-12-21T21:02:55+00:00",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/poet.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "image_checked": true,
    "instructions": [
-    "Upgrade to Mailbird Next version 4.39.1, released yesterday .",
-    "“Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware,” Bodekaer stated .",
-    "Out of an abundance of caution, the vendor recommends that all users of the compromised version mitigate the threat immediately:",
-    "Users who handle critical data or need the highest level of assurance should reinstall the OS."
+    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -4781,6 +4756,27 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "3b27e6fce4fe",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "published": "2026-12-21T23:00:16+00:00",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/YAZIO.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Right now, there is no recommendation to reset passwords; however, those using Polar integrations should reconnect them to re-synchronize.",
+    "BleepingComputer has contacted Yazio for more details about the incident, and we will update this post once we hear back.",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e34630868a0a",
@@ -5770,6 +5766,22 @@
    "instructions_checked": true
   },
   {
+   "id": "0453a29beff9",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "published": "2026-12-21T21:48:37+00:00",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "45b9ec9960f0",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5866,22 +5878,6 @@
    "instructions_checked": true
   },
   {
-   "id": "f3c1d6a9e2d9",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "published": "2026-12-14T20:49:59+00:00",
-   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7feb2db9688fe0df/6b204acc1727868b8c63c540/Hacking_Chinese_flag_background-Bill_Hinton_Photography-GettyImages-591881449.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "abbda4a40d39",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5894,22 +5890,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-17T09:37:35.749644+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "01529c923133",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "published": "2026-12-14T22:32:08+00:00",
-   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5973,7 +5953,10 @@
    "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00"
+   "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "4781ef22d7fa",
@@ -5987,7 +5970,10 @@
    "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00"
+   "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "f8741f938242",
@@ -6019,7 +6005,8 @@
    "cves": [],
    "first_seen": "2026-12-21T16:17:23.449158+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "006278598f52",
@@ -6034,6 +6021,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "8aac241eac87",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "published": "2026-12-21T19:31:58+00:00",
+   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blteb9b20cf443283ad/6b29855c7f74f904b97ed25c/pigbutchring-celiaosk-Getty-1419425635.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -6099,27 +6102,6 @@
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "2e3d2a824b63",
-   "source": "msblog",
-   "source_name": "Microsoft Security Blog",
-   "official": false,
-   "source_type": "vendor_blog",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "published": "2026-12-14T18:45:07+00:00",
-   "summary": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, involved the updater for SerDia, the official engine-diagnostic software of…",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-25.webp",
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "instructions": [
-    "Organizations should identify affected endpoints, contain malicious execution, and assess which credentials and sessions may have been exposed.",
-    "Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.",
-    "In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit’s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs).",
-    "Response should address the software distribution path, affected endpoints, and any authentication material that was accessible on those endpoints."
-   ],
    "instructions_checked": true
   },
   {
@@ -6204,6 +6186,28 @@
     "The transition involves more than choosing a new algorithm: teams must understand where key establishment and digital signatures are implemented and which protocols and systems depend on them.",
     "For encrypted information that must remain confidential for years, the concern includes harvest-now-decrypt-later attacks: an adversary can collect encrypted traffic today and attempt to decrypt it when more powerful cryptanalytic capabilities become available.",
     "The NSA advisory calls attention to systems protecting long-lived data and to widely depended-on infrastructure."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "fafce131718c",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "published": "2026-12-21T16:48:41+00:00",
+   "summary": "Artificial intelligence has changed how quickly and widely threat actors can find and exploit weaknesses. Agentic offensive frameworks (AOFs) let operators direct AI agents that can take an objective, plan attack steps, run established security tools, interpret the results, and adjust when something fails. At scale…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Malicious CyberStrikeAI operators must apply certain additional underlying tools separately, and many capabilities depend on accounts, infrastructure, or access they must supply themselves.",
+    "Leaders should focus on two goals: making it harder for an AOF to enter their environment and spread, and making sure teams are ready when one does.",
+    "Apply basic security hygiene consistently and without delay.",
+    "Require phishing-resistant multifactor authentication for privileged administrators, block legacy authentication, apply risk-based Conditional Access to users and workload identities, and use Privileged Identity Management to reduce standing administrative access."
    ],
    "instructions_checked": true
   },
@@ -6314,23 +6318,6 @@
    "image_checked": true
   },
   {
-   "id": "58079d2cbe56",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "Upcoming Speaking Engagements",
-   "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-   "published": "2026-12-14T17:09:37+00:00",
-   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "99032686521e",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6387,6 +6374,25 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "a9305b21338c",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "published": "2026-12-21T16:59:49+00:00",
+   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/08/PQC-post-quantum-cryptography.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
+   "image_checked": true,
+   "instructions": [
+    "An update on Microsoft’s roadmap is expected in late January."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "986159cb2074",
@@ -6456,9 +6462,14 @@
    "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
    "published": "2026-12-21T10:40:10+00:00",
    "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg",
    "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00"
+   "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "image_checked": true,
+   "instructions": [
+    "While it became aware of the security defect in March 2023, HMRC did not patch it, pending its migration from the affected data center, which was expected to be completed by December 2023."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5f79b1219512",
@@ -6517,7 +6528,9 @@
    "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00"
+   "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "52eb28b41ea4",
@@ -6701,7 +6714,9 @@
    "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00"
+   "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "c5bd04e3d0a0",
@@ -6885,9 +6900,15 @@
    "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
    "published": "2026-12-21T11:17:50+00:00",
    "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/08/rogue-AI-artificial-intelligence.jpeg",
    "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00"
+   "first_seen": "2026-12-21T16:17:23.449158+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The employee had configured the system to enable internet access despite EIM1 not being cleared for it.",
+    "Meanwhile, Anthropic announced on December 18 that its next Opus model will block research involving the pretraining of large language models (LLMs)."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "49379f800c97",
@@ -7213,6 +7234,22 @@
    "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/maxresdefault--1--1.jpg",
    "cves": [],
    "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "596c2159ca00",
+   "source": "troyhunt",
+   "source_name": "Troy Hunt",
+   "official": false,
+   "source_type": "news",
+   "title": "Weekly Update 535: Live From Oslo With Stefán",
+   "link": "https://www.troyhunt.com/weekly-update-535/",
+   "published": "2026-12-21T17:40:04+00:00",
+   "summary": "Every year - at least once - we spend some time with Stefán planning how to best run Have I Been Pwned. A really dominant theme throughout the official 2026 HIBP All Hands Offsite (ugh!) was how we're using AI to build code. That's the dominant theme in this week's video, and after this discussion, I've now rolled…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/IMULim6OgaDds.png",
+   "cves": [],
+   "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [],
    "instructions_checked": true
   }
