@@ -1687,25 +1687,6 @@
    "image_checked": true
   },
   {
-   "id": "c3ab90fb3a92",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "published": "2026-12-15T08:46:42+00:00",
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "November 2026 - Add an \"UNINSTALL_EXTENSION\" command that causes the add-on to clear its storage and remove itself from the host without a confirmation dialog.",
-    "According to a blog post published by the bank, the attacks involve the criminals approaching targets via email, SMS, WhatsApp, or a phone call to get them to install malware or a browser extension by pretending to be support personnel."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "1cd8a463c6b1",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1994,27 +1975,6 @@
     "In November, the company's Product Security Incident Response Team \"became aware of active exploitation of this vulnerability,\" the advisory says.",
     "CISA added it to the Known Exploited Vulnerabilities catalog yesterday, giving U.S. federal civilian agencies until Saturday to apply the fixes, and flagged it for forensic triage.",
     "The fix shipped in September's hardening releases, the security advisory says."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "62a49de440a9",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "published": "2026-12-15T11:00:00+00:00",
-   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "Developer endpoints, CI/CD pipelines, and application runtimes should retrieve credentials from governed stores when needed.",
-    "Credentials exposed on these surfaces should be treated as potentially compromised.",
-    "Preventive controls should keep credentials within governed stores, allowing working surfaces to access secrets as needed.",
-    "Centrally governed secrets managers should remain the preferred storage location for enterprise credentials."
    ],
    "instructions_checked": true
   },
@@ -2563,7 +2523,7 @@
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "published": "2026-12-21T12:29:54+00:00",
    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the…",
@@ -2661,6 +2621,27 @@
    "instructions_checked": true
   },
   {
+   "id": "6897a54dd161",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "published": "2026-12-22T08:51:20+00:00",
+   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "instructions": [
+    "\"Their exploit depends on the heap layout of that build, but other builds and architectures should be considered exploitable too,\" the advisory said.",
+    "If you cannot upgrade yet, follow the advisory's workarounds: allow access to the web interface only from trusted devices or networks, with firewall rules or by binding the service to a management address.",
+    "The fix shipped in OpenWrt 25.12.7 and later and in snapshot builds made since November 6, according to the project's security advisory .",
+    "Users who build their own images or update packages separately need uhttpd package version 2026.11.05~93b05e0b or newer."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "a82e564db209",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2740,24 +2721,6 @@
     "The app keeps only the last part of a filename when its own send feature is used, so the crafted attachment must be sent directly through the RCS service.",
     "Because the fixes ship in the Google Messages app rather than in an Android security update, the only way to get them is to keep the app current through the Play Store, and phones with automatic updates enabled will already have them."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "97523fa24044",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "published": "2026-12-15T09:27:30+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2924,6 +2887,22 @@
     "The key is the one Redis's install instructions tell Debian and Ubuntu users to trust, and it signs the index that tells the system a package is genuine.",
     "Because a version number alone will not catch a file swapped under the same name, pin package checksums or install from your own mirror, and pin images by digest."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "bc872b7ed567",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "published": "2026-12-22T07:33:08+00:00",
+   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3615,6 +3594,23 @@
    "instructions_checked": true
   },
   {
+   "id": "2dc527aa66fe",
+   "source": "grahamcluley",
+   "source_name": "Graham Cluley",
+   "official": false,
+   "source_type": "news",
+   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+   "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
+   "published": "2026-12-22T09:36:25+00:00",
+   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog.",
+   "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/energy-hacker.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "caa85775738d",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3654,50 +3650,6 @@
     "IT administrators who can't immediately deploy patches for CVE-2026-145705 can disable both HTTP/2 and HTTP/3 in http.sys as a temporary workaround.",
     "Additionally, patching does not invalidate previously stolen ASP.NET machineKeys, so they should also rotate potentially exposed secrets after addressing the underlying security issue.",
     "Microsoft released security updates to patch the flaw during this month's Patch Tuesday, on December 8, tagging it as an information disclosure security issue."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "b45df9eb9880",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-   "published": "2026-12-15T08:47:51+00:00",
-   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "Last month, it pushed another set of emergency hotpatches to fix Windows Server 2025 crashes triggered by the November 2026 security hotpatch update (KB5131077) one week after confirming that the same update was behind installation and launch issues affecting Office and third-party applications.",
-    "\"After installing the December 2026 Windows hotpatch update, a limited number of enterprise devices failed to start and displayed error 0xC0000428.",
-    "This issue occurs when a device restarts and Windows can't verify the signatures of certain hotpatched drivers that load during startup,\" Microsoft said in a Monday message center update .",
-    "Not a word from Microsoft or Dell that make the issue clear, though I can hope this patch actually does something."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "8a136bc71d88",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "published": "2026-12-15T09:54:27+00:00",
-   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows11.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "If your device has installed a Hotpatch update, you must uninstall it and install the corresponding standard Windows cumulative update for the KIR to apply,\" Microsoft added.",
-    "While it's still investigating the reports, Microsoft has provided a temporary workaround which requires enabling TPM 2.0 on affected devices.",
-    "\"You will also need to restart your device(s) to apply the Group Policy setting.",
-    "On Monday, Microsoft also confirmed it is investigating December 2026 security update failures caused by Windows updates released since October, following widespread user reports that the KB5135566 Windows 11 cumulative update fails to install with error 0x800f081f."
    ],
    "instructions_checked": true,
    "image_checked": true
@@ -3825,20 +3777,23 @@
    "image_checked": true
   },
   {
-   "id": "4941ee6ec476",
+   "id": "21bd7aa4c1f7",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "published": "2026-12-15T07:29:12+00:00",
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/BarnesandNoble.jpg",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "published": "2026-12-22T10:05:05+00:00",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg",
    "cves": [],
-   "first_seen": "2026-12-15T07:49:38.557481+00:00",
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
    "image_checked": true,
-   "instructions": [],
+   "instructions": [
+    "While Apple's advisory says the flaw is exploited only in highly targeted attacks, it is strongly advised to install the security updates as soon as possible to prevent potential ongoing attacks.",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
    "instructions_checked": true
   },
   {
@@ -4245,30 +4200,6 @@
    "instructions_checked": true
   },
   {
-   "id": "25c4a64832de",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "published": "2026-12-15T08:55:30+00:00",
-   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/iisworm.jpg",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "If immediate application of the security updates isn't possible, administrators should restrict external access and implement web application firewall (WAF) mitigations to temporarily reduce exposure.",
-    "Administrators are advised to install the December 8 .NET Framework security updates as well as the December 10 emergency IIS updates and reboot affected servers.",
-    "It is also recommended to examine previously exposed servers for signs of compromise and rotate any ASP.NET machine keys.",
-    "According to ESET researchers, NemesIIS Autohunt uses the legitimate Ipdeny service to retrieve country-specific IP address ranges and randomly select a /16 network block to scan on ports 80 and 443 using 512 concurrent threads."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "6ffc6b38cf17",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4394,6 +4325,28 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "5c9dde347603",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "published": "2026-12-22T11:11:31+00:00",
+   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Ivanti advised customers to suspend Anonymous User functionality to secure their ITSM environment and shared indicators of compromise (IOCs) to help security teams detect and contain potential malicious activity.",
+    "In a November FLASH advisory , the FBI also warned that malicious actors are using the ARTEX AI-powered penetration testing framework to automate cyberattacks against organizations worldwide.",
+    "Similar advisories and reports from the United Kingdom National Cyber Security Centre's (NCSC-UK) , the Canadian Centre for Cyber Security (Cyber Centre) , the Google Threat Intelligence Group , and Microsoft also warned of a surge of AI-enabled cyberattacks in recent months.",
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "dd53c142f6d7",
@@ -4776,6 +4729,25 @@
    "image_checked": true
   },
   {
+   "id": "d036d4c5678e",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "published": "2026-12-22T09:01:11+00:00",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "25817a02b56c",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4835,26 +4807,6 @@
     "In practice, mitigating the ongoing risk from an infection involves several steps:"
    ],
    "instructions_checked": true
-  },
-  {
-   "id": "c6540ec126c0",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "published": "2026-12-15T11:14:19+00:00",
-   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/Woolworths.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "3b27e6fce4fe",
@@ -6532,6 +6484,30 @@
    "image_checked": true
   },
   {
+   "id": "e490a367aec6",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "published": "2026-12-22T07:06:58+00:00",
+   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/11/iOS-security-vulnerabilities.jpg",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Its exploitation can lead to arbitrary code execution when a malicious SQLite database is processed. “Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,” Apple said in its advisory .",
+    "Advisories published the same day for older iOS and iPadOS versions do not list the CVE and do not say whether those versions are affected.",
+    "Apple published 15 new advisories on Monday, covering just two other vulnerabilities.",
+    "The most widespread of the two is CVE-2026-114015, a certificate validation issue in BoringSSL that appears in every advisory."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "5e88928fac88",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6841,26 +6817,6 @@
    "image_checked": true
   },
   {
-   "id": "c5bd04e3d0a0",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-   "published": "2026-12-15T07:56:38+00:00",
-   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Hacker-Conversations-Alon-Noy.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "The country is small in size and in population, and — more than most countries — must live on its wits to survive. “From a headcount perspective,” he commented, “Israel has more enemies than Israelis.” This simple reality helps explain two national characteristics.",
-    "Defenders must operate continuously while attackers need only succeed once."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "890f0950b343",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -6894,6 +6850,25 @@
    "first_seen": "2026-12-17T09:37:35.749644+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "03beff685cde",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "published": "2026-12-22T09:44:41+00:00",
+   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Organizations are advised to review the IoCs, hunt for suspicious activity, and rotate potentially exposed credentials as soon as possible."
+   ],
    "instructions_checked": true
   },
   {
@@ -6954,6 +6929,26 @@
    "first_seen": "2026-12-21T16:17:23.449158+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "45768f51e97c",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "published": "2026-12-22T10:50:26+00:00",
+   "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/08/AI-assistant-chatbot-artificial-intelligence.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [
+    "He also expressed some more pointed criticisms in a social media post on Sunday. “We must fundamentally change the balance between offense and defense to give defenders a structural advantage,” Nadella wrote .",
+    "He argued that labs should give people who work on defense against AI incursions “trusted early access to the most advanced AI capabilities while restricting their use by malicious actors.” It’s an approach that’s already been adopted by leading developers."
+   ],
    "instructions_checked": true
   },
   {
