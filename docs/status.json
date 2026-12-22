@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T11:23:09+00:00",
-  "sources_ok": 18,
+  "generated": "2026-12-22T18:05:45+00:00",
+  "sources_ok": 17,
   "sources_total": 19,
   "sources": [
     {
@@ -78,8 +78,9 @@
     {
       "id": "grahamcluley",
       "name": "Graham Cluley",
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0,
+      "error": "response is not an RSS/Atom feed"
     },
     {
       "id": "darkreading",
@@ -119,10 +120,10 @@
       "count": 1
     }
   ],
-  "stories": 273,
+  "stories": 250,
   "analysis_articles": 3,
-  "critical": 12,
-  "high": 11,
+  "critical": 13,
+  "high": 10,
   "kev_loaded": true,
   "warnings": [],
   "changed": true,
