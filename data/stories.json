@@ -202,6 +202,25 @@
    "instructions_checked": true
   },
   {
+   "id": "183417044604",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+   "published": "2026-12-22T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-105537"
+   ],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "3f11a0aeda25",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -1127,7 +1146,9 @@
    "cves": [
     "CVE-2026-141906"
    ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "f4a0968d2ed2",
@@ -1772,6 +1793,26 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
+   "instructions_checked": true,
+   "image_checked": true
+  },
+  {
+   "id": "7f901a65da50",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+   "published": "2026-12-22T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-96321"
+   ],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -1870,7 +1911,14 @@
    "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [
+    "China, for its part, said it supports efforts to build a \"global governance framework on broad-based consensus, and ensure it is safe, reliable, and controllable,\" stating \"all parties should jointly promote the open and inclusive development of AI for good and for all.\"",
+    "\"We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,\" Nadella said .",
+    "\"The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon.",
+    "GPT‑6.2 Cyber can patch compiled binaries without access to the original source code"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e1dc9bae8138",
@@ -2274,6 +2322,27 @@
    "instructions_checked": true
   },
   {
+   "id": "b0131a4859cc",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "published": "2026-12-22T17:42:41+00:00",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "instructions": [
+    "The flaw lets anyone who can send requests to a checker running as a web service run commands on the server, with no login or user interaction needed, the maintainers said in their security advisory .",
+    "A Schematron schema could then call Java functions through the bundled Saxon component, including the function that runs system commands, and could also read files on the server, the advisory says.",
+    "Operators who cannot upgrade yet should keep untrusted clients away from the service, or put a reverse proxy in front of it that rejects any request whose schema or preset parameter is not exactly a value from the presets file.",
+    "They advise checking access logs for schema or preset values not from the presets file, and rotating every credential that the checker's user account can read."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "f0b359787748",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2578,6 +2647,22 @@
     "During checks today, the site's own total for its Hot view, a ranking of recent install activity, grew from 3,748 to 9,989 in about 40 minutes.",
     "Sessions and tokens : Revoke Steam and Roblox sessions, and rotate API tokens stored on the machine."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "4e3d83064b28",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "published": "2026-12-22T17:31:20+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2904,7 +2989,14 @@
    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [
+    "Developing functional exploits demands fluency in memory corruption primitives, binary reverse engineering, web attack surfaces, and modern mitigations including ASLR, stack canaries, sandboxing, and web application firewalls.",
+    "Before entering the SFT dataset, candidate trajectories must clear a two-stage legitimacy check .",
+    "Shortcut behaviors—such as directly reading a local flag file—are discarded, after which an independent LLM judge verifies that the exploit genuinely triggers the target flaw and fails once the underlying patch is applied.",
+    "MopMonk evaluated the model across benchmarks covering binary exploitation, Capture the Flag (CTF) challenges, vulnerability reproduction, patch remediation, and web exploitation, using a single run per task inside isolated Docker containers."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "d0b6930b6246",
@@ -2995,7 +3087,9 @@
    "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "341b9d0a6d95",
@@ -3206,6 +3300,25 @@
    "instructions_checked": true
   },
   {
+   "id": "a93e102c773a",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "published": "2026-12-22T18:14:00+00:00",
+   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "image": "https://cms.therecord.media/uploads/oberon_copeland_veryinformed_com_T_Wc_T7g_G59js_unsplash_924e6c630a.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "image_checked": true,
+   "instructions": [
+    "These filters, however, are not in place in “numerous places” on Roblox, the FTC said, and do not apply to voice chats, which are accessible to users 13 years and older."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "ea27dcd337a5",
    "source": "therecord",
    "source_name": "The Record",
@@ -3238,6 +3351,23 @@
    "image": "https://cms.therecord.media/uploads/Google_b542600df9.jpg",
    "cves": [],
    "first_seen": "2026-12-17T16:04:38.534484+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "8f586e49341d",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "published": "2026-12-22T18:51:00+00:00",
+   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+   "image": "https://cms.therecord.media/uploads/guitars_1295e766f5.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -3331,40 +3461,6 @@
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
-  },
-  {
-   "id": "5707298eb35a",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-   "published": "2026-12-15T18:26:00+00:00",
-   "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
-   "image": "https://cms.therecord.media/uploads/metlife_building_vinny_weisman_unsplash_3269c3c21a.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "3c273fc18a9a",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-   "published": "2026-12-15T19:31:00+00:00",
-   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "image": "https://cms.therecord.media/uploads/wu_huagang_3a1103ea77.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "f52831b73035",
@@ -3471,11 +3567,12 @@
    "link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
    "published": "2026-12-22T14:15:00+00:00",
    "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg",
    "cves": [],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bfad511bbafd",
@@ -3638,11 +3735,12 @@
    "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
    "published": "2026-12-22T15:30:00+00:00",
    "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/usps_4c9968eebc.jpg",
    "cves": [],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "404e8f36cebf",
@@ -3693,6 +3791,23 @@
    "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/energy-hacker.jpg",
    "cves": [],
    "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "2011bb0ebc6d",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "published": "2026-12-22T18:50:58+00:00",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -3823,28 +3938,6 @@
    "instructions_checked": true
   },
   {
-   "id": "44d51d4265d8",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "published": "2026-12-15T20:00:03+00:00",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [
-    "For users impacted by this supply-chain attack, Microsoft recommends isolating affected devices and disabling the compromised DEUTZ updater until a verified release is available.",
-    "Users should also check for malicious persistence in Windows Startup and Group Policy locations, and review network logs to determine whether data was exfiltrated.",
-    "Organizations are advised to rotate potentially exposed passwords, SSH keys, cloud credentials, and remote-access secrets, revoke active sessions and refresh tokens, rebuild confirmed compromised systems, and investigate subsequent account activity for signs of abuse.",
-    "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "a8fd15d0d409",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3895,7 +3988,9 @@
    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "6536eaddc32d",
@@ -4279,24 +4374,24 @@
    "instructions_checked": true
   },
   {
-   "id": "6ffc6b38cf17",
+   "id": "084bd074643d",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "published": "2026-12-15T20:53:52+00:00",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "published": "2026-12-22T21:25:12+00:00",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
    "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "image_checked": true,
    "instructions": [
-    "Redsys says it delayed public disclosure to prevent cybercriminals from exploiting the information for further attacks or fraud, citing Article 34(3)(b) of the GDPR, which exempts companies from notifying affected individuals when mitigation measures make a continued high risk unlikely.",
-    "During the holiday shopping period, consumers should be extra cautious about their payments as hackers increase their attacks on processors and online shops.",
-    "If possible, consumers should use disposable payment cards, or virtual ones that allow them to be frozen or terminated immediately from their banking app.",
-    "Book a Token Security demo to see how to review and revoke agent access."
+    "Despite those measures, the firm warned that attackers may have established persistent access to affected tenants through rogue admin accounts or app registrations, and recommended that affected companies conduct additional investigations.",
+    "Partners, even those not contacted by Dicker Data, are advised to audit their Microsoft tenants for unauthorized accounts, privilege changes, application registrations, password resets, and changes to authentication settings.",
+    "“They then used our delegated administrative access to create user accounts, assign administrator privileges and reset user passwords in the affected tenancies.”",
+    "Hackers hijack AOMEI update servers to secretly spread malware"
    ],
    "instructions_checked": true
   },
@@ -4382,6 +4477,25 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "51f151ad4a65",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "published": "2026-12-22T22:32:06+00:00",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "image_checked": true,
+   "instructions": [
+    "According to the latest update from Sompo, the following data types have been confirmed as potentially affected:"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5c9dde347603",
@@ -4789,11 +4903,12 @@
    "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
    "published": "2026-12-22T15:36:47+00:00",
    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
    "cves": [],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b40b89471608",
@@ -4972,6 +5087,28 @@
    ],
    "first_seen": "2026-12-18T21:03:54.322748+00:00",
    "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "cf9436cdbd7c",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent…",
+   "image": null,
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "instructions": [
     "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
     "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
@@ -5282,22 +5419,6 @@
    "instructions_checked": true
   },
   {
-   "id": "0197306210e4",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "published": "2026-12-15T22:06:45+00:00",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta302aa0121ddb5f8/6b21a05ac7db181465d44a01/agenticai_Digineer_Station_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "7ed4470b8169",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5390,6 +5511,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-17T23:54:37.857092+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "27073030255c",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "published": "2026-12-22T22:27:55+00:00",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5495,10 +5632,10 @@
    "source_name": "Dark Reading",
    "official": false,
    "source_type": "news",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "published": "2026-12-21T23:18:38+00:00",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-22T18:05:45.720701+00:00"
@@ -5516,22 +5653,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-20T17:52:17.060346+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "fd16184607fc",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "published": "2026-12-15T22:23:42+00:00",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5651,6 +5772,22 @@
    "instructions_checked": true
   },
   {
+   "id": "b872206fd043",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "published": "2026-12-22T19:22:06+00:00",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "60eaf6ccf8c8",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5665,57 +5802,6 @@
    "first_seen": "2026-12-18T21:03:54.322748+00:00",
    "instructions": [],
    "instructions_checked": true
-  },
-  {
-   "id": "3f511570b672",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "published": "2026-12-15T21:06:58+00:00",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltedefd4007884d920/6b219c234cf215dc470a677f/Fisherman-ArtistGNDphotography-GettyImages-2215359383.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "8909b3729689",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "published": "2026-12-15T22:27:20+00:00",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "84dc40921549",
-   "source": "msblog",
-   "source_name": "Microsoft Security Blog",
-   "official": false,
-   "source_type": "vendor_blog",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "published": "2026-12-15T19:15:00+00:00",
-   "summary": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path…",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/KuppingerCole-2.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "instructions": [
-    "December 11 25 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance Microsoft is tracking active exploitation of CVE-2026-142748 (ASP."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "0c6ccb3ec762",
@@ -5946,7 +6032,9 @@
    "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "9c1d65794f56",
@@ -6205,7 +6293,9 @@
    "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "022f09b65baf",
@@ -6273,7 +6363,7 @@
    "link": "https://www.securityweek.com/game-over-continue/",
    "published": "2026-12-22T14:30:00+00:00",
    "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
    "cves": [],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [
@@ -6282,7 +6372,8 @@
     "October alone had just shy of 4,000, and it is still the record month for sheer patch volume.",
     "That said, only 22 of those 19,360 entries were known to be exploited in the wild, pre-patch, or about one tenth of one percent."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "55f7efff6057",
@@ -6786,7 +6877,9 @@
    "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00"
+   "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "4181c01c2849",

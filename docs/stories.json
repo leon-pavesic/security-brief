@@ -1,6 +1,16 @@
 {
  "stories": [
   {
+   "id": "cf9436cdbd7c",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories, SecurityWeek, The Hacker News",
+   "url": "story/cf9436cdbd7c.html"
+  },
+  {
    "id": "399e2435fe2b",
    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
    "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls…",
@@ -21,16 +31,6 @@
    "url": "story/bded8154ecec.html"
   },
   {
-   "id": "21bd7aa4c1f7",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "22 Dec 2026, 10:05 UTC",
-   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
-   "url": "story/21bd7aa4c1f7.html"
-  },
-  {
    "id": "bd106659f970",
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS…",
@@ -39,36 +39,6 @@
    "date": "17 Dec 2026, 05:16 UTC",
    "sources": "The Hacker News, BleepingComputer, SecurityWeek",
    "url": "story/bd106659f970.html"
-  },
-  {
-   "id": "c738d75e21f6",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 11:04 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
-   "url": "story/c738d75e21f6.html"
-  },
-  {
-   "id": "e20f692d93d6",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 05:21 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e20f692d93d6.html"
-  },
-  {
-   "id": "4c83a0ad4a3d",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 14:27 UTC",
-   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
-   "url": "story/4c83a0ad4a3d.html"
   },
   {
    "id": "73d77e45cf9b",
@@ -91,24 +61,14 @@
    "url": "story/4ce86ff39466.html"
   },
   {
-   "id": "76687b0fff96",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it…",
+   "id": "c738d75e21f6",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
    "priority": "Critical",
    "category": "Patch Radar",
-   "date": "18 Dec 2026, 17:44 UTC",
-   "sources": "The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/76687b0fff96.html"
-  },
-  {
-   "id": "018756289380",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "17 Dec 2026, 11:53 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
-   "url": "story/018756289380.html"
+   "date": "18 Dec 2026, 11:04 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/c738d75e21f6.html"
   },
   {
    "id": "922b219737d5",
@@ -131,6 +91,26 @@
    "url": "story/8d286c5d2a39.html"
   },
   {
+   "id": "084bd074643d",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments…",
+   "priority": "High",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 21:25 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/084bd074643d.html"
+  },
+  {
+   "id": "76687b0fff96",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "18 Dec 2026, 17:44 UTC",
+   "sources": "The Hacker News",
+   "url": "story/76687b0fff96.html"
+  },
+  {
    "id": "52eb28b41ea4",
    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
    "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping…",
@@ -151,6 +131,26 @@
    "url": "story/3a41d3cb0e15.html"
   },
   {
+   "id": "018756289380",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 11:53 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/018756289380.html"
+  },
+  {
+   "id": "b0131a4859cc",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 17:42 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b0131a4859cc.html"
+  },
+  {
    "id": "fa2ba818e09e",
    "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
    "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in…",
@@ -159,6 +159,16 @@
    "date": "22 Dec 2026, 12:26 UTC",
    "sources": "SecurityWeek",
    "url": "story/fa2ba818e09e.html"
+  },
+  {
+   "id": "21bd7aa4c1f7",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 10:05 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/21bd7aa4c1f7.html"
   },
   {
    "id": "cee293d629be",
@@ -221,6 +231,16 @@
    "url": "story/3749dfefdf53.html"
   },
   {
+   "id": "4e3d83064b28",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "22 Dec 2026, 17:31 UTC",
+   "sources": "The Hacker News",
+   "url": "story/4e3d83064b28.html"
+  },
+  {
    "id": "b40b89471608",
    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data…",
@@ -231,14 +251,14 @@
    "url": "story/b40b89471608.html"
   },
   {
-   "id": "9da74197be35",
-   "title": "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
-   "summary": "Information published.",
+   "id": "b9d260d346e0",
+   "title": "Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome",
+   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome…",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "22 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/9da74197be35.html"
+   "url": "story/b9d260d346e0.html"
   },
   {
    "id": "5c9dde347603",
@@ -271,16 +291,6 @@
    "url": "story/abccb1d5f0ad.html"
   },
   {
-   "id": "dfc95b7439e7",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 18:53 UTC",
-   "sources": "The Hacker News",
-   "url": "story/dfc95b7439e7.html"
-  },
-  {
    "id": "ad4e33f9e9d7",
    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
    "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited…",
@@ -309,6 +319,46 @@
    "date": "17 Dec 2026, 01:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/25817a02b56c.html"
+  },
+  {
+   "id": "51f151ad4a65",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 22:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/51f151ad4a65.html"
+  },
+  {
+   "id": "27073030255c",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 22:27 UTC",
+   "sources": "Dark Reading",
+   "url": "story/27073030255c.html"
+  },
+  {
+   "id": "8f586e49341d",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 18:51 UTC",
+   "sources": "The Record",
+   "url": "story/8f586e49341d.html"
+  },
+  {
+   "id": "a93e102c773a",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "22 Dec 2026, 18:14 UTC",
+   "sources": "The Record",
+   "url": "story/a93e102c773a.html"
   },
   {
    "id": "d64fa61346b3",
@@ -371,24 +421,14 @@
    "url": "story/3b27e6fce4fe.html"
   },
   {
-   "id": "0453a29beff9",
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "id": "dfc95b7439e7",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 21:48 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0453a29beff9.html"
-  },
-  {
-   "id": "4dd8e20cb6ef",
-   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-   "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 21:20 UTC",
-   "sources": "The Record",
-   "url": "story/4dd8e20cb6ef.html"
+   "date": "21 Dec 2026, 18:53 UTC",
+   "sources": "The Hacker News",
+   "url": "story/dfc95b7439e7.html"
   },
   {
    "id": "a9305b21338c",
@@ -491,14 +531,14 @@
    "url": "story/f52831b73035.html"
   },
   {
-   "id": "84dc40921549",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "summary": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents…",
+   "id": "2011bb0ebc6d",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "15 Dec 2026, 19:15 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/84dc40921549.html"
+   "date": "22 Dec 2026, 18:50 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/2011bb0ebc6d.html"
   },
   {
    "id": "dfc21351ab94",
@@ -509,6 +549,26 @@
    "date": "22 Dec 2026, 16:20 UTC",
    "sources": "The Record",
    "url": "story/dfc21351ab94.html"
+  },
+  {
+   "id": "7f901a65da50",
+   "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/7f901a65da50.html"
+  },
+  {
+   "id": "183417044604",
+   "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/183417044604.html"
   },
   {
    "id": "c13c539a8623",
@@ -572,8 +632,8 @@
   },
   {
    "id": "cf3c713a18ac",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "priority": "Standard",
    "category": "AI Risk Lab",
    "date": "21 Dec 2026, 23:18 UTC",
@@ -581,24 +641,24 @@
    "url": "story/cf3c713a18ac.html"
   },
   {
-   "id": "4280acacd89b",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
+   "id": "0453a29beff9",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "21 Dec 2026, 21:02 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/4280acacd89b.html"
+   "category": "Attacks & Breaches",
+   "date": "21 Dec 2026, 21:48 UTC",
+   "sources": "Dark Reading",
+   "url": "story/0453a29beff9.html"
   },
   {
-   "id": "58779bbaf7ae",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+   "id": "4dd8e20cb6ef",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "21 Dec 2026, 19:02 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/58779bbaf7ae.html"
+   "category": "Attacks & Breaches",
+   "date": "21 Dec 2026, 21:20 UTC",
+   "sources": "The Record",
+   "url": "story/4dd8e20cb6ef.html"
   },
   {
    "id": "facaf60185df",
@@ -781,6 +841,16 @@
    "url": "story/d48dfdfb3e97.html"
   },
   {
+   "id": "b872206fd043",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 19:22 UTC",
+   "sources": "Dark Reading",
+   "url": "story/b872206fd043.html"
+  },
+  {
    "id": "3e9c6ee4d100",
    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
    "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
@@ -891,44 +961,24 @@
    "url": "story/c529b7d71ebb.html"
   },
   {
-   "id": "1e371e8b2f04",
-   "title": "Samba-Schwachstelle CVE-2026-125632",
-   "summary": "Alle Samba-Versionen weisen bei Standardeinstellungen ab Version 3.4.0 eine kritische Schwachstelle CVE-2026-125632 (CVSS 3.1 Base Score 9,8) auf. Die Schwachstelle…",
+   "id": "4280acacd89b",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "21 Dec 2026, 22:53 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/1e371e8b2f04.html"
+   "category": "AI Risk Lab",
+   "date": "21 Dec 2026, 21:02 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4280acacd89b.html"
   },
   {
-   "id": "8aac241eac87",
-   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "id": "58779bbaf7ae",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 19:31 UTC",
-   "sources": "Dark Reading",
-   "url": "story/8aac241eac87.html"
-  },
-  {
-   "id": "9adcd3568737",
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 18:33 UTC",
-   "sources": "The Hacker News",
-   "url": "story/9adcd3568737.html"
-  },
-  {
-   "id": "9559a4de8ece",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "21 Dec 2026, 18:09 UTC",
-   "sources": "The Hacker News",
-   "url": "story/9559a4de8ece.html"
+   "category": "AI Risk Lab",
+   "date": "21 Dec 2026, 19:02 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/58779bbaf7ae.html"
   },
   {
    "id": "596c2159ca00",
@@ -1421,54 +1471,44 @@
    "url": "story/1a7483ef2441.html"
   },
   {
-   "id": "8909b3729689",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "id": "1e371e8b2f04",
+   "title": "Samba-Schwachstelle CVE-2026-125632",
+   "summary": "Alle Samba-Versionen weisen bei Standardeinstellungen ab Version 3.4.0 eine kritische Schwachstelle CVE-2026-125632 (CVSS 3.1 Base Score 9,8) auf. Die Schwachstelle…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "21 Dec 2026, 22:53 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/1e371e8b2f04.html"
+  },
+  {
+   "id": "8aac241eac87",
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 22:27 UTC",
+   "date": "21 Dec 2026, 19:31 UTC",
    "sources": "Dark Reading",
-   "url": "story/8909b3729689.html"
+   "url": "story/8aac241eac87.html"
   },
   {
-   "id": "fd16184607fc",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "15 Dec 2026, 22:23 UTC",
-   "sources": "Dark Reading",
-   "url": "story/fd16184607fc.html"
-  },
-  {
-   "id": "3f511570b672",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "id": "9adcd3568737",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 21:06 UTC",
-   "sources": "Dark Reading",
-   "url": "story/3f511570b672.html"
+   "date": "21 Dec 2026, 18:33 UTC",
+   "sources": "The Hacker News",
+   "url": "story/9adcd3568737.html"
   },
   {
-   "id": "6ffc6b38cf17",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+   "id": "9559a4de8ece",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 20:53 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/6ffc6b38cf17.html"
-  },
-  {
-   "id": "5707298eb35a",
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 18:26 UTC",
-   "sources": "The Record",
-   "url": "story/5707298eb35a.html"
+   "category": "Patch Radar",
+   "date": "21 Dec 2026, 18:09 UTC",
+   "sources": "The Hacker News",
+   "url": "story/9559a4de8ece.html"
   },
   {
    "id": "31472bf1e922",
@@ -1871,16 +1911,6 @@
    "url": "story/2521ae12e0fd.html"
   },
   {
-   "id": "44d51d4265d8",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 20:00 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/44d51d4265d8.html"
-  },
-  {
    "id": "e31a255f46a9",
    "title": "Senate approves FISA renewal, sending it to Trump",
    "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of…",
@@ -2211,6 +2241,16 @@
    "url": "story/20121af2d2fe.html"
   },
   {
+   "id": "4c83a0ad4a3d",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "17 Dec 2026, 14:27 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4c83a0ad4a3d.html"
+  },
+  {
    "id": "7df030751b5e",
    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to…",
@@ -2479,26 +2519,6 @@
    "date": "16 Dec 2026, 01:00 UTC",
    "sources": "Dark Reading",
    "url": "story/46a428503bb9.html"
-  },
-  {
-   "id": "0197306210e4",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 22:06 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0197306210e4.html"
-  },
-  {
-   "id": "3c273fc18a9a",
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "15 Dec 2026, 19:31 UTC",
-   "sources": "The Record",
-   "url": "story/3c273fc18a9a.html"
   }
  ]
 }
