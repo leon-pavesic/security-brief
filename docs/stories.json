@@ -21,16 +21,6 @@
    "url": "story/399e2435fe2b.html"
   },
   {
-   "id": "bded8154ecec",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 15:28 UTC",
-   "sources": "BleepingComputer, SecurityWeek, The Hacker News",
-   "url": "story/bded8154ecec.html"
-  },
-  {
    "id": "bd106659f970",
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS…",
@@ -71,14 +61,14 @@
    "url": "story/c738d75e21f6.html"
   },
   {
-   "id": "922b219737d5",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including…",
+   "id": "d99de7097230",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other…",
    "priority": "High",
-   "category": "Patch Radar",
-   "date": "21 Dec 2026, 03:53 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/922b219737d5.html"
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 08:06 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d99de7097230.html"
   },
   {
    "id": "084bd074643d",
@@ -89,6 +79,16 @@
    "date": "22 Dec 2026, 21:25 UTC",
    "sources": "BleepingComputer",
    "url": "story/084bd074643d.html"
+  },
+  {
+   "id": "922b219737d5",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "21 Dec 2026, 03:53 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/922b219737d5.html"
   },
   {
    "id": "76687b0fff96",
@@ -131,6 +131,16 @@
    "url": "story/018756289380.html"
   },
   {
+   "id": "9a35b8d8d09e",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under…",
+   "priority": "High",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 03:35 UTC",
+   "sources": "Microsoft Security Blog, The Hacker News",
+   "url": "story/9a35b8d8d09e.html"
+  },
+  {
    "id": "b0131a4859cc",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML…",
@@ -149,16 +159,6 @@
    "date": "22 Dec 2026, 12:26 UTC",
    "sources": "SecurityWeek",
    "url": "story/fa2ba818e09e.html"
-  },
-  {
-   "id": "21bd7aa4c1f7",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "22 Dec 2026, 10:05 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/21bd7aa4c1f7.html"
   },
   {
    "id": "cee293d629be",
@@ -211,14 +211,14 @@
    "url": "story/d8320cc8fcca.html"
   },
   {
-   "id": "3749dfefdf53",
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese…",
+   "id": "bded8154ecec",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and…",
    "priority": "High",
    "category": "Patch Radar",
-   "date": "16 Dec 2026, 10:32 UTC",
-   "sources": "The Record",
-   "url": "story/3749dfefdf53.html"
+   "date": "16 Dec 2026, 15:28 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/bded8154ecec.html"
   },
   {
    "id": "4e3d83064b28",
@@ -271,6 +271,16 @@
    "url": "story/45768f51e97c.html"
   },
   {
+   "id": "21bd7aa4c1f7",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 10:05 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/21bd7aa4c1f7.html"
+  },
+  {
    "id": "ad4e33f9e9d7",
    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
    "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited…",
@@ -299,6 +309,56 @@
    "date": "17 Dec 2026, 01:34 UTC",
    "sources": "BleepingComputer",
    "url": "story/25817a02b56c.html"
+  },
+  {
+   "id": "00e330a8dc9f",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 09:15 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/00e330a8dc9f.html"
+  },
+  {
+   "id": "3645aa37409d",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 08:30 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/3645aa37409d.html"
+  },
+  {
+   "id": "eb5fb3dc2162",
+   "title": "Sicherheits-News – Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)",
+   "summary": "Derzeit sitze ich fassungslos hier und denke \"Herr, lass abschalten\", Cybersecurity-mäßig brennt die Hütte lichterloh. Über die Starface-Telefonanlagen-Kompromittierung…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 07:04 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/eb5fb3dc2162.html"
+  },
+  {
+   "id": "8e0376cbfef9",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "23 Dec 2026, 06:47 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/8e0376cbfef9.html"
+  },
+  {
+   "id": "85955e349144",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "summary": "On December 17, 2026, the Node.js project disclosed CVE-2026-143945, a critical memory corruption vulnerability affecting the JSON.parse() function in Node.js 26. The…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "23 Dec 2026, 02:43 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/85955e349144.html"
   },
   {
    "id": "51f151ad4a65",
@@ -369,36 +429,6 @@
    "date": "22 Dec 2026, 11:52 UTC",
    "sources": "SecurityWeek",
    "url": "story/6cbf07ebfed7.html"
-  },
-  {
-   "id": "d036d4c5678e",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 09:01 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/d036d4c5678e.html"
-  },
-  {
-   "id": "6897a54dd161",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "22 Dec 2026, 08:51 UTC",
-   "sources": "The Hacker News",
-   "url": "story/6897a54dd161.html"
-  },
-  {
-   "id": "abccb1d5f0ad",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "22 Dec 2026, 02:28 UTC",
-   "sources": "The Hacker News",
-   "url": "story/abccb1d5f0ad.html"
   },
   {
    "id": "dfc95b7439e7",
@@ -511,6 +541,16 @@
    "url": "story/f52831b73035.html"
   },
   {
+   "id": "053a350f4aa9",
+   "title": "Sicherheitslücke in Starface (Telefonanlagen): Anlagen möglicherweise kompromittiert",
+   "summary": "Äußerst unschöne Überraschung für Betreiber und Administratoren von Starface-Telefonanlagen. Es gibt eine schwere Sicherheitslücke (Backdoor) in deren Software, so dass…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 23:05 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/053a350f4aa9.html"
+  },
+  {
    "id": "2011bb0ebc6d",
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
@@ -591,14 +631,24 @@
    "url": "story/1d74cd32766a.html"
   },
   {
-   "id": "2dc527aa66fe",
-   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
-   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over…",
+   "id": "d036d4c5678e",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums…",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "22 Dec 2026, 09:36 UTC",
-   "sources": "Graham Cluley, The Record",
-   "url": "story/2dc527aa66fe.html"
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 09:01 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d036d4c5678e.html"
+  },
+  {
+   "id": "6897a54dd161",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 08:51 UTC",
+   "sources": "The Hacker News",
+   "url": "story/6897a54dd161.html"
   },
   {
    "id": "3b27e6fce4fe",
@@ -679,26 +729,6 @@
    "date": "21 Dec 2026, 11:30 UTC",
    "sources": "Dark Reading",
    "url": "story/3b559a864c9c.html"
-  },
-  {
-   "id": "87a8c49ee22c",
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 09:50 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/87a8c49ee22c.html"
-  },
-  {
-   "id": "6943de7bd0b9",
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
-   "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 08:26 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/6943de7bd0b9.html"
   },
   {
    "id": "7174ad189a40",
@@ -801,14 +831,24 @@
    "url": "story/13cb8a387c28.html"
   },
   {
-   "id": "d48dfdfb3e97",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute…",
+   "id": "38749b4077a4",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "16 Dec 2026, 18:15 UTC",
-   "sources": "BleepingComputer, The Hacker News",
-   "url": "story/d48dfdfb3e97.html"
+   "date": "23 Dec 2026, 09:22 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/38749b4077a4.html"
+  },
+  {
+   "id": "e5428efaa32f",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "23 Dec 2026, 08:21 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e5428efaa32f.html"
   },
   {
    "id": "b872206fd043",
@@ -901,14 +941,14 @@
    "url": "story/34a0837d72df.html"
   },
   {
-   "id": "bc872b7ed567",
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group…",
+   "id": "2dc527aa66fe",
+   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 07:33 UTC",
-   "sources": "The Hacker News",
-   "url": "story/bc872b7ed567.html"
+   "category": "Industry & Research",
+   "date": "22 Dec 2026, 09:36 UTC",
+   "sources": "Graham Cluley, The Record",
+   "url": "story/2dc527aa66fe.html"
   },
   {
    "id": "9643fec95523",
@@ -1041,14 +1081,24 @@
    "url": "story/6db80059b48f.html"
   },
   {
-   "id": "1834648a13ab",
-   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-   "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI…",
+   "id": "87a8c49ee22c",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "21 Dec 2026, 08:37 UTC",
+   "category": "Attacks & Breaches",
+   "date": "21 Dec 2026, 09:50 UTC",
    "sources": "SecurityWeek",
-   "url": "story/1834648a13ab.html"
+   "url": "story/87a8c49ee22c.html"
+  },
+  {
+   "id": "6943de7bd0b9",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "21 Dec 2026, 08:26 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/6943de7bd0b9.html"
   },
   {
    "id": "4c1e91f01a2e",
@@ -1351,6 +1401,16 @@
    "url": "story/ab60c85c03ff.html"
   },
   {
+   "id": "d48dfdfb3e97",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "16 Dec 2026, 18:15 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d48dfdfb3e97.html"
+  },
+  {
    "id": "6d181fbae688",
    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
    "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI…",
@@ -1411,34 +1471,14 @@
    "url": "story/caa85775738d.html"
   },
   {
-   "id": "5f79b1219512",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 09:30 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/5f79b1219512.html"
-  },
-  {
-   "id": "cebddd228adc",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 08:29 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/cebddd228adc.html"
-  },
-  {
-   "id": "1a7483ef2441",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group…",
+   "id": "bc872b7ed567",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 07:19 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/1a7483ef2441.html"
+   "date": "22 Dec 2026, 07:33 UTC",
+   "sources": "The Hacker News",
+   "url": "story/bc872b7ed567.html"
   },
   {
    "id": "42169fa881ff",
@@ -1581,14 +1621,14 @@
    "url": "story/993e626fc65e.html"
   },
   {
-   "id": "f22b26f96187",
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade…",
+   "id": "1834648a13ab",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI…",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "21 Dec 2026, 07:27 UTC",
-   "sources": "The Hacker News",
-   "url": "story/f22b26f96187.html"
+   "category": "AI Risk Lab",
+   "date": "21 Dec 2026, 08:37 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/1834648a13ab.html"
   },
   {
    "id": "2bccd7938749",
@@ -1881,24 +1921,14 @@
    "url": "story/022f09b65baf.html"
   },
   {
-   "id": "a8fd15d0d409",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial…",
+   "id": "f22b26f96187",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 09:34 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/a8fd15d0d409.html"
-  },
-  {
-   "id": "2521ae12e0fd",
-   "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
-   "summary": "Information published.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "16 Dec 2026, 05:35 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/2521ae12e0fd.html"
+   "category": "Industry & Research",
+   "date": "21 Dec 2026, 07:27 UTC",
+   "sources": "The Hacker News",
+   "url": "story/f22b26f96187.html"
   },
   {
    "id": "e31a255f46a9",
@@ -2479,26 +2509,6 @@
    "date": "16 Dec 2026, 11:08 UTC",
    "sources": "SecurityWeek",
    "url": "story/55f7efff6057.html"
-  },
-  {
-   "id": "c8ae27052736",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "16 Dec 2026, 07:14 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c8ae27052736.html"
-  },
-  {
-   "id": "9afa20649552",
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "16 Dec 2026, 07:00 UTC",
-   "sources": "The Record",
-   "url": "story/9afa20649552.html"
   }
  ]
 }

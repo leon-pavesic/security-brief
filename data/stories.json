@@ -146,6 +146,42 @@
    "instructions_checked": true
   },
   {
+   "id": "eb5fb3dc2162",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Sicherheits-News – Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)",
+   "link": "https://borncity.com/blog/2026/12/23/sicherheits-news-sammelbeitrag-zum-23-12-2026-toom-digicert-m365-etc/",
+   "published": "2026-12-23T07:04:15+00:00",
+   "summary": "Derzeit sitze ich fassungslos hier und denke \"Herr, lass abschalten\", Cybersecurity-mäßig brennt die Hütte lichterloh. Über die Starface-Telefonanlagen-Kompromittierung habe ich berichtet. Bei Toom brennt es, DigiCert hatte einen Kreditkarten-Skimmer auf seinen Seiten, Apple drückt den Alarm-Knopf und so weiter. Hier…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Diese Lücke wurde zwar in älteren PHP Versionen (<8.5) durch einen Workaround behoben, dieser Workaround war jedoch nach dem aktuellen Stand nicht vollständig sicher."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "053a350f4aa9",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Sicherheitslücke in Starface (Telefonanlagen): Anlagen möglicherweise kompromittiert",
+   "link": "https://borncity.com/blog/2026/12/23/sicherheitsluecke-in-starface-telefonanlagen-anlagen-moeglicherweise-kompromittiert/",
+   "published": "2026-12-22T23:05:50+00:00",
+   "summary": "Äußerst unschöne Überraschung für Betreiber und Administratoren von Starface-Telefonanlagen. Es gibt eine schwere Sicherheitslücke (Backdoor) in deren Software, so dass die Telefonanlagen in deren Cloud oder On-Premises-Installationen kompromittiert werden können. Angriffe per Internet finden seit Sonntag, den 20…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "a7fa6db1575b",
    "source": "grahamcluley",
    "source_name": "Graham Cluley",
@@ -521,44 +557,6 @@
    "instructions_checked": true
   },
   {
-   "id": "542d8be01716",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141683: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
-   "published": "2026-12-16T05:34:43+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141683"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "0c7313e64785",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141685: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
-   "published": "2026-12-16T05:34:48+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141685"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "af5d7206c02e",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -632,44 +630,6 @@
    "instructions_checked": true
   },
   {
-   "id": "51722ff03662",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141717: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
-   "published": "2026-12-16T05:34:54+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141717"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "2daa28556eea",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141724: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
-   "published": "2026-12-16T05:35:02+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141724"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "0eb97db4f5ad",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -707,25 +667,6 @@
    "instructions_checked": true
   },
   {
-   "id": "5827a5f223d4",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141752: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
-   "published": "2026-12-16T05:35:09+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141752"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "020d45bf63a3",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -744,25 +685,6 @@
    "instructions_checked": true
   },
   {
-   "id": "f88ea5f3edeb",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141765: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765",
-   "published": "2026-12-16T05:35:15+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141765"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "4807d120a7be",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -777,25 +699,6 @@
     "CVE-2026-141766"
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "2521ae12e0fd",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
-   "published": "2026-12-16T05:35:23+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141770"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
    "instructions": [],
    "instructions_checked": true
   },
@@ -869,25 +772,6 @@
     "CVE-2026-141823"
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "c92e48880946",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141830: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830",
-   "published": "2026-12-16T05:35:28+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141830"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -1000,26 +884,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "dcef87049c9c",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141875: Use after free",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
-   "published": "2026-12-16T05:35:34+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141875"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "43e060ed01ac",
@@ -1037,7 +903,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "1851ee0aee54",
@@ -1055,7 +922,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "dac574b9c000",
@@ -1073,7 +941,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bc2cc9cefeb9",
@@ -1091,7 +960,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "921a92ace929",
@@ -1184,25 +1054,6 @@
     "CVE-2026-141908"
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "e464c12ae83f",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-148062: Missing authorization",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062",
-   "published": "2026-12-16T05:39:30+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-148062"
-   ],
-   "first_seen": "2026-12-16T03:39:28.988300+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -1856,27 +1707,6 @@
    "instructions_checked": true
   },
   {
-   "id": "14465fb702c6",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "published": "2026-12-16T06:26:32+00:00",
-   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "The exact patched build numbers are not in the public advisory.",
-    "Oracle's security advisory rates the flaw 9.8 out of 10, critical, and says an attacker needs no login and no user interaction.",
-    "Trend Micro's Zero Day Initiative, which received the report and passed it to the vendor, traces the flaw in its technical advisory to the way XML DB reads the authorization header.",
-    "The advisory lists the attack as arriving over HTTPS, but the researchers reached the same code through the ordinary database listener on TCP port 1521, so a server with no separate web port can still be exposed."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d5942b39bff0",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2040,29 +1870,6 @@
     "\"We have identified exploitation activity affecting a limited number of ESG appliances,\" Barracuda confirmed in an advisory this week.",
     "Rounding off the list is a critical-rated missing authorization flaw in the Drupal core JSON:API module ( CVE-2026-154269 , CVSS score: 5.3) that an unauthenticated remote attacker could exploit to access and disclose information that should otherwise be restricted.",
     "\"Sites that use another web services module (such as GraphQL) should ensure they install the latest security updates for those modules as well.\""
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "7241a00f6fb4",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "published": "2026-12-16T05:46:48+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "If immediate patching to version 12.9.0 or later is not possible, it's advised to set enableViewStateMac=\"true\" in \"WebStudio/Web.config\" and add a <machineKey> element with a randomly generated validation key and decryption key that is unique to the server, followed by restarting the service.",
-    "Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the necessary fixes by December 18, 2026, to safeguard their networks against the threat.",
-    "Microsoft .NET Framework 4.5.2 and later ignore that setting and enforce signing anyway.",
-    "In February 2024, the company announced plans to remove BinaryFormatter in .NET 9, while giving the option to opt-in via flags for backward compatibility."
    ],
    "instructions_checked": true
   },
@@ -2386,13 +2193,32 @@
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
    "published": "2026-12-22T14:53:38+00:00",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a…",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
    "cves": [],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [
     "The commit, made to \"pymilvus/__init__.py,\" added over 160 lines under the guise of a \"module initialization update.\"",
     "\"The people reusing ARTEX's code have changed it quickly, and some now deliberately remove the identifiers that defenders search for,\" ReliaQuest said ."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d99de7097230",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "published": "2026-12-23T08:06:55+00:00",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "instructions": [
+    "Replace the credentials that were supplied to the service at each connected system, email and identity first, and remove the old ones.",
+    "However, our investigation is ongoing, and we will update this article if our understanding changes.\""
    ],
    "instructions_checked": true
   },
@@ -2478,26 +2304,6 @@
     "It's also advised to take the management interface off the internet and rotate secrets if indicators of compromise (IoCs) are detected.",
     "It's worth noting that updating FortiWeb instances closes the vulnerability but does not remove the backdoor accounts that have already been planted on the device.",
     "CISA has also added the flaw to its KEV catalog, giving federal agencies time till December 19, 2026, to update their instances."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "33b1db43646d",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "published": "2026-12-16T10:24:02+00:00",
-   "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "The fact that attackers managed to weaponize the flaw within a month despite the lack of a public exploit indicates how the gap between SAP Patch Day and exploitation keeps shrinking, Perez-Etchegoyen added."
    ],
    "instructions_checked": true
   },
@@ -2722,26 +2528,6 @@
    "first_seen": "2026-12-16T22:35:44.496662+00:00",
    "instructions": [
     "This includes an antivirus/endpoint detection and response (AV/EDR) killer module that uses a signed Jiangmin driver to disable security programs, and a cryptor module that terminates database processes, encrypts files, and removes shadow copies."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "c8ae27052736",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "published": "2026-12-16T07:14:09+00:00",
-   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "The exact initial access vector used to deliver the wiper is unclear, and it's also unknown how the malware was executed on the host, as it's not signed and would be blocked by UEFI Secure Boot, a mechanism that should be enabled by default on systems shipped with Windows 10 or Windows 11.",
-    "There are no signs of potential exploitation that would enable the attackers to circumvent the UEFI Secure Boot feature on the compromised systems.",
-    "That having said, the end goal of the malware is straightforward in that it rewrites all block devices on the system with random data generated using the RDRAND CPU instruction."
    ],
    "instructions_checked": true
   },
@@ -3050,6 +2836,27 @@
    "cves": [],
    "first_seen": "2026-12-22T11:23:09.740671+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "e5428efaa32f",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "published": "2026-12-23T08:21:46+00:00",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "instructions": [
+    "The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.",
+    "The announcement does not say how many chats have the upgrade so far.",
+    "Recent AI-assisted cryptanalysis has reduced the estimated security margins of today's encryption standards, it said in its migration update , adding that this does not mean such attacks can break encryption today.",
+    "The company has picked ML-KEM for establishing encryption keys and ML-DSA for digital signatures, though the update does not say which design the WhatsApp rollout itself uses."
+   ],
    "instructions_checked": true
   },
   {
@@ -3393,26 +3200,6 @@
    "instructions_checked": true
   },
   {
-   "id": "9afa20649552",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-   "published": "2026-12-16T07:00:00+00:00",
-   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
-   "image": "https://cms.therecord.media/uploads/shai_pal_L_Jzggytty_MQ_unsplash_359e2f4185.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "RandReaper also lacks a trusted digital signature, meaning it should normally be blocked by Secure Boot, a security feature enabled by default on most computers with Windows 10 or Windows 11 that prevents untrusted software from running during startup.",
-    "The software the hackers used to install RandReaper contained flaws and failed to properly deploy the malware on compromised computers."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "eb8595599a0a",
    "source": "therecord",
    "source_name": "The Record",
@@ -3688,25 +3475,6 @@
    "instructions_checked": true
   },
   {
-   "id": "3749dfefdf53",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "link": "https://therecord.media/trend-micro-nemesiis-breach",
-   "published": "2026-12-16T10:32:00+00:00",
-   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_16_at_10_28_18_1afdb91bc9.png",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "The company said it had reset the affected passwords, was contacting customers and had detected no unauthorized logins using the stolen credentials."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "3e9c6ee4d100",
    "source": "therecord",
    "source_name": "The Record",
@@ -3958,25 +3726,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a8fd15d0d409",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "published": "2026-12-16T09:34:00+00:00",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\"",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Allstate.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "21bd7aa4c1f7",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4078,28 +3827,6 @@
     "If a scan returns an unsatisfactory result, organizations then should harden the system prompt, deploy targeted guardrails, and continuously rescan to ensure that the chatbot is now acting according to company policy."
    ],
    "instructions_checked": true
-  },
-  {
-   "id": "cebddd228adc",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "published": "2026-12-16T08:29:14+00:00",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "\"Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable,\" the cybersecurity agency says.",
-    "The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaw to the Known Exploited Vulnerabilities (KEV) catalog in June 2023 and gave federal agencies three weeks to apply the patch or stop using the product.",
-    "In a Tuesday update to its list of actively exploited vulnerabilities, CISA said CVE-2023-20867 is now known to be used in ransomware campaigns but didn't provide more details about these attacks.",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "bded8154ecec",
@@ -4481,25 +4208,6 @@
    "instructions_checked": true
   },
   {
-   "id": "1a7483ef2441",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "published": "2026-12-16T07:19:18+00:00",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/MetLife-HQ.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
-   "instructions": [
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "51f151ad4a65",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4604,6 +4312,23 @@
     "OMEGA also recommends that customers monitor their MyOmega accounts for suspicious activity and change their passwords there, as well as on other online accounts where they may be using the same credentials.",
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "3645aa37409d",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "published": "2026-12-23T08:30:49+00:00",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -5921,6 +5646,51 @@
    "instructions_checked": true
   },
   {
+   "id": "85955e349144",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "published": "2026-12-23T02:43:08+00:00",
+   "summary": "On December 17, 2026, the Node.js project disclosed CVE-2026-143945, a critical memory corruption vulnerability affecting the JSON.parse() function in Node.js 26. The vulnerability allows unauthenticated attackers to crash affected applications and, under specific conditions, execute code on the server. Attackers need…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Malware-ransomware-1.jpg",
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Although the Node.js project released version 26.15.1 as a routine update on December 17, 2026, it subsequently issued a notice urging users to apply it as a security update without delay.",
+    "Organizations should prioritize internet-facing Node.js applications that accept JSON from unauthenticated users, particularly those supporting business-critical services.",
+    "Upgrade Node.js 26 to version 26.15.1 or later and Node.js 27 alpha builds to 27.0.0-alpha.0.4.0 or later, restart every Node.js process, and rebuild containers that use a vulnerable base image.",
+    "The application must return the parsed JSON in its HTTP response, as is or wrapped in another object, so that the attacker controls the size of the response."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "9a35b8d8d09e",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "published": "2026-12-23T03:35:12+00:00",
+   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under Microsoft Entra ID tenants. Ivanti has confirmed that a database storing credentials that customers shared with Ivanti IT Service Management (ITSM) was…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-36.webp",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "instructions": [
+    "Ivanti’s advisory recommends rotating the credentials stored in Ivanti ITSM, starting with email and collaboration, and identity and access management integrations.",
+    "Organizations should investigate and remove any unauthorized access because the affected applications are registered in their own Microsoft Entra ID tenants and cannot be disabled or have their credentials rotated by Ivanti.",
+    "The following timeline combines what Microsoft observed with dates from Ivanti’s security advisory.",
+    "December 20, 2026: According to Ivanti’s advisory , Ivanti begins observing activity in additional environments."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "2328275b7d04",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -6188,23 +5958,24 @@
    "instructions_checked": true
   },
   {
-   "id": "5f79b1219512",
+   "id": "38749b4077a4",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-   "published": "2026-12-16T09:30:43+00:00",
-   "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "published": "2026-12-23T09:22:29+00:00",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/06/ServiceNow.webp",
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
    "image_checked": true,
    "instructions": [
-    "Scroll to continue reading. “If you run OnlyOffice Community Server on Linux or Docker and it is reachable from the internet, upgrade to 12.9.0 now and check the server for signs of compromise.",
-    "The US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday urged federal civilian agencies to immediately patch a critical OnlyOffice Workspace vulnerability that has been exploited in the wild.",
-    "On Tuesday, CISA added CVE-2026-142119 to its Known Exploited Vulnerabilities ( KEV ) list, urging federal agencies to patch it by December 18 and to perform forensic triage, in line with BOD 26-04 requirements."
+    "All customers who participated in its November patching program received the appropriate update. “We recommend self-hosted customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so,” the company notes.",
+    "In its advisory, ServiceNow says it delivered the fixes to hosted instances.",
+    "The US cybersecurity agency CISA is instructing federal agencies to immediately patch an exploited ServiceNow vulnerability.",
+    "On Tuesday, CISA added the security defect to its Known Exploited Vulnerabilities ( KEV ) catalog, urging federal civilian agencies to patch it by December 25 and to perform forensic triage, in line with BOD 26-04 requirements."
    ],
    "instructions_checked": true
   },
@@ -6271,25 +6042,26 @@
    "instructions_checked": true
   },
   {
-   "id": "f48f74f09b9e",
+   "id": "8e0376cbfef9",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-   "published": "2026-12-16T08:18:44+00:00",
-   "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "published": "2026-12-23T06:47:22+00:00",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg",
    "cves": [],
-   "first_seen": "2026-12-16T14:54:27.395578+00:00",
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "image_checked": true,
    "instructions": [
-    "On Tuesday, five days after Hive Pro documented in-the-wild exploitation, CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities ( KEV ) catalog, urging federal civilian agencies to patch it by December 18 and to perform forensic triage, in line with BOD 26-04 recommendations.",
-    "Although BOD 26-04 only applies to federal agencies, all organizations are advised to patch their vCenter deployments as soon as possible.",
-    "They should also check for rogue administrator accounts, which provide persistent access independent of CVE-2026-123903, and reset all credentials and secrets if they uncover any signs of compromise."
+    "In an advisory published on December 14, Trellix said it had released updates to address three vulnerabilities in HX, an endpoint security platform used to monitor endpoints for malicious activity and investigate security incidents.",
+    "The wording in Trellix’s advisory suggests that only one of the security holes is a zero-day, but it does not specify which CVE it is.",
+    "Trellix released an initial patch on December 7, alerted customers, and began pushing automatic updates to appliances on December 12.",
+    "The company has released patches and additional updates to help find and remove malicious code."
    ],
-   "instructions_checked": true,
-   "image_checked": true
+   "instructions_checked": true
   },
   {
    "id": "83ae15a09ba9",
@@ -6909,6 +6681,25 @@
    "first_seen": "2026-12-17T16:04:38.534484+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "00e330a8dc9f",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "published": "2026-12-23T09:15:10+00:00",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2024/07/bank-cyber-heist-theft.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "image_checked": true,
+   "instructions": [
+    "US financial services giant Voya Financial has disclosed a cyberattack that resulted in the theft of financial advisors’ personal information."
+   ],
    "instructions_checked": true
   },
   {
