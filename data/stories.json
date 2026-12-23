@@ -199,6 +199,23 @@
    "instructions_checked": true
   },
   {
+   "id": "9e6d7513a498",
+   "source": "grahamcluley",
+   "source_name": "Graham Cluley",
+   "official": false,
+   "source_type": "news",
+   "title": "Smashing Security podcast #498: Christmas special 2026",
+   "link": "https://grahamcluley.com/smashing-security-podcast-498/",
+   "published": "2026-12-23T19:15:37+00:00",
+   "summary": "It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running a festive quiz instead. Lianne Potter and Geoff White add entries to the Bletchley English Dictionary, mangle a security-themed \"Twelve Days of…",
+   "image": "https://grahamcluley.com/wp-content/uploads/2026/12/ss-episode-498.webp",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "c529b7d71ebb",
    "source": "krebs",
    "source_name": "KrebsOnSecurity",
@@ -680,7 +697,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "e717351dc477",
@@ -698,7 +716,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b7dcc191563d",
@@ -773,7 +792,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "25d27974de30",
@@ -791,7 +811,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "3bbe5ad64e19",
@@ -1754,6 +1775,26 @@
    "instructions_checked": true
   },
   {
+   "id": "81ab2af2103d",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "published": "2026-12-23T19:36:16+00:00",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "instructions": [
+    "An option to receive findings as individual private security advisories",
+    "In the remaining 34%, the maintainers were found to overhaul the Claude-written patch or write their own.",
+    "In what it described as a testament to its patch quality, Anthropic said that the fixes are \"less likely to be reverted\" by the maintainers and 85% of them addressed the issue without introducing a new one, compared to 62% of those written by maintainers."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "e1dc9bae8138",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1870,29 +1911,6 @@
     "\"We have identified exploitation activity affecting a limited number of ESG appliances,\" Barracuda confirmed in an advisory this week.",
     "Rounding off the list is a critical-rated missing authorization flaw in the Drupal core JSON:API module ( CVE-2026-154269 , CVSS score: 5.3) that an unauthenticated remote attacker could exploit to access and disclose information that should otherwise be restricted.",
     "\"Sites that use another web services module (such as GraphQL) should ensure they install the latest security updates for those modules as well.\""
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "85e7263061ac",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "published": "2026-12-16T18:49:03+00:00",
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "instructions": [
-    "The flaw received its own CVE and a public advisory, only yesterday.",
-    "In November, the company's Product Security Incident Response Team \"became aware of active exploitation of this vulnerability,\" the advisory says.",
-    "CISA added it to the Known Exploited Vulnerabilities catalog yesterday, giving U.S. federal civilian agencies until Saturday to apply the fixes, and flagged it for forensic triage.",
-    "The fix shipped in September's hardening releases, the security advisory says."
    ],
    "instructions_checked": true
   },
@@ -2513,29 +2531,6 @@
    "instructions_checked": true
   },
   {
-   "id": "69f115acb15e",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "published": "2026-12-16T19:26:51+00:00",
-   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
-   "cves": [
-    "CVE-2026-145930"
-   ],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "instructions": [
-    "Because this one sits in the kernel's TLS code, the mitigations for those earlier flaws do not stop it, and its own mitigation does not stop them.",
-    "Production systems should move to a fixed stable kernel from their distributor.",
-    "The Debian tracker shows the fix in the unstable branch and in a trixie security update, while its bookworm packages are still marked vulnerable as of publication.",
-    "echo \"install tls /bin/false\" | sudo tee /etc/modprobe.d/dirtywrap.conf sudo modprobe -r bonding tls"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3f7cfb7c7d37",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2691,7 +2686,14 @@
    "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
    "cves": [],
-   "first_seen": "2026-12-23T17:36:19.300810+00:00"
+   "first_seen": "2026-12-23T17:36:19.300810+00:00",
+   "instructions": [
+    "The FAQ says the ID alone does not grant access, and restricting the role further should go through support first.",
+    "Its incident log shows a day spent cutting the attacker off: credentials replaced, the attacker's addresses blocked, and the control plane, the systems that run customer clusters, taken offline that evening to rotate every secret it held.",
+    "At 03:39 UTC on Saturday, the incident log carried the firm's assessment that the containment measures had \"blocked further unauthorized access through the known entry points.\" The same update said host-level analysis was still running.",
+    "The last access the firm confirmed in the records it reviewed came at 18:52 UTC that evening, more than 15 hours after the update."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "9adcd3568737",
@@ -2976,25 +2978,6 @@
    "instructions_checked": true
   },
   {
-   "id": "341b9d0a6d95",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "published": "2026-12-16T20:43:00+00:00",
-   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
-   "image": "https://cms.therecord.media/uploads/planet_volumes_6_Qz_FT_Wra_AZI_unsplash_8af60cdb43.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Albanese met with the CEOs of leading AI developers Google, Anthropic and OpenAI at the summit and “emphasized the importance of maintaining human agency, control, and transparency,” he said at a press conference , adding that “we must shape AI rather than have AI shape us.”"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "20121af2d2fe",
    "source": "therecord",
    "source_name": "The Record",
@@ -3072,25 +3055,6 @@
    "image_checked": true,
    "instructions": [
     "Canadians should be prepared for times when essential services are disrupted and reliable information is difficult to access.”"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "ab60c85c03ff",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-   "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-   "published": "2026-12-16T20:52:00+00:00",
-   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-   "image": "https://cms.therecord.media/uploads/lock_ransomware_1a1309f188.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "While patching the bug closes the hole, it doesn’t remove someone who’s already inside, he explained."
    ],
    "instructions_checked": true
   },
@@ -3347,6 +3311,46 @@
    "instructions_checked": true
   },
   {
+   "id": "bbafc4e6bd92",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "published": "2026-12-23T21:25:00+00:00",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "image": "https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "New York’s Department of Financial Services said the company violated several cybersecurity regulations before the cyberattack, including a requirement for a multi-factor authentication reset procedure, an adequate cybersecurity risk assessment policy and more.",
+    "The 15-page consent order said investigators found that hackers successfully impersonated MoneyGram employees and convinced the company’s IT help desk to reset credentials for multiple employee accounts.",
+    "The IT help desk ignored “multiple categories of factors to reset MFA credentials” that “rendered MoneyGram’s MFA controls ineffective, a weakness exploited by the threat actors.”"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "0754c253199f",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "published": "2026-12-23T20:00:00+00:00",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "“At a minimum, FEMA and CISA should be proactively engaging the affected states to assess their needs, identify potential cascading consequences and determine what federal resources could be made available under existing authorities."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "cd999295a3b5",
    "source": "therecord",
    "source_name": "The Record",
@@ -3471,26 +3475,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d6014188e611",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "States sue AI giants to halt development of new models",
-   "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-   "published": "2026-12-16T18:54:00+00:00",
-   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence.",
-   "image": "https://cms.therecord.media/uploads/raul_torrez_a2c11816fb.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The court should require companies to refrain from using AI instead of humans to further develop risky AI models until they determine it is safe to do so and to refrain from enforcing agreements that prevent whistleblowers from disclosing safety risks, according to the complaint.",
-    "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3e9c6ee4d100",
    "source": "therecord",
    "source_name": "The Record",
@@ -3545,23 +3529,6 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
-  },
-  {
-   "id": "404e8f36cebf",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "link": "https://therecord.media/warner-senate-intelligence-ai",
-   "published": "2026-12-16T21:00:00+00:00",
-   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
-   "image": "https://cms.therecord.media/uploads/G_Npbefu_Wo_AAN_48_C_214f0dd26d.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
   },
   {
    "id": "301d059be026",
@@ -3704,23 +3671,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d48dfdfb3e97",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "published": "2026-12-16T18:15:05+00:00",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/28/Oracle-headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "58779bbaf7ae",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3778,6 +3728,25 @@
    "image_checked": true
   },
   {
+   "id": "32a326985973",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "published": "2026-12-23T20:19:22+00:00",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The decision follows an advisory from the Australian Signals Directorate (ASD) last week, urging critical infrastructure operators to consider disconnecting non-essential internet-facing systems before the holidays."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "6536eaddc32d",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3822,6 +3791,26 @@
    "instructions_checked": true
   },
   {
+   "id": "213f4ab6d70f",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "published": "2026-12-23T20:56:29+00:00",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Casio continues to assess the incident's potential impact and advises customers to remain vigilant against suspicious emails and text messages.",
+    "Customers who made purchases through Casio's official online stores and have accounts on the platforms should be cautious of unsolicited communications, avoid clicking suspicious links or downloading attachments, and never share their passwords or payment details with unknown senders."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "21ab7510fabb",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3841,23 +3830,6 @@
     "Guardrails should govern agent behavior broadly, not just block security exploits.",
     "If a scan returns an unsatisfactory result, organizations then should harden the system prompt, deploy targeted guardrails, and continuously rescan to ensure that the chatbot is now acting according to company policy."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "b8d645fae336",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "published": "2026-12-16T19:04:36+00:00",
-   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Cisco.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3942,6 +3914,25 @@
     "\"Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts.",
     "Microsoft: Users may need to reinstall Windows to fix update failures",
     "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "eddce57f8f85",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published": "2026-12-23T17:40:49+00:00",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Hackers hijack AOMEI update servers to secretly spread malware"
    ],
    "instructions_checked": true
   },
@@ -4159,28 +4150,6 @@
    "instructions_checked": true
   },
   {
-   "id": "05223b703a89",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "published": "2026-12-16T20:42:34+00:00",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "\"An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator,\" reads Fortinet's security advisory .",
-    "While Fortinet's advisory does not indicate that the vulnerability is being actively exploited, security researchers at Lava Security now report observing attacks beginning on December 15.",
-    "Therefore, after installing the updates, administrators should restrict access to FortiWeb management interfaces and review their devices for unauthorized administrator accounts.",
-    "If administrators discover evidence of a compromise, they should assume the device's configuration was stolen, rotate stored credentials, and reissue certificates whose private keys were stored on the appliance."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "4c83a0ad4a3d",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4197,27 +4166,6 @@
    "instructions": [
     "\"Organizations running SAP NetWeaver AS ABAP with SAML 2.0 single sign-on should apply SAP Security Note #3849308 now, keep SAML endpoints off the Internet where they are not needed, and check exposed systems for signs of compromise.\"",
     "On Tuesday, Onapsis reported that attackers have started exploiting the CVE-2026-120017 auth bypass \"about one month after the patch release.\"",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "0e570f4b2e8a",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "published": "2026-12-16T21:37:40+00:00",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Guests who received WhatsApp messages asking for card or bank information should report and block them, while those who already entered their data should contact their bank immediately and cancel their payment cards.",
-    "BleepingComputer has contacted Hostelworld with questions, and we will update this post once we receive a response.",
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
@@ -4536,26 +4484,6 @@
    "instructions_checked": true
   },
   {
-   "id": "15568c30b142",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "published": "2026-12-16T20:46:03+00:00",
-   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday.",
-   "image": "https://www.bleepstatic.com/content/posts/2026/12/16/Resy-app-outage.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "BleepingComputer contacted Resy with additional questions about the incident and will update the story if we receive a response.",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d4b7e7c996af",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4568,7 +4496,14 @@
    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/servicenow.jpg",
    "cves": [],
    "first_seen": "2026-12-23T17:36:19.300810+00:00",
-   "image_checked": true
+   "image_checked": true,
+   "instructions": [
+    "\"We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.\"",
+    "\"ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.",
+    "In a security advisory published last week, the company also warned that attackers exploited the vulnerability before patching and urged self-hosted customers to patch their systems as soon as possible.",
+    "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "80944e86e423",
@@ -4714,6 +4649,27 @@
    "instructions_checked": true
   },
   {
+   "id": "c14f20ea4642",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "published": "2026-12-23T18:33:14+00:00",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "A security advisory published on GitHub explains that malicious Schematron schemas could exploit Java extension functions in bundled Saxon components to execute arbitrary commands and read files accessible to the service.",
+    "Administrators of publicly accessible Nu HTML Checker instances are advised to upgrade immediately, investigate potential compromises, and rotate credentials accessible to the checker service.",
+    "In response to this breach, W3C has reset all W3C account passwords, revoked compromised SSH keys, access tokens, and sessions, and started rebuilding affected servers."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "d98fb7b16961",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4833,6 +4789,31 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "f4d505633057",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV…",
+   "image": null,
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "58e0f1a22027",
@@ -5122,6 +5103,22 @@
    "image_checked": true
   },
   {
+   "id": "e6213f203961",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "published": "2026-12-23T17:05:31+00:00",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "166f2de1005a",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5250,6 +5247,22 @@
    "instructions_checked": true
   },
   {
+   "id": "5e71ec480592",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "published": "2026-12-23T20:00:16+00:00",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "7174ad189a40",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5278,22 +5291,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-18T21:03:54.322748+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "548c8e1007f2",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "published": "2026-12-16T20:38:20+00:00",
-   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -5456,7 +5453,9 @@
    "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-23T17:36:19.300810+00:00"
+   "first_seen": "2026-12-23T17:36:19.300810+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "8aac241eac87",
