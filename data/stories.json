@@ -39,27 +39,6 @@
    "instructions_checked": true
   },
   {
-   "id": "ee8af0999003",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Kritische PHP 8.x-Sicherheits-Updates veröffentlicht (17.12.2026)",
-   "link": "https://borncity.com/blog/2026/12/16/kritisches-php-sicherheits-update-kommt-17-12-2026/",
-   "published": "2026-12-16T22:47:03+00:00",
-   "summary": "Die PHP-Maintainer haben zum 16. Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17. Dezember 2026, für PHP angekündigt. Derzeit sind noch keinen Details und Patches bekannt. Ich stelle es aber mal vorsorglich hier im Blog … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T02:50:53.623774+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Dezember 2026 eine Vorankündigung für ein kritisches PHP-Update zum Nachmittag (MEZ), den 17.",
-    "Obiger Tweet weist, wie Bolko mit folgendem Kommentar im Diskussionsbereich, auf ein kritisches PHP-Update hin.",
-    "[…] The highest severity is CRITICAL. […] Users are strongly encouraged to prepare to upgrade promptly once the releases become available.\""
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "b76022690e26",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -182,6 +161,28 @@
    "instructions_checked": true
   },
   {
+   "id": "4e67fbbc0fdc",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
+   "link": "https://borncity.com/blog/2026/12/24/node-js-microsoft-beobachtet-angriffe-auf-cve-2026-143945/",
+   "published": "2026-12-23T23:01:26+00:00",
+   "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber laut Microsoft gibt es bereits ein Proof of Concept (PoC) als Exploit für CVE-2026-143945. Es dürfte … Weiterlesen → Quelle",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "first_seen": "2026-12-24T02:49:50.309630+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Dadurch werden die HandleScopes auf den einzelnen Ebenen in falscher Reihenfolge geschlossen, und ein noch verwendeter Handle-Block wird freigegeben und später wiederverwendet.",
+    "Unternehmen sollten Node.js-Anwendungen mit Internetanbindung, die JSON-Daten von nicht authentifizierten Benutzern akzeptieren, vorrangig behandeln, ein Upgrade auf Node.js 26.15.1 oder höher durchführen und jeden Node.js-Prozess neu starten."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "a7fa6db1575b",
    "source": "grahamcluley",
    "source_name": "Graham Cluley",
@@ -228,6 +229,25 @@
    "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/trihash-yurosh.png",
    "cves": [],
    "first_seen": "2026-12-22T04:00:02.528628+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "fbdcb0aeca40",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+   "published": "2026-12-23T16:00:00+00:00",
+   "summary": "Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly…",
+   "image": null,
+   "cves": [
+    "CVE-2026-126983"
+   ],
+   "first_seen": "2026-12-24T02:49:50.309630+00:00",
+   "image_checked": true,
    "instructions": [],
    "instructions_checked": true
   },
@@ -551,7 +571,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "46b45e682074",
@@ -569,7 +590,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b9d260d346e0",
@@ -606,7 +628,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "0eb97db4f5ad",
@@ -624,7 +647,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9da74197be35",
@@ -661,7 +685,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "4807d120a7be",
@@ -679,7 +704,8 @@
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "62f2c357eaa7",
@@ -1038,6 +1064,25 @@
     "CVE-2026-141908"
    ],
    "first_seen": "2026-12-22T18:05:45.720701+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "dfda7a508010",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "published": "2026-12-23T16:00:00+00:00",
+   "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the…",
+   "image": null,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "first_seen": "2026-12-24T02:49:50.309630+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -4278,28 +4323,6 @@
    "instructions_checked": true
   },
   {
-   "id": "fe64bcefc279",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "published": "2026-12-16T22:32:21+00:00",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/omega.jpg",
-   "cves": [],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The company warns potentially affected customers that the exposed information could make them more vulnerable to phishing attacks and advises them to remain vigilant.",
-    "“We therefore recommend that you remain vigilant when receiving unsolicited emails, refrain from clicking on suspicious links, and never disclose personal or payment information to unverified senders.”",
-    "OMEGA also recommends that customers monitor their MyOmega accounts for suspicious activity and change their passwords there, as well as on other online accounts where they may be using the same credentials.",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3645aa37409d",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4562,25 +4585,6 @@
    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
    "cves": [],
    "first_seen": "2026-12-22T11:23:09.740671+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "25817a02b56c",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "published": "2026-12-17T01:34:34+00:00",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T02:50:53.623774+00:00",
    "image_checked": true,
    "instructions": [
     "Book a Token Security demo to see how to review and revoke agent access."
@@ -5151,22 +5155,6 @@
    "instructions_checked": true
   },
   {
-   "id": "0254b078945f",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "published": "2026-12-16T22:23:17+00:00",
-   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-17T02:50:53.623774+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "6538180a1b23",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -5656,6 +5644,27 @@
     "Organizations should investigate and remove any unauthorized access because the affected applications are registered in their own Microsoft Entra ID tenants and cannot be disabled or have their credentials rotated by Ivanti.",
     "The following timeline combines what Microsoft observed with dates from Ivanti’s security advisory.",
     "December 20, 2026: According to Ivanti’s advisory , Ivanti begins observing activity in additional environments."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "a6dd26e2925d",
+   "source": "msblog",
+   "source_name": "Microsoft Security Blog",
+   "official": false,
+   "source_type": "vendor_blog",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "published": "2026-12-23T22:22:29+00:00",
+   "summary": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-39.webp",
+   "cves": [],
+   "first_seen": "2026-12-24T02:49:50.309630+00:00",
+   "instructions": [
+    "For example, one of the worker agents asked whether it should continue brute forcing administrator access.",
+    "These restrictions did not apply to explicit requests for progress updates or reports, which the coordinator was expected to provide to the operator in full.",
+    "The configuration even specified how to handle uncertainty about whether an update was necessary:",
+    "Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for evidence of compromise, and take targeted remediation actions to remove persistent attacker access."
    ],
    "instructions_checked": true
   },
