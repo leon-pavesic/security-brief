@@ -1698,27 +1698,6 @@
    "instructions_checked": true
   },
   {
-   "id": "abc6c2fe5d52",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "published": "2026-12-17T19:48:21+00:00",
-   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T23:54:37.857092+00:00",
-   "instructions": [
-    "The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart their services.",
-    "Every 26.x release before 26.15.1 is affected, according to the security advisory .",
-    "The advisory offers no interim option for teams that cannot move yet.",
-    "\"The fix shipped in Node.js 26.15.1, a regular release, on December 12th,\" the advisory says, yet the release notes, the download index, and the GitHub release all date 26.15.1 to yesterday."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "e20f692d93d6",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2259,11 +2238,11 @@
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "published": "2026-12-24T16:02:30+00:00",
-   "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
    "cves": [],
    "first_seen": "2026-12-24T17:14:27.466390+00:00",
    "instructions": [
@@ -2439,24 +2418,6 @@
    "cves": [],
    "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "dc804eb1f524",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "published": "2026-12-17T18:55:47+00:00",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "instructions": [
-    "Holiday attack surface reduction CERT-EU Asks Organizations to Turn Off Systems Not Needed CERT-EU is urging organizations to turn off systems they do not need ahead of the year-end break."
-   ],
    "instructions_checked": true
   },
   {
@@ -2654,25 +2615,6 @@
     "It advised them not to reply to, click links, open attachments or share personal information if they are unsure whether a message is genuine.",
     "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
     "At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "1fb003b9e78f",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "link": "https://therecord.media/canada-alberta-cyberattack-data",
-   "published": "2026-12-17T17:45:00+00:00",
-   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-   "image": "https://cms.therecord.media/uploads/Calgary_313c0f4980.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Canadians should be prepared for times when essential services are disrupted and reliable information is difficult to access.”"
    ],
    "instructions_checked": true
   },
@@ -3039,23 +2981,6 @@
    "instructions_checked": true
   },
   {
-   "id": "06bbc34dee48",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-   "published": "2026-12-17T19:33:00+00:00",
-   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-   "image": "https://cms.therecord.media/uploads/wechat_a28d674e71.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "3e9c6ee4d100",
    "source": "therecord",
    "source_name": "The Record",
@@ -3328,28 +3253,6 @@
    "instructions_checked": true
   },
   {
-   "id": "03ae1b5cd947",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "published": "2026-12-17T20:19:23+00:00",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Booking.com also recommends that recipients use unique passwords for their online accounts and regularly review their bank and credit card statements, emails, rewards accounts, and tax documents for suspicious activity.",
-    "BleepingComputer has emailed Booking.com with questions about the breach, including the name of the affected service provider and the number of impacted individuals, and will update this article when we receive a response.",
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "213f4ab6d70f",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3598,28 +3501,6 @@
     "\"It is possible that a motivated attacker could crack the hashes and obtain the plain-text passwords, which is why we are recommending that you change them if they are still being used.",
     "They also advised users to change older passwords used on itch.io before April 2015 if they still use them on other websites, and to enable two-factor authentication in their itch.io account settings.",
     "Financial services giant Voya discloses data breach affecting advisors"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "099115c88672",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "published": "2026-12-17T17:32:37+00:00",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/alert.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "image_checked": true,
-   "instructions": [
-    "It should be noted that generic system images may not work correctly on specific devices, and manufacturer-specific firmware components might lose some or all of their functionality.",
-    "BSI advises users who received the alerts to stop using their devices until they find a solution, explore product return options, and change passwords for accounts entered on the device using a different, safe device.",
-    "Although the notifications do not remove the malware from affected devices, they alert users to the compromise and help them initiate the disinfection process.",
-    "The agency warned that common virus cleanup methods cannot remove Keenadu malware, as it is embedded in the device's firmware."
    ],
    "instructions_checked": true
   },
@@ -3953,28 +3834,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2dd4c3192c33",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "published": "2026-12-17T19:24:00+00:00",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Those who installed or updated Redis software on or after December 14 should follow Redis's incident guidance and contact support if they have concerns.",
-    "Redis has replaced its package signing key and is instructing users who install or update the software through its official APT and RPM repositories to remove the old trusted key and configure the replacement.",
-    "mSecure password manager hack prompts password reset warnings",
-    "Microsoft: Users may need to reinstall Windows to fix update failures"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d4b7e7c996af",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -4015,6 +3874,25 @@
     "For users who want to eliminate the possibility of this attack, the researcher recommends turning off the option to show emails and usernames in autofill suggestions.",
     "Microsoft: Users may need to reinstall Windows to fix update failures",
     "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "ffab61f442dd",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "published": "2026-12-24T20:35:45+00:00",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
+   "cves": [],
+   "first_seen": "2026-12-24T22:04:47.173742+00:00",
+   "image_checked": true,
+   "instructions": [
+    "No further breaches have been detected after a security update was installed in October."
    ],
    "instructions_checked": true
   },
@@ -4276,22 +4154,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-23T22:14:06.334692+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "166f2de1005a",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "published": "2026-12-17T21:30:07+00:00",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-17T23:54:37.857092+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -4698,29 +4560,6 @@
    "cves": [],
    "first_seen": "2026-12-18T21:03:54.322748+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "0c6ccb3ec762",
-   "source": "msblog",
-   "source_name": "Microsoft Security Blog",
-   "official": false,
-   "source_type": "vendor_blog",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-   "published": "2026-12-17T21:07:16+00:00",
-   "summary": "A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent…",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-35.webp",
-   "cves": [
-    "CVE-2026-89788"
-   ],
-   "first_seen": "2026-12-17T23:54:37.857092+00:00",
-   "instructions": [
-    "December 11 26 min read Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.",
-    "Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it.",
-    "The patch takes a second reference as soon as insertion succeeds, while the helper still holds the table lock.",
-    "A tree ID can be reused, so cleanup compares the pointer in the slot with the object it intends to remove while holding the lock."
-   ],
    "instructions_checked": true
   },
   {
@@ -5571,27 +5410,6 @@
    "image_checked": true,
    "instructions": [
     "It can also apply virtual patches to prevent exploitation while permanent fixes are developed."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "1f016bd4d8b2",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "published": "2026-12-17T18:35:51+00:00",
-   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/06/PHP.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-17T20:31:01.582911+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Users running PHP 8.2 should note that the branch reaches the end of security support on December 31, 2026.",
-    "As always, we recommend patching affected systems, starting with those that are Internet-facing, and, once PHP publishes the technical details, prioritizing those that meet the prerequisites required for exploitation,” Knott added.",
-    "They also patch seven medium-severity vulnerabilities that can lead to cross-site scripting (XSS) attacks, memory disclosure, path existence disclosure, and process crashes."
    ],
    "instructions_checked": true
   },
