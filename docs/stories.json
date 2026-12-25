@@ -71,16 +71,6 @@
    "url": "story/4ce86ff39466.html"
   },
   {
-   "id": "4e67fbbc0fdc",
-   "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
-   "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "23 Dec 2026, 23:01 UTC",
-   "sources": "Born's IT and Windows Blog, Microsoft Security Blog",
-   "url": "story/4e67fbbc0fdc.html"
-  },
-  {
    "id": "922b219737d5",
    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including…",
@@ -151,6 +141,16 @@
    "url": "story/111e9d0e7908.html"
   },
   {
+   "id": "4e67fbbc0fdc",
+   "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
+   "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "23 Dec 2026, 23:01 UTC",
+   "sources": "Born's IT and Windows Blog, Microsoft Security Blog",
+   "url": "story/4e67fbbc0fdc.html"
+  },
+  {
    "id": "d99de7097230",
    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
    "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other…",
@@ -189,16 +189,6 @@
    "date": "24 Dec 2026, 12:19 UTC",
    "sources": "SecurityWeek",
    "url": "story/4586c4d4f4e2.html"
-  },
-  {
-   "id": "330d95eb94a7",
-   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "23 Dec 2026, 22:51 UTC",
-   "sources": "Dark Reading",
-   "url": "story/330d95eb94a7.html"
   },
   {
    "id": "9a35b8d8d09e",
@@ -321,14 +311,14 @@
    "url": "story/380b317eaf55.html"
   },
   {
-   "id": "a6dd26e2925d",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "summary": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no…",
+   "id": "330d95eb94a7",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 22:22 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/a6dd26e2925d.html"
+   "category": "AI Risk Lab",
+   "date": "23 Dec 2026, 22:51 UTC",
+   "sources": "Dark Reading",
+   "url": "story/330d95eb94a7.html"
   },
   {
    "id": "f53af1ab990d",
@@ -459,6 +449,16 @@
    "date": "24 Dec 2026, 06:29 UTC",
    "sources": "SecurityWeek",
    "url": "story/ff47f520d740.html"
+  },
+  {
+   "id": "a6dd26e2925d",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "summary": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 22:22 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/a6dd26e2925d.html"
   },
   {
    "id": "213f4ab6d70f",
@@ -599,26 +599,6 @@
    "date": "23 Dec 2026, 06:47 UTC",
    "sources": "SecurityWeek",
    "url": "story/8e0376cbfef9.html"
-  },
-  {
-   "id": "51f151ad4a65",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 22:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/51f151ad4a65.html"
-  },
-  {
-   "id": "27073030255c",
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 22:27 UTC",
-   "sources": "Dark Reading",
-   "url": "story/27073030255c.html"
   },
   {
    "id": "4e3d83064b28",
@@ -861,14 +841,24 @@
    "url": "story/a6a7ee3ff325.html"
   },
   {
-   "id": "053a350f4aa9",
-   "title": "Sicherheitslücke in Starface (Telefonanlagen): Anlagen möglicherweise kompromittiert",
-   "summary": "Äußerst unschöne Überraschung für Betreiber und Administratoren von Starface-Telefonanlagen. Es gibt eine schwere Sicherheitslücke (Backdoor) in deren Software, so dass…",
+   "id": "51f151ad4a65",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 23:05 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/053a350f4aa9.html"
+   "date": "22 Dec 2026, 22:32 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/51f151ad4a65.html"
+  },
+  {
+   "id": "27073030255c",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 22:27 UTC",
+   "sources": "Dark Reading",
+   "url": "story/27073030255c.html"
   },
   {
    "id": "ffa48b80d66d",
@@ -1161,26 +1151,6 @@
    "url": "story/559a1aa04ff3.html"
   },
   {
-   "id": "e58c4b1bbb10",
-   "title": "VMware Workstation Pro 26H2 mit Sicherheitspatches",
-   "summary": "VMware by Broadcom hat zum 17. Dezember 2026 die VMware Workstation Pro 26H2 (26.5.0.25993741) mit Sicherheitspatches veröffentlicht. Diese Version unterstützt Windows…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 00:30 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/e58c4b1bbb10.html"
-  },
-  {
-   "id": "45b9ec9960f0",
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "17 Dec 2026, 22:35 UTC",
-   "sources": "Dark Reading",
-   "url": "story/45b9ec9960f0.html"
-  },
-  {
    "id": "bbafc4e6bd92",
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was…",
@@ -1331,6 +1301,16 @@
    "url": "story/e5428efaa32f.html"
   },
   {
+   "id": "053a350f4aa9",
+   "title": "Sicherheitslücke in Starface (Telefonanlagen): Anlagen möglicherweise kompromittiert",
+   "summary": "Äußerst unschöne Überraschung für Betreiber und Administratoren von Starface-Telefonanlagen. Es gibt eine schwere Sicherheitslücke (Backdoor) in deren Software, so dass…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "22 Dec 2026, 23:05 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/053a350f4aa9.html"
+  },
+  {
    "id": "2011bb0ebc6d",
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
@@ -1409,16 +1389,6 @@
    "date": "22 Dec 2026, 12:00 UTC",
    "sources": "The Hacker News",
    "url": "story/1d74cd32766a.html"
-  },
-  {
-   "id": "2dc527aa66fe",
-   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
-   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "22 Dec 2026, 09:36 UTC",
-   "sources": "Graham Cluley, The Record",
-   "url": "story/2dc527aa66fe.html"
   },
   {
    "id": "9643fec95523",
@@ -1699,6 +1669,16 @@
    "date": "22 Dec 2026, 12:17 UTC",
    "sources": "BleepingComputer",
    "url": "story/34a0837d72df.html"
+  },
+  {
+   "id": "2dc527aa66fe",
+   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "22 Dec 2026, 09:36 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/2dc527aa66fe.html"
   },
   {
    "id": "bc872b7ed567",
@@ -2099,26 +2079,6 @@
    "date": "18 Dec 2026, 06:00 UTC",
    "sources": "The Hacker News",
    "url": "story/2621a255233d.html"
-  },
-  {
-   "id": "85e5cc2b88fd",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 22:55 UTC",
-   "sources": "Dark Reading",
-   "url": "story/85e5cc2b88fd.html"
-  },
-  {
-   "id": "3818f5121552",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "17 Dec 2026, 22:55 UTC",
-   "sources": "Dark Reading",
-   "url": "story/3818f5121552.html"
   }
  ]
 }
