@@ -1,36 +1,6 @@
 {
  "stories": [
   {
-   "id": "cf9436cdbd7c",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "22 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories, SecurityWeek, The Hacker News",
-   "url": "story/cf9436cdbd7c.html"
-  },
-  {
-   "id": "73d77e45cf9b",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG)…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 08:56 UTC",
-   "sources": "The Hacker News",
-   "url": "story/73d77e45cf9b.html"
-  },
-  {
-   "id": "c3b19866b4e3",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "24 Dec 2026, 05:48 UTC",
-   "sources": "The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/c3b19866b4e3.html"
-  },
-  {
    "id": "dfda7a508010",
    "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
    "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata…",
@@ -41,6 +11,16 @@
    "url": "story/dfda7a508010.html"
   },
   {
+   "id": "cf9436cdbd7c",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories, SecurityWeek, The Hacker News",
+   "url": "story/cf9436cdbd7c.html"
+  },
+  {
    "id": "c738d75e21f6",
    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
    "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw…",
@@ -49,6 +29,16 @@
    "date": "18 Dec 2026, 11:04 UTC",
    "sources": "SecurityWeek",
    "url": "story/c738d75e21f6.html"
+  },
+  {
+   "id": "c3b19866b4e3",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "24 Dec 2026, 05:48 UTC",
+   "sources": "The Hacker News, CISA Cybersecurity Advisories",
+   "url": "story/c3b19866b4e3.html"
   },
   {
    "id": "d4b7e7c996af",
@@ -101,16 +91,6 @@
    "url": "story/52eb28b41ea4.html"
   },
   {
-   "id": "3a41d3cb0e15",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 09:16 UTC",
-   "sources": "BleepingComputer, The Hacker News",
-   "url": "story/3a41d3cb0e15.html"
-  },
-  {
    "id": "ffab61f442dd",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have…",
@@ -151,16 +131,6 @@
    "url": "story/4e67fbbc0fdc.html"
   },
   {
-   "id": "d99de7097230",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 08:06 UTC",
-   "sources": "The Hacker News",
-   "url": "story/d99de7097230.html"
-  },
-  {
    "id": "0bdc250ceaea",
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
@@ -191,14 +161,14 @@
    "url": "story/4586c4d4f4e2.html"
   },
   {
-   "id": "9a35b8d8d09e",
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under…",
+   "id": "d99de7097230",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other…",
    "priority": "Standard",
-   "category": "Microsoft",
-   "date": "23 Dec 2026, 03:35 UTC",
-   "sources": "Microsoft Security Blog, The Hacker News",
-   "url": "story/9a35b8d8d09e.html"
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 08:06 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d99de7097230.html"
   },
   {
    "id": "084bd074643d",
@@ -241,16 +211,6 @@
    "url": "story/2bfa370fefb6.html"
   },
   {
-   "id": "ad4e33f9e9d7",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 09:12 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/ad4e33f9e9d7.html"
-  },
-  {
    "id": "d46863fba7ac",
    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared…",
@@ -271,46 +231,6 @@
    "url": "story/880d98c082a8.html"
   },
   {
-   "id": "d888781c5acc",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "24 Dec 2026, 09:24 UTC",
-   "sources": "The Hacker News",
-   "url": "story/d888781c5acc.html"
-  },
-  {
-   "id": "96e5a290c4bb",
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "24 Dec 2026, 08:59 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/96e5a290c4bb.html"
-  },
-  {
-   "id": "938287971985",
-   "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
-   "summary": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "24 Dec 2026, 08:58 UTC",
-   "sources": "Graham Cluley, The Hacker News",
-   "url": "story/938287971985.html"
-  },
-  {
-   "id": "380b317eaf55",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "24 Dec 2026, 06:32 UTC",
-   "sources": "The Hacker News",
-   "url": "story/380b317eaf55.html"
-  },
-  {
    "id": "330d95eb94a7",
    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
@@ -329,6 +249,16 @@
    "date": "23 Dec 2026, 15:29 UTC",
    "sources": "The Hacker News",
    "url": "story/f53af1ab990d.html"
+  },
+  {
+   "id": "9a35b8d8d09e",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 03:35 UTC",
+   "sources": "Microsoft Security Blog, The Hacker News",
+   "url": "story/9a35b8d8d09e.html"
   },
   {
    "id": "b0131a4859cc",
@@ -381,16 +311,6 @@
    "url": "story/890f0950b343.html"
   },
   {
-   "id": "4c319c4a75e3",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 14:31 UTC",
-   "sources": "SecurityWeek, BleepingComputer, The Hacker News",
-   "url": "story/4c319c4a75e3.html"
-  },
-  {
    "id": "c56c5ab286a0",
    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software…",
@@ -431,24 +351,44 @@
    "url": "story/b72ee3651171.html"
   },
   {
-   "id": "5d6d007f96a1",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial…",
+   "id": "d888781c5acc",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
+   "category": "Patch Radar",
    "date": "24 Dec 2026, 09:24 UTC",
    "sources": "The Hacker News",
-   "url": "story/5d6d007f96a1.html"
+   "url": "story/d888781c5acc.html"
   },
   {
-   "id": "ff47f520d740",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000…",
+   "id": "96e5a290c4bb",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra…",
    "priority": "Standard",
    "category": "AI Risk Lab",
-   "date": "24 Dec 2026, 06:29 UTC",
+   "date": "24 Dec 2026, 08:59 UTC",
    "sources": "SecurityWeek",
-   "url": "story/ff47f520d740.html"
+   "url": "story/96e5a290c4bb.html"
+  },
+  {
+   "id": "938287971985",
+   "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
+   "summary": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "24 Dec 2026, 08:58 UTC",
+   "sources": "Graham Cluley, The Hacker News",
+   "url": "story/938287971985.html"
+  },
+  {
+   "id": "380b317eaf55",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "24 Dec 2026, 06:32 UTC",
+   "sources": "The Hacker News",
+   "url": "story/380b317eaf55.html"
   },
   {
    "id": "a6dd26e2925d",
@@ -561,46 +501,6 @@
    "url": "story/6a2f2ad436db.html"
   },
   {
-   "id": "00e330a8dc9f",
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 09:15 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/00e330a8dc9f.html"
-  },
-  {
-   "id": "3645aa37409d",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "23 Dec 2026, 08:30 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/3645aa37409d.html"
-  },
-  {
-   "id": "eb5fb3dc2162",
-   "title": "Sicherheits-News – Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)",
-   "summary": "Derzeit sitze ich fassungslos hier und denke \"Herr, lass abschalten\", Cybersecurity-mäßig brennt die Hütte lichterloh. Über die Starface-Telefonanlagen-Kompromittierung…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "23 Dec 2026, 07:04 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/eb5fb3dc2162.html"
-  },
-  {
-   "id": "8e0376cbfef9",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "23 Dec 2026, 06:47 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/8e0376cbfef9.html"
-  },
-  {
    "id": "4e3d83064b28",
    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access…",
@@ -711,6 +611,36 @@
    "url": "story/59c0cccf8051.html"
   },
   {
+   "id": "7c882282404a",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "25 Dec 2026, 06:53 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7c882282404a.html"
+  },
+  {
+   "id": "352d4106f9cb",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "25 Dec 2026, 06:09 UTC",
+   "sources": "The Hacker News",
+   "url": "story/352d4106f9cb.html"
+  },
+  {
+   "id": "ed64ef5091a0",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "25 Dec 2026, 05:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/ed64ef5091a0.html"
+  },
+  {
    "id": "ebb75d44fa76",
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or…",
@@ -761,14 +691,24 @@
    "url": "story/fa038eed36e8.html"
   },
   {
-   "id": "f9723d4f526d",
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after…",
+   "id": "5d6d007f96a1",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial…",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "24 Dec 2026, 09:30 UTC",
-   "sources": "The Record",
-   "url": "story/f9723d4f526d.html"
+   "category": "AI Risk Lab",
+   "date": "24 Dec 2026, 09:24 UTC",
+   "sources": "The Hacker News",
+   "url": "story/5d6d007f96a1.html"
+  },
+  {
+   "id": "ff47f520d740",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "24 Dec 2026, 06:29 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/ff47f520d740.html"
   },
   {
    "id": "5e71ec480592",
@@ -839,6 +779,46 @@
    "date": "23 Dec 2026, 10:00 UTC",
    "sources": "The Hacker News",
    "url": "story/a6a7ee3ff325.html"
+  },
+  {
+   "id": "00e330a8dc9f",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 09:15 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/00e330a8dc9f.html"
+  },
+  {
+   "id": "3645aa37409d",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 08:30 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/3645aa37409d.html"
+  },
+  {
+   "id": "eb5fb3dc2162",
+   "title": "Sicherheits-News – Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)",
+   "summary": "Derzeit sitze ich fassungslos hier und denke \"Herr, lass abschalten\", Cybersecurity-mäßig brennt die Hütte lichterloh. Über die Starface-Telefonanlagen-Kompromittierung…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 07:04 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/eb5fb3dc2162.html"
+  },
+  {
+   "id": "8e0376cbfef9",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "23 Dec 2026, 06:47 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/8e0376cbfef9.html"
   },
   {
    "id": "51f151ad4a65",
@@ -1101,6 +1081,16 @@
    "url": "story/cd999295a3b5.html"
   },
   {
+   "id": "4c319c4a75e3",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "18 Dec 2026, 14:31 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/4c319c4a75e3.html"
+  },
+  {
    "id": "f05550628616",
    "title": "Microsoft Security Scan Triggered Major Azure Outage",
    "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered…",
@@ -1141,14 +1131,14 @@
    "url": "story/f23de44869f1.html"
   },
   {
-   "id": "559a1aa04ff3",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three…",
+   "id": "f9723d4f526d",
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 05:18 UTC",
-   "sources": "The Hacker News",
-   "url": "story/559a1aa04ff3.html"
+   "category": "Industry & Research",
+   "date": "24 Dec 2026, 09:30 UTC",
+   "sources": "The Record",
+   "url": "story/f9723d4f526d.html"
   },
   {
    "id": "bbafc4e6bd92",
@@ -1279,26 +1269,6 @@
    "date": "23 Dec 2026, 11:41 UTC",
    "sources": "The Hacker News",
    "url": "story/519f96845a14.html"
-  },
-  {
-   "id": "38749b4077a4",
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "23 Dec 2026, 09:22 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/38749b4077a4.html"
-  },
-  {
-   "id": "e5428efaa32f",
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "23 Dec 2026, 08:21 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e5428efaa32f.html"
   },
   {
    "id": "053a350f4aa9",
@@ -1579,6 +1549,26 @@
    "date": "18 Dec 2026, 11:25 UTC",
    "sources": "The Hacker News",
    "url": "story/8a086d7abc34.html"
+  },
+  {
+   "id": "38749b4077a4",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "23 Dec 2026, 09:22 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/38749b4077a4.html"
+  },
+  {
+   "id": "e5428efaa32f",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "23 Dec 2026, 08:21 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e5428efaa32f.html"
   },
   {
    "id": "b872206fd043",
@@ -2049,36 +2039,6 @@
    "date": "18 Dec 2026, 11:13 UTC",
    "sources": "The Hacker News",
    "url": "story/e1dc9bae8138.html"
-  },
-  {
-   "id": "8f64ba1416ff",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 09:17 UTC",
-   "sources": "The Record",
-   "url": "story/8f64ba1416ff.html"
-  },
-  {
-   "id": "8dd5a2defac9",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 09:06 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/8dd5a2defac9.html"
-  },
-  {
-   "id": "2621a255233d",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 06:00 UTC",
-   "sources": "The Hacker News",
-   "url": "story/2621a255233d.html"
   }
  ]
 }

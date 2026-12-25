@@ -1407,27 +1407,6 @@
    "instructions_checked": true
   },
   {
-   "id": "1cd8a463c6b1",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "published": "2026-12-18T06:04:58+00:00",
-   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "instructions": [
-    "Users do not need to change anything in their accounts under the company's November guidance , but should not act on any unexpected invitation or recovery emails; instead, they should open the official app or website directly.",
-    "The fixes, set out in the company's root-cause report , close each gap in turn: inbound remote access to corporate devices, already against company policy, is now blocked by a technical control, and Linux work machines must run the full security stack.",
-    "An advisory from the company, quoted in the research, says no webpage can access saved information \"without interaction with the browser extension's autofill element,\" which the researchers dispute.",
-    "The company said it has found no evidence so far that contradicts its conclusions and will update the report if that changes."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "56c3806de4bc",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1592,29 +1571,6 @@
    "instructions_checked": true
   },
   {
-   "id": "73d77e45cf9b",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "published": "2026-12-18T08:56:08+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
-   "cves": [
-    "CVE-2026-133146"
-   ],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "instructions": [
-    "Federal Civilian Executive Branch (FCEB) agencies have been recommended to apply the necessary patches by December 20, 2026, to secure their networks against potential security threats.",
-    "\"We have identified exploitation activity affecting a limited number of ESG appliances,\" Barracuda confirmed in an advisory this week.",
-    "Rounding off the list is a critical-rated missing authorization flaw in the Drupal core JSON:API module ( CVE-2026-154269 , CVSS score: 5.3) that an unauthenticated remote attacker could exploit to access and disclose information that should otherwise be restricted.",
-    "\"Sites that use another web services module (such as GraphQL) should ensure they install the latest security updates for those modules as well.\""
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "42169fa881ff",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1673,29 +1629,6 @@
     "The company traces the flaw to a mismatch in how uppercase and lowercase Unicode characters are handled in the password reset feature.",
     "Its alert title reads, \"A case-fold twin's reset token sets the Global Owner's password.\" A case-fold twin is an account name that matches another except for letter case.",
     "The flaw was also absent from the agency's Known Exploited Vulnerabilities catalog as of its update yesterday."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "e20f692d93d6",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "published": "2026-12-18T05:21:43+00:00",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
-   "cves": [
-    "CVE-2026-138442"
-   ],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "instructions": [
-    "\"We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.\"",
-    "Self-hosted customers are advised to apply the appropriate updates or upgrade to a patched release as soon as possible.",
-    "ServiceNow has deployed an update to hosted instances, and provided the update to its partners and self-hosted customers.",
-    "Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code."
    ],
    "instructions_checked": true
   },
@@ -1760,29 +1693,6 @@
    "instructions_checked": true
   },
   {
-   "id": "559a1aa04ff3",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "published": "2026-12-18T05:18:19+00:00",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
-   "cves": [
-    "CVE-2026-149556"
-   ],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "instructions": [
-    "\"The VCF Security Configuration Guide control vm-9.deactivate-non-essential-3d-features recommends keeping 3D graphics disabled on virtual machines that do not require them.\"",
-    "VMware Cloud Foundation and VMware vSphere Foundation 9.0.x.x - Patch pending",
-    "VMware Cloud Foundation 5.x (vCenter component) - Async patch to 8.0 U3n",
-    "Restrict write access to the backup repository to the account that vCenter uses to store backups and to the administrators who manage the repository,\" Broadcom said."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "a325a7c33da2",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1800,6 +1710,24 @@
     "A memory-error detector called KASAN then recorded the kernel reading freed memory in its IPv4 options code, the same use-after-free the October patch fixes.",
     "Ubuntu: 5.15.0-203.213 for 22.04 LTS, 6.8.0-149.149 for 24.04 LTS, and 7.0.0-43.43 for 26.04 LTS, per the distribution's package status page and update notice .",
     "Red Hat Enterprise Linux: match the installed release to its kernel update through Red Hat's security bulletin ."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "ed64ef5091a0",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "published": "2026-12-25T05:46:28+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+   "cves": [],
+   "first_seen": "2026-12-25T09:32:18.495808+00:00",
+   "instructions": [
+    "A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author.\""
    ],
    "instructions_checked": true
   },
@@ -1948,27 +1876,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2621a255233d",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "published": "2026-12-18T06:00:54+00:00",
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "instructions": [
-    "CVE-2026-152070 ( security advisory ) comes from improper authorization in the plugin's system log collection.",
-    "CVE-2026-152079 ( advisory entry ) is an operating system command injection flaw, a class of bug in which text an attacker controls ends up inside a command the server runs.",
-    "\"Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in the wild,\" the Canadian Centre for Cyber Security said in its security alert , which encourages users to apply the updates.",
-    "Nothing in the advisories or catalog records ties the four flaws to one attacker or one campaign."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "c3b19866b4e3",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2068,6 +1975,27 @@
     "There is no restoration estimate: the advisory says the company does not want to give customers \"a date we cannot stand behind.\"",
     "Nomios said in its SOC advisory that its monitoring detected misuse starting at about 01:38 UTC on Sunday: failed and successful sign-ins using application credentials against Microsoft Entra applications linked to Ivanti ITSM integrations.",
     "Ivanti's disruption timeline opened with a global VPN outage on Friday, and at 22:19 UTC that night the company cut access to all environments in its WAZ region, saying it did so \"to protect our customer environments.\" The advisory says the company itself stopped VPN and two other services during containment."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "352d4106f9cb",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published": "2026-12-25T06:09:38+00:00",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+   "cves": [],
+   "first_seen": "2026-12-25T09:32:18.495808+00:00",
+   "instructions": [
+    "And the project itself opened a community discussion on December 10 on whether its repositories should require signed commits.",
+    "SafeDep raised the alarm in a public issue at 14:40 UTC yesterday, 46 minutes before the listing changed, and filed a private advisory with the project.",
+    "apt: StepSecurity advised pausing installs and upgrades from packages.adoptium.net , including the adoptium-ca-certificates package, until the project confirms credential rotation and a repository review.",
+    "Search DNS, proxy and CI logs for both, and block *.dnslog.cn on build runners and developer machines."
    ],
    "instructions_checked": true
   },
@@ -2291,6 +2219,29 @@
    "instructions_checked": true
   },
   {
+   "id": "7c882282404a",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "published": "2026-12-25T06:53:34+00:00",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "first_seen": "2026-12-25T09:32:18.495808+00:00",
+   "instructions": [
+    "The advisory that accompanied the fix described only a risk of traffic interception.",
+    "A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own AirDrop documentation .",
+    "The fix listed in Monday's security advisory makes that parse failure fatal.",
+    "Its maintainers said in a BoringSSL advisory that the defect sits only in this build and that other software using the library needs no action."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "5d6d007f96a1",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2341,28 +2292,6 @@
    "cves": [],
    "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "7ad7d1ad5b67",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "published": "2026-12-18T05:21:26+00:00",
-   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "instructions": [
-    "\"The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability,\" SonicWall said in an advisory.",
-    "In light of suspected exploitation attempts, users are advised to upgrade to a patched release as soon as possible.",
-    "If immediate action is not an option, SonicWall is recommending that organizations restrict management access to trusted administrative networks, limit SSH access to only specific administrator addresses, and check for the following indicators of compromise -"
-   ],
    "instructions_checked": true
   },
   {
@@ -2595,23 +2524,6 @@
     "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
     "At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "8f64ba1416ff",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "published": "2026-12-18T09:17:00+00:00",
-   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "image": "https://cms.therecord.media/uploads/1027143190_e8b07f0d7d_o_418d2c924a.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3089,28 +3001,6 @@
    "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "d188e5713eff",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "1Password links November security breach to fake job interview",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "published": "2026-12-18T08:13:51+00:00",
-   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [
-    "1Password users should be suspicious of messages claiming they need to secure their accounts in response to the breach, reset their passwords, or verify their account information.",
-    "Instead of clicking links embedded in these emails, they should access their accounts directly through the 1Password app or website and never share their passwords, Secret Keys, or verification codes.",
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
    "instructions_checked": true
   },
   {
@@ -3852,28 +3742,6 @@
    "image_checked": true,
    "instructions": [
     "No further breaches have been detected after a security update was installed in October."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "3a41d3cb0e15",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "published": "2026-12-18T09:16:32+00:00",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [
-    "\"Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities and follow the security recommendations in the SonicWall Knowledge Base article .\"",
-    "However, exploitation affecting customer systems remains unconfirmed,\" the company warned in a security advisory published yesterday.",
-    "Admins who can't immediately install 12.4.3-04052 (platform-hotfix) and higher firmware versions that address these security issues are advised to restrict access to the management interface and block inbound SSH access.",
-    "Most recently, in October, multiple cybersecurity companies flagged another maximum-severity SMA1000 security issue (CVE-2026-102255) as exploited in the wild , but SonicWall has yet to update its security advisory to confirm active exploitation."
    ],
    "instructions_checked": true
   },
@@ -4836,30 +4704,6 @@
    "image_checked": true
   },
   {
-   "id": "ad4e33f9e9d7",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "published": "2026-12-18T09:12:30+00:00",
-   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/11/Barracuda.webp",
-   "cves": [
-    "CVE-2026-151754"
-   ],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [
-    "According to an advisory published by Mandiant this week, the vulnerability stems from how the ESG web interface processes email metadata stored in logs.",
-    "Customers running firmware versions 9.1.x and older need to upgrade to a newer version to receive patches.",
-    "The patch has been distributed to appliances configured to receive security updates automatically.",
-    "Barracuda cautioned that installing the patch doesn’t reverse the modifications attackers made."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "4ce86ff39466",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5399,28 +5243,6 @@
    "instructions": [
     "Due to inadequate authorization checks, an unauthenticated attacker can retrieve information that should not be publicly accessible.",
     "Sites should still plan to upgrade immediately since sensitive data may be exposed even for sites with Drupal Steward,” developers noted."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "8dd5a2defac9",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "published": "2026-12-18T09:06:31+00:00",
-   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/08/SonicWall.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Users are advised to update their appliances as soon as possible, as the security defect might have been exploited in the wild. “SonicWall has been made aware of suspected exploitation attempts targeting this vulnerability.",
-    "To reduce exposure, SonicWall recommends that users restrict management access (TCP 8443) to trusted administrative networks, ensure the management interface is not exposed to the internet, and restrict SSH access (TCP 22) to specific administrator addresses at the upstream firewall.",
-    "Users are also advised to check their devices for potential compromises, especially if the management interface has been exposed to untrusted networks.",
-    "They should look for management API requests from suspicious addresses, unexpected configuration exports, modified SSH configurations, suspicious SSH authorized keys, unexpected SSH logins, and new or modified accounts, scheduled tasks, and startup scripts."
    ],
    "instructions_checked": true
   },
