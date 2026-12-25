@@ -158,6 +158,26 @@
    "instructions_checked": true
   },
   {
+   "id": "27f3cf0a6c70",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Backdoor in Debian anacron seit 2025",
+   "link": "https://borncity.com/blog/2026/12/25/backdoor-in-debian-anacron-seit-2025/",
+   "published": "2026-12-25T09:03:52+00:00",
+   "summary": "Die Nacht zum 24.12.2026 ging die Information über eine Backdoor, die in Debian entdeckt wurde, auf X um. Konkret befindet sich der Code für die Backdoor in anacron – ein Programm zur zeitgesteuerten Ausführung von Aufgaben. Derzeit ist unklar, was … Weiterlesen → Quelle",
+   "image": "https://borncity.com/blog/wp-content/uploads/2015/11/Linux.jpg",
+   "cves": [],
+   "first_seen": "2026-12-25T16:52:15.747571+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Windows 11 26H2: Update erreicht nicht verwaltete PCs mit 24H2 und 25H2 News 25.",
+    "Margarete zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "9e6d7513a498",
    "source": "grahamcluley",
    "source_name": "Graham Cluley",
@@ -780,576 +800,6 @@
    "instructions_checked": true
   },
   {
-   "id": "cca179ff6171",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153096"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "32d7494380cc",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153097"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "d827bca03572",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153200"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "077db064593b",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153201"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "bc3558e4c2ea",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153202"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "99d3b9fe4247",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153203"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "bad56dc9ba29",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153204"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "0ef49e4c1b6e",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153205"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "07551c20f956",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153206"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "cbc70e482703",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153208"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "654020de3fef",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153209"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "a6c13a6e5aa8",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153210"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "fedc1d1e14c7",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153211: Use after free in ViewTransitions in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153211"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "042ebc5a5362",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153212: Uninitialized resource in ServiceWorker in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153212"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "676cec7bd5d8",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153213: Improper initialization in Simple in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153213"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "6bbf28f082fe",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153214: Incorrect authorization in Bindings in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153214"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "e369affa0e64",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153215: Use after free in Grid in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153215"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "0aedd002fd29",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153216: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153216"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "17461d930f16",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153217: Use after free in DOMStorage in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153217"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "299a12b5bb5b",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153218: Non-equivalent data transformation in WebSQL in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153218"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "15b956b7c21f",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153219: Use after free in Frames in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153219",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153219"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "5f9c95a9d0ce",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153220"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "9b663915532f",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153221: Use after free in Translate in Google Chrome on on Android",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153221",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153221"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "ca55b690dd03",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153222: Type confusion in Workers in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153222"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "88fe52d05a71",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153223: Missing authorization in PDF in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153223"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "6d1d83fb8a65",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153224: Race condition in Turbolev in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153224",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153224"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "df4fcf2d9b94",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153225"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "3be2ceb72688",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153228: Use after free in Safebrowsing in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153228",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153228"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "bad285bbc1f2",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153229: Use after free in WebGL in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153229"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "fc8ea88924b6",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-153230: Use after free in Blink in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-   "image": null,
-   "cves": [
-    "CVE-2026-153230"
-   ],
-   "first_seen": "2026-12-19T00:22:38.610066+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "759d86f938fd",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -1469,27 +919,6 @@
    "instructions_checked": true
   },
   {
-   "id": "e1dc9bae8138",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "published": "2026-12-18T11:13:35+00:00",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "instructions": [
-    "Users on 9.x should move to 9.2.17, and users on both 10.1.x and 10.2.x to 10.2.2, the advisory's per-branch instructions say.",
-    "Canada's Centre for Cyber Security urged administrators to apply the updates in a patch advisory on Thursday.",
-    "CVE-2026-150577 causes the proxy to treat a request with two Transfer-Encoding: chunked header lines as having no body, the project's security advisory says.",
-    "For deployments that cannot update yet, Corgea suggests removing unneeded optional plugins and rejecting requests that carry more than one Transfer-Encoding line or repeat the chunked value at a front-end proxy or web application firewall."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "faf1780da4d8",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1585,27 +1014,6 @@
    "first_seen": "2026-12-22T04:00:02.528628+00:00",
    "instructions": [
     "Online customers: Remove the client secret (password) associated with the Click application registration in Microsoft Entra ID."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "3ae866dfddc0",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "published": "2026-12-18T12:02:23+00:00",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "instructions": [
-    "\"This advisory is not a separate vulnerability,\" the project said in the unauthenticated-route advisory , which covers how to reach the same injection step from a request that failed authentication.",
-    "The full list of recent advisories is on the project's advisory index .",
-    "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.",
-    "Two of the advisories are rated critical, at 9.9 and 9.8 out of 10."
    ],
    "instructions_checked": true
   },
@@ -1917,26 +1325,6 @@
    "instructions_checked": true
   },
   {
-   "id": "8a086d7abc34",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "published": "2026-12-18T11:25:19+00:00",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "instructions": [
-    "Closing that gap takes security control validation, the practice you already apply to firewalls, EDR systems, and email gateways: run real attacks against the control as deployed, record what it did, fix what it mistakenly allowed through, and run it all again.",
-    "When an attack gets through, you must fix the weakness outside the model: restrict what the agent's tools can reach and authorize each action before it runs instead of letting the model decide.",
-    "Each result includes the prompt, the response, and the reasoning behind the verdict, with mitigation guidance for each attack subcategory ."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "993e626fc65e",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1976,6 +1364,22 @@
     "Nomios said in its SOC advisory that its monitoring detected misuse starting at about 01:38 UTC on Sunday: failed and successful sign-ins using application credentials against Microsoft Entra applications linked to Ivanti ITSM integrations.",
     "Ivanti's disruption timeline opened with a global VPN outage on Friday, and at 22:19 UTC that night the company cut access to all environments in its WAZ region, saying it did so \"to protect our customer environments.\" The advisory says the company itself stopped VPN and two other services during containment."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "ae09608f5ff7",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "published": "2026-12-25T10:01:01+00:00",
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+   "cves": [],
+   "first_seen": "2026-12-25T16:52:15.747571+00:00",
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2219,6 +1623,27 @@
    "instructions_checked": true
   },
   {
+   "id": "97f72a19083b",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "published": "2026-12-25T09:15:38+00:00",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+   "cves": [],
+   "first_seen": "2026-12-25T16:52:15.747571+00:00",
+   "instructions": [
+    "In his tests, each of the three flaws allowed a client who should have failed that check to get through.",
+    "A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected.",
+    "The first of the pair is rated Low on the vendor's advisory index , and its CVE record points at a different pull request.",
+    "The company's machine-readable advisories are organized one document per CVE, so a feed or scanner built on them has no entry that points at these behaviors."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "7c882282404a",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2292,24 +1717,6 @@
    "cves": [],
    "first_seen": "2026-12-21T23:09:48.610252+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "12db1dfe5357",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "published": "2026-12-18T11:37:38+00:00",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "instructions": [
-    "The backdoor, built with .NET Native AOT, is installed as a LaunchAgent masquerading as an update checker and periodically contacts an external server for shell, download, and upload tasks."
-   ],
    "instructions_checked": true
   },
   {
@@ -2484,49 +1891,6 @@
    "instructions_checked": true
   },
   {
-   "id": "da5dc26b98a4",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "published": "2026-12-18T11:26:00+00:00",
-   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
-   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_18_at_11_22_20_9111280f93.png",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [
-    "It advised consumers to use strong, unique passwords and follow instructions from the affected companies."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "92642746f4c0",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "published": "2026-12-18T15:22:00+00:00",
-   "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-   "image": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
-   "cves": [
-    "CVE-2017-10271"
-   ],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The ICO found the risk to the personal data held on the system should have “outweighed the burden and associated costs” of patching it.",
-    "It advised them not to reply to, click links, open attachments or share personal information if they are unsure whether a message is genuine.",
-    "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-    "At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "9b26e0db5744",
    "source": "therecord",
    "source_name": "The Record",
@@ -2558,27 +1922,6 @@
    "first_seen": "2026-12-21T16:17:23.449158+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "f0c924e34cbd",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "published": "2026-12-18T14:20:00+00:00",
-   "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-   "image": "https://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Anyone who interacted with CITA Lab should report their contact to the FBI, according to the advisory.",
-    "During the second interview of the victim, the Binance employee was told to download an assignment that contained a malicious code repository, similar to the one described in the FBI’s advisory.",
-    "The social engineering campaign is targeting development operations (DevOps) employees of blockchain and cryptocurrency companies that have access to systems that can enable lucrative crypto thefts."
-   ],
    "instructions_checked": true
   },
   {
@@ -2743,23 +2086,6 @@
    "image": "https://cms.therecord.media/uploads/pentagon_dod_sign_88f707b288.jpg",
    "cves": [],
    "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "cd999295a3b5",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "published": "2026-12-18T15:21:00+00:00",
-   "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
-   "image": "https://cms.therecord.media/uploads/orlen_gas_station_pexels_merwak_raw_29e9335c01.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -3080,28 +2406,6 @@
    "instructions_checked": true
   },
   {
-   "id": "6536eaddc32d",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "published": "2026-12-18T11:24:48+00:00",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Barracuda added that the patch has already been automatically deployed to ESG appliances with automatic patching enabled and asked admins to apply it manually as soon as possible if their systems are still not running the latest firmware.",
-    "Admins who can't immediately patch vulnerable appliances are advised to restrict web interface access to trusted networks and use network access controls to limit exposure.",
-    "\"Applying the patch prevents further exploitation of this vulnerability, but it does not remove files or configuration changes an attacker may already have made on an appliance.",
-    "\"Customers who observe unexpected files, unexpected scheduled tasks, or unexplained gaps in appliance logs, or who believe their appliance may have been compromised, should contact Barracuda Support immediately.\""
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "213f4ab6d70f",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3118,28 +2422,6 @@
    "instructions": [
     "Casio continues to assess the incident's potential impact and advises customers to remain vigilant against suspicious emails and text messages.",
     "Customers who made purchases through Casio's official online stores and have accounts on the platforms should be cautious of unsolicited communications, avoid clicking suspicious links or downloading attachments, and never share their passwords or payment details with unknown senders."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "21ab7510fabb",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "published": "2026-12-18T15:00:10+00:00",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior.",
-   "image": "https://www.bleepstatic.com/content/posts/2026/12/17/anaconda-mobile-chatbot.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Organizations must rethink their security practices to meet the scale of AI chatbots, or risk facing security threat and reputational damage.",
-    "Within five messages, 48% of conversations ended in a prohibited recommendation.",
-    "Guardrails should govern agent behavior broadly, not just block security exploits.",
-    "If a scan returns an unsatisfactory result, organizations then should harden the system prompt, deploy targeted guardrails, and continuously rescan to ensure that the chatbot is now acting according to company policy."
    ],
    "instructions_checked": true
   },
@@ -3225,28 +2507,6 @@
     "They should also restrict access to the management console to a VPN or internal network and check Ops Manager logs for newly registered accounts with Unicode spellings similar to existing administrators or unexpected password reset events.",
     "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
     "Tracked as CVE-2026-155101 , this authentication bypass flaw lets unauthenticated attackers reset the password of any local user when self-registration is enabled (this feature is toggled on by default)."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "f23de44869f1",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "published": "2026-12-18T10:20:40+00:00",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Deloitte.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Founded in 1845, Deloitte is now a multinational corporation with nearly 500,000 employees, providing audit, consulting, tax, and advisory services to over 9,000 US companies and almost 90% of the Fortune 500.",
-    "\"Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts.",
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -3371,6 +2631,25 @@
     "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
     "Microsoft: Users may need to reinstall Windows to fix update failures",
     "Book a Token Security demo to see how to review and revoke agent access."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "4a3ad37d1c0f",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "published": "2026-12-25T15:21:32+00:00",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+   "cves": [],
+   "first_seen": "2026-12-25T16:52:15.747571+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Users running affected versions of Anacron should upgrade to a package containing the fix and check their systems for signs of compromise."
    ],
    "instructions_checked": true
   },
@@ -3890,37 +3169,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a9ddf10af16b",
-   "source": "cisa",
-   "source_name": "CISA Cybersecurity Advisories",
-   "official": true,
-   "source_type": "advisory",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "published": "2026-12-18T12:00:00+00:00",
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted…",
-   "image": null,
-   "cves": [
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868",
-    "CVE-2026-146879",
-    "CVE-2026-146888",
-    "CVE-2026-152070",
-    "CVE-2026-152079",
-    "CVE-2026-155111",
-    "CVE-2026-155112",
-    "CVE-2026-155117"
-   ],
-   "first_seen": "2026-12-18T21:03:54.322748+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "cf9436cdbd7c",
    "source": "cisa",
    "source_name": "CISA Cybersecurity Advisories",
@@ -4013,22 +3261,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-21T16:17:23.449158+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "6538180a1b23",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "published": "2026-12-18T15:00:00+00:00",
-   "summary": "If your team can't report time to ownership, you need to build that metric.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -4157,22 +3389,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-20T17:52:17.060346+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "24098f0ad556",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "published": "2026-12-18T14:00:00+00:00",
-   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -4494,23 +3710,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2328275b7d04",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "AI Used to Recover Shredded Documents",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-   "published": "2026-12-18T12:01:55+00:00",
-   "summary": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!…",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "b72ee3651171",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -4783,27 +3982,6 @@
    "image_checked": true
   },
   {
-   "id": "52eb28b41ea4",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-18T11:41:57+00:00",
-   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [
-    "No fixed release has been publicly confirmed, as Ping Identity’s advisory requires a support login.",
-    "While BOD 26-04 applies only to federal agencies, all organizations should review CISA’s KEV list and prioritize patching the vulnerabilities it identifies.",
-    "The agency recommends discontinuing vulnerable products when patching is not possible."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "8e0376cbfef9",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4841,23 +4019,6 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
-  },
-  {
-   "id": "4c319c4a75e3",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "published": "2026-12-18T14:31:09+00:00",
-   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
   },
   {
    "id": "bfbb9f36e580",
@@ -4941,21 +4102,23 @@
    "instructions_checked": true
   },
   {
-   "id": "890f0950b343",
+   "id": "d40cf565d754",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "published": "2026-12-18T14:36:17+00:00",
-   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek.",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "published": "2026-12-25T12:33:46+00:00",
+   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek.",
    "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
    "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
+   "first_seen": "2026-12-25T16:52:15.747571+00:00",
    "image_checked": true,
    "instructions": [
-    "Bugs from Italian AI hacking alert land in CISA KEV CISA’s latest KEV update appears to draw heavily on a November alert from CSIRT Italia about AI agents being used to hack large numbers of systems within hours."
+    "Services have been restored and customers have been advised to rotate credentials.",
+    "Microsoft is not aware of exploitation and is developing a patch.",
+    "The botnet can find new targets, remove rival malware, and launch DDoS attacks."
    ],
    "instructions_checked": true
   },
@@ -5032,23 +4195,6 @@
     "He also expressed some more pointed criticisms in a social media post on Sunday. “We must fundamentally change the balance between offense and defense to give defenders a structural advantage,” Nadella wrote .",
     "He argued that labs should give people who work on defense against AI incursions “trusted early access to the most advanced AI capabilities while restricting their use by malicious actors.” It’s an approach that’s already been adopted by leading developers."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "f05550628616",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "published": "2026-12-18T12:53:57+00:00",
-   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/08/Microsoft-Azure.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -5133,23 +4279,6 @@
    "image_checked": true
   },
   {
-   "id": "9616900b4a35",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "published": "2026-12-18T12:20:42+00:00",
-   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-18T16:51:34.930966+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "96e5a290c4bb",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -5221,28 +4350,6 @@
    "instructions": [
     "ScyllaDB customers are advised to rotate credentials for all databases, review how the credentials were used starting December 16, remove unknown IP addresses from allowlists, and remove all permissions, roles, or users they did not create.",
     "Eleven customers were affected, and data exfiltration was observed on a small set of clusters, ScyllaDB noted in an incident update ."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "c738d75e21f6",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "published": "2026-12-18T11:04:15+00:00",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Drupal.jpg",
-   "cves": [
-    "CVE-2026-154269"
-   ],
-   "first_seen": "2026-12-18T11:12:51.949472+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Due to inadequate authorization checks, an unauthenticated attacker can retrieve information that should not be publicly accessible.",
-    "Sites should still plan to upgrade immediately since sensitive data may be exposed even for sites with Drupal Steward,” developers noted."
    ],
    "instructions_checked": true
   },
