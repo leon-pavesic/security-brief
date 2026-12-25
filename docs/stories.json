@@ -51,26 +51,6 @@
    "url": "story/922b219737d5.html"
   },
   {
-   "id": "76687b0fff96",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 17:44 UTC",
-   "sources": "The Hacker News",
-   "url": "story/76687b0fff96.html"
-  },
-  {
-   "id": "ffab61f442dd",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have…",
-   "priority": "High",
-   "category": "Attacks & Breaches",
-   "date": "24 Dec 2026, 20:35 UTC",
-   "sources": "BleepingComputer, SecurityWeek",
-   "url": "story/ffab61f442dd.html"
-  },
-  {
    "id": "4e67fbbc0fdc",
    "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
    "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber…",
@@ -79,6 +59,16 @@
    "date": "23 Dec 2026, 23:01 UTC",
    "sources": "Born's IT and Windows Blog, Microsoft Security Blog",
    "url": "story/4e67fbbc0fdc.html"
+  },
+  {
+   "id": "ffab61f442dd",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "24 Dec 2026, 20:35 UTC",
+   "sources": "BleepingComputer, SecurityWeek",
+   "url": "story/ffab61f442dd.html"
   },
   {
    "id": "d701f336a61a",
@@ -149,6 +139,26 @@
    "date": "21 Dec 2026, 15:10 UTC",
    "sources": "The Hacker News",
    "url": "story/2bfa370fefb6.html"
+  },
+  {
+   "id": "89c144aa7398",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\"…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "25 Dec 2026, 17:19 UTC",
+   "sources": "The Hacker News",
+   "url": "story/89c144aa7398.html"
+  },
+  {
+   "id": "e0673355fb32",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "25 Dec 2026, 15:53 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e0673355fb32.html"
   },
   {
    "id": "d40cf565d754",
@@ -311,36 +321,6 @@
    "url": "story/a6dd26e2925d.html"
   },
   {
-   "id": "213f4ab6d70f",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 20:56 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/213f4ab6d70f.html"
-  },
-  {
-   "id": "0754c253199f",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 20:00 UTC",
-   "sources": "The Record",
-   "url": "story/0754c253199f.html"
-  },
-  {
-   "id": "c14f20ea4642",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 18:33 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/c14f20ea4642.html"
-  },
-  {
    "id": "f53af1ab990d",
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool…",
@@ -431,16 +411,6 @@
    "url": "story/e28c0645ad00.html"
   },
   {
-   "id": "7174ad189a40",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 21:36 UTC",
-   "sources": "Dark Reading",
-   "url": "story/7174ad189a40.html"
-  },
-  {
    "id": "59c0cccf8051",
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
    "summary": "",
@@ -449,6 +419,16 @@
    "date": "09 Feb 2027, 16:00 UTC",
    "sources": "Dark Reading",
    "url": "story/59c0cccf8051.html"
+  },
+  {
+   "id": "e24ba72ff7ed",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "25 Dec 2026, 18:28 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e24ba72ff7ed.html"
   },
   {
    "id": "4a3ad37d1c0f",
@@ -591,34 +571,34 @@
    "url": "story/ff47f520d740.html"
   },
   {
-   "id": "5e71ec480592",
-   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes…",
+   "id": "213f4ab6d70f",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 20:56 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/213f4ab6d70f.html"
+  },
+  {
+   "id": "0754c253199f",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
    "date": "23 Dec 2026, 20:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/5e71ec480592.html"
+   "sources": "The Record",
+   "url": "story/0754c253199f.html"
   },
   {
-   "id": "81ab2af2103d",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in…",
+   "id": "c14f20ea4642",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "23 Dec 2026, 19:36 UTC",
-   "sources": "The Hacker News",
-   "url": "story/81ab2af2103d.html"
-  },
-  {
-   "id": "b2ee2c5edb0a",
-   "title": "Healthcare Gets New AI-Focused Playbooks",
-   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "23 Dec 2026, 18:49 UTC",
-   "sources": "Dark Reading",
-   "url": "story/b2ee2c5edb0a.html"
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 18:33 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/c14f20ea4642.html"
   },
   {
    "id": "e893e1ee6018",
@@ -981,16 +961,6 @@
    "url": "story/f2bf7c7ca86f.html"
   },
   {
-   "id": "301d059be026",
-   "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
-   "summary": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 18:30 UTC",
-   "sources": "Graham Cluley",
-   "url": "story/301d059be026.html"
-  },
-  {
    "id": "ebb75d44fa76",
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or…",
@@ -1051,54 +1021,34 @@
    "url": "story/f9723d4f526d.html"
   },
   {
-   "id": "bbafc4e6bd92",
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was…",
+   "id": "5e71ec480592",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 21:25 UTC",
-   "sources": "The Record",
-   "url": "story/bbafc4e6bd92.html"
-  },
-  {
-   "id": "32a326985973",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 20:19 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/32a326985973.html"
-  },
-  {
-   "id": "9e6d7513a498",
-   "title": "Smashing Security podcast #498: Christmas special 2026",
-   "summary": "It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "23 Dec 2026, 19:15 UTC",
-   "sources": "Graham Cluley",
-   "url": "story/9e6d7513a498.html"
-  },
-  {
-   "id": "eddce57f8f85",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 17:40 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/eddce57f8f85.html"
-  },
-  {
-   "id": "e6213f203961",
-   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 17:05 UTC",
+   "category": "AI Risk Lab",
+   "date": "23 Dec 2026, 20:00 UTC",
    "sources": "Dark Reading",
-   "url": "story/e6213f203961.html"
+   "url": "story/5e71ec480592.html"
+  },
+  {
+   "id": "81ab2af2103d",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "23 Dec 2026, 19:36 UTC",
+   "sources": "The Hacker News",
+   "url": "story/81ab2af2103d.html"
+  },
+  {
+   "id": "b2ee2c5edb0a",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "23 Dec 2026, 18:49 UTC",
+   "sources": "Dark Reading",
+   "url": "story/b2ee2c5edb0a.html"
   },
   {
    "id": "df3144809d9f",
@@ -1371,24 +1321,54 @@
    "url": "story/1834648a13ab.html"
   },
   {
-   "id": "96d4e41f6a10",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their…",
+   "id": "bbafc4e6bd92",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was…",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 21:11 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/96d4e41f6a10.html"
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 21:25 UTC",
+   "sources": "The Record",
+   "url": "story/bbafc4e6bd92.html"
   },
   {
-   "id": "715f3b40e6ac",
-   "title": "Accelerating the transition to stronger cryptography",
-   "summary": "We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk. Cryptography underpins…",
+   "id": "32a326985973",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 17:00 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/715f3b40e6ac.html"
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 20:19 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/32a326985973.html"
+  },
+  {
+   "id": "9e6d7513a498",
+   "title": "Smashing Security podcast #498: Christmas special 2026",
+   "summary": "It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "23 Dec 2026, 19:15 UTC",
+   "sources": "Graham Cluley",
+   "url": "story/9e6d7513a498.html"
+  },
+  {
+   "id": "eddce57f8f85",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 17:40 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/eddce57f8f85.html"
+  },
+  {
+   "id": "e6213f203961",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 17:05 UTC",
+   "sources": "Dark Reading",
+   "url": "story/e6213f203961.html"
   },
   {
    "id": "8c199f247f37",
@@ -1819,96 +1799,6 @@
    "date": "18 Dec 2026, 22:03 UTC",
    "sources": "Schneier on Security",
    "url": "story/488f7b79062c.html"
-  },
-  {
-   "id": "89e6da27de6d",
-   "title": "State Department takes systems offline amid cybersecurity investigation",
-   "summary": "According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some of its systems offline after an undisclosed \"potential security…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 20:48 UTC",
-   "sources": "Ars Technica Security",
-   "url": "story/89e6da27de6d.html"
-  },
-  {
-   "id": "8e65929329f3",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 20:12 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/8e65929329f3.html"
-  },
-  {
-   "id": "d01a38becf65",
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 20:11 UTC",
-   "sources": "Dark Reading",
-   "url": "story/d01a38becf65.html"
-  },
-  {
-   "id": "80944e86e423",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 19:54 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/80944e86e423.html"
-  },
-  {
-   "id": "60eaf6ccf8c8",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "18 Dec 2026, 18:38 UTC",
-   "sources": "Dark Reading",
-   "url": "story/60eaf6ccf8c8.html"
-  },
-  {
-   "id": "842f889b3c36",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 18:32 UTC",
-   "sources": "The Record",
-   "url": "story/842f889b3c36.html"
-  },
-  {
-   "id": "3f7cfb7c7d37",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 17:45 UTC",
-   "sources": "The Hacker News",
-   "url": "story/3f7cfb7c7d37.html"
-  },
-  {
-   "id": "e54c613aa544",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "summary": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 17:23 UTC",
-   "sources": "Ars Technica Security",
-   "url": "story/e54c613aa544.html"
-  },
-  {
-   "id": "479426669976",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "summary": "Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change? On December 2…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "18 Dec 2026, 17:00 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/479426669976.html"
   }
  ]
 }
