@@ -1080,47 +1080,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2bccd7938749",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "published": "2026-12-19T06:57:04+00:00",
-   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
-   "cves": [],
-   "first_seen": "2026-12-19T11:01:19.581903+00:00",
-   "instructions": [
-    "\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said .",
-    "Users who have downloaded one of the aforementioned apps are advised to uninstall them with immediate effect, sign out of other sessions from a trusted device, and change their account passwords.",
-    "\"Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time.\""
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a325a7c33da2",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "published": "2026-12-19T07:23:54+00:00",
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
-   "cves": [],
-   "first_seen": "2026-12-19T11:01:19.581903+00:00",
-   "instructions": [
-    "Installing the package is not enough on its own: the host must be rebooted into the new kernel.",
-    "A memory-error detector called KASAN then recorded the kernel reading freed memory in its IPv4 options code, the same use-after-free the October patch fixes.",
-    "Ubuntu: 5.15.0-203.213 for 22.04 LTS, 6.8.0-149.149 for 24.04 LTS, and 7.0.0-43.43 for 26.04 LTS, per the distribution's package status page and update notice .",
-    "Red Hat Enterprise Linux: match the installed release to its kernel update through Red Hat's security bulletin ."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "ed64ef5091a0",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1253,27 +1212,6 @@
    "cves": [],
    "first_seen": "2026-12-25T21:55:02.040894+00:00",
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "fb7a1aeafc60",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "published": "2026-12-19T06:49:06+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
-   "cves": [],
-   "first_seen": "2026-12-19T11:01:19.581903+00:00",
-   "instructions": [
-    "Customers who are running version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix.",
-    "Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the fixes on January 1, 2027, pursuant to Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk.",
-    "As previously reported by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that \"CVE-2026-152070 and CVE-2026-152079 are exploited in the wild.\"",
-    "\"Before you install this update, update Acronis Cyber Cloud and the protection agent to version C26.11,\" Acronis said ."
-   ],
    "instructions_checked": true
   },
   {
@@ -1781,6 +1719,24 @@
    "cves": [],
    "first_seen": "2026-12-22T11:23:09.740671+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "90da9cebf1c7",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "published": "2026-12-26T06:46:11+00:00",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+   "cves": [],
+   "first_seen": "2026-12-26T08:51:56.024403+00:00",
+   "instructions": [
+    "The disclosure also follows a decision by Electrolux to disable online payment gateways on its Australian websites following the discovery of an RTCGnaw-linked skimmer, ABC News and News.com.au reported."
+   ],
    "instructions_checked": true
   },
   {
