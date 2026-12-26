@@ -1451,6 +1451,22 @@
    "instructions_checked": true
   },
   {
+   "id": "b9394972bca7",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published": "2026-12-26T08:47:44+00:00",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+   "cves": [],
+   "first_seen": "2026-12-26T15:38:42.080758+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "6897a54dd161",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2334,6 +2350,23 @@
    "instructions_checked": true
   },
   {
+   "id": "17a9de14ad22",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "published": "2026-12-26T15:32:34+00:00",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
+   "cves": [],
+   "first_seen": "2026-12-26T15:38:42.080758+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "cee293d629be",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2459,27 +2492,6 @@
    "instructions_checked": true
   },
   {
-   "id": "f595eb2636fc",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "published": "2026-12-19T15:26:32+00:00",
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
-   "cves": [],
-   "first_seen": "2026-12-19T19:44:52.428256+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "b818d4dd1419",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2498,27 +2510,6 @@
     "\"It is possible that a motivated attacker could crack the hashes and obtain the plain-text passwords, which is why we are recommending that you change them if they are still being used.",
     "They also advised users to change older passwords used on itch.io before April 2015 if they still use them on other websites, and to enable two-factor authentication in their itch.io account settings.",
     "Financial services giant Voya discloses data breach affecting advisors"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "854a0a1dc090",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-   "published": "2026-12-19T15:26:32+00:00",
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
-   "cves": [],
-   "first_seen": "2026-12-19T15:49:36.303226+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.",
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -2647,6 +2638,28 @@
    "instructions_checked": true
   },
   {
+   "id": "a4d4eb392296",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "published": "2026-12-26T14:31:40+00:00",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
+   "cves": [],
+   "first_seen": "2026-12-26T15:38:42.080758+00:00",
+   "image_checked": true,
+   "instructions": [
+    "For those updating from a previous version, Kali recommends using the following commands to upgrade to the latest version.",
+    "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+    "In the Kali Linux 2026.4 announcement , the developers explained that these security updates must first become available in Debian Testing before undergoing Kali's quality assurance testing and being distributed to users.",
+    "TicWatch Pro 3 users can also install and update apps directly through the NetHunter Store."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "0bdc250ceaea",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2662,28 +2675,6 @@
    "image_checked": true,
    "instructions": [
     "Customers are advised to be cautious of suspicious communications, avoid clicking URLs or opening attachments, and contact its customer support line if they identify unauthorized account activity or KFC Card charges."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "dd53c142f6d7",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "published": "2026-12-19T15:17:34+00:00",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
-   "cves": [],
-   "first_seen": "2026-12-19T15:49:36.303226+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The current recommended action is to be cautious about unsolicited communications that may impersonate the firm or its services.",
-    "“Please exercise caution and refrain from accessing any URLs provided, replying, or disclosing personal information,” Konami advised .",
-    "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -3755,28 +3746,6 @@
    "image_checked": true
   },
   {
-   "id": "bfbb9f36e580",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "published": "2026-12-19T12:58:06+00:00",
-   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-19T15:49:36.303226+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Users running version 1.9.4 of the plugin are advised to downgrade to version 1.9.3 until a patch is released for them.",
-    "Acronis published an advisory on December 15 and updated it on December 17 to warn that the two flaws have been exploited in limited, targeted attacks.",
-    "On Friday, the US cybersecurity agency CISA added both flaws to its Known Exploited Vulnerabilities ( KEV ) catalog, instructing federal civilian agencies to patch them by January 1, 2027.",
-    "The update patches three other high-severity bugs and one medium-severity weakness."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "3909bd126ca4",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4048,23 +4017,6 @@
    "instructions": [
     "In response to the incident, the company launched incident response protocols, terminated the attacker’s access, and reset user passwords."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "c4a250f127c4",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "published": "2026-12-19T12:24:27+00:00",
-   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-19T15:49:36.303226+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {

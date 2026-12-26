@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T08:51:56+00:00",
-  "sources_ok": 18,
+  "generated": "2026-12-26T15:38:42+00:00",
+  "sources_ok": 17,
   "sources_total": 19,
   "sources": [
     {
@@ -72,8 +72,9 @@
     {
       "id": "securityweek",
       "name": "SecurityWeek",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 504: Gateway Timeout"
     },
     {
       "id": "grahamcluley",
@@ -119,7 +120,7 @@
       "count": 6
     }
   ],
-  "stories": 179,
+  "stories": 178,
   "analysis_articles": 3,
   "critical": 3,
   "high": 2,
