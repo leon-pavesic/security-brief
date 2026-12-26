@@ -51,16 +51,6 @@
    "url": "story/922b219737d5.html"
   },
   {
-   "id": "4e67fbbc0fdc",
-   "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
-   "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber…",
-   "priority": "High",
-   "category": "Patch Radar",
-   "date": "23 Dec 2026, 23:01 UTC",
-   "sources": "Born's IT and Windows Blog, Microsoft Security Blog",
-   "url": "story/4e67fbbc0fdc.html"
-  },
-  {
    "id": "ffab61f442dd",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have…",
@@ -89,6 +79,16 @@
    "date": "24 Dec 2026, 10:50 UTC",
    "sources": "Born's IT and Windows Blog, Microsoft Security Response Center",
    "url": "story/111e9d0e7908.html"
+  },
+  {
+   "id": "4e67fbbc0fdc",
+   "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
+   "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "23 Dec 2026, 23:01 UTC",
+   "sources": "Born's IT and Windows Blog, Microsoft Security Blog",
+   "url": "story/4e67fbbc0fdc.html"
   },
   {
    "id": "d99de7097230",
@@ -201,16 +201,6 @@
    "url": "story/4586c4d4f4e2.html"
   },
   {
-   "id": "330d95eb94a7",
-   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "23 Dec 2026, 22:51 UTC",
-   "sources": "Dark Reading",
-   "url": "story/330d95eb94a7.html"
-  },
-  {
    "id": "9a35b8d8d09e",
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
    "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under…",
@@ -311,14 +301,14 @@
    "url": "story/380b317eaf55.html"
   },
   {
-   "id": "a6dd26e2925d",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "summary": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no…",
+   "id": "330d95eb94a7",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "23 Dec 2026, 22:22 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/a6dd26e2925d.html"
+   "category": "AI Risk Lab",
+   "date": "23 Dec 2026, 22:51 UTC",
+   "sources": "Dark Reading",
+   "url": "story/330d95eb94a7.html"
   },
   {
    "id": "f53af1ab990d",
@@ -419,6 +409,26 @@
    "date": "09 Feb 2027, 16:00 UTC",
    "sources": "Dark Reading",
    "url": "story/59c0cccf8051.html"
+  },
+  {
+   "id": "c160a64b505c",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "25 Dec 2026, 22:10 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c160a64b505c.html"
+  },
+  {
+   "id": "5bc7e765c6c5",
+   "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+   "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "25 Dec 2026, 22:01 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/5bc7e765c6c5.html"
   },
   {
    "id": "e24ba72ff7ed",
@@ -569,6 +579,16 @@
    "date": "24 Dec 2026, 06:29 UTC",
    "sources": "SecurityWeek",
    "url": "story/ff47f520d740.html"
+  },
+  {
+   "id": "a6dd26e2925d",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "summary": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "23 Dec 2026, 22:22 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/a6dd26e2925d.html"
   },
   {
    "id": "213f4ab6d70f",
@@ -949,16 +969,6 @@
    "date": "19 Dec 2026, 07:23 UTC",
    "sources": "The Hacker News",
    "url": "story/a325a7c33da2.html"
-  },
-  {
-   "id": "f2bf7c7ca86f",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "18 Dec 2026, 22:41 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/f2bf7c7ca86f.html"
   },
   {
    "id": "ebb75d44fa76",
@@ -1789,16 +1799,6 @@
    "date": "19 Dec 2026, 06:49 UTC",
    "sources": "The Hacker News",
    "url": "story/fb7a1aeafc60.html"
-  },
-  {
-   "id": "488f7b79062c",
-   "title": "Friday Squid Blogging: Two Hours of Squid",
-   "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "18 Dec 2026, 22:03 UTC",
-   "sources": "Schneier on Security",
-   "url": "story/488f7b79062c.html"
   }
  ]
 }
