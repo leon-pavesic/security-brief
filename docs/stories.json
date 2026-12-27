@@ -131,16 +131,6 @@
    "url": "story/17a9de14ad22.html"
   },
   {
-   "id": "b9394972bca7",
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "26 Dec 2026, 08:47 UTC",
-   "sources": "The Hacker News",
-   "url": "story/b9394972bca7.html"
-  },
-  {
    "id": "ffab61f442dd",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have…",
@@ -219,6 +209,16 @@
    "date": "26 Dec 2026, 16:49 UTC",
    "sources": "BleepingComputer",
    "url": "story/ada30f1d438a.html"
+  },
+  {
+   "id": "b9394972bca7",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "26 Dec 2026, 08:47 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b9394972bca7.html"
   },
   {
    "id": "89c144aa7398",
@@ -399,16 +399,6 @@
    "date": "26 Dec 2026, 14:31 UTC",
    "sources": "BleepingComputer",
    "url": "story/a4d4eb392296.html"
-  },
-  {
-   "id": "90da9cebf1c7",
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "26 Dec 2026, 06:46 UTC",
-   "sources": "The Hacker News",
-   "url": "story/90da9cebf1c7.html"
   },
   {
    "id": "d46863fba7ac",
@@ -811,6 +801,16 @@
    "url": "story/4c1e91f01a2e.html"
   },
   {
+   "id": "90da9cebf1c7",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "26 Dec 2026, 06:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/90da9cebf1c7.html"
+  },
+  {
    "id": "c160a64b505c",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle…",
@@ -859,56 +859,6 @@
    "date": "25 Dec 2026, 10:01 UTC",
    "sources": "The Hacker News",
    "url": "story/ae09608f5ff7.html"
-  },
-  {
-   "id": "97f72a19083b",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "25 Dec 2026, 09:15 UTC",
-   "sources": "The Hacker News",
-   "url": "story/97f72a19083b.html"
-  },
-  {
-   "id": "27f3cf0a6c70",
-   "title": "Backdoor in Debian anacron seit 2025",
-   "summary": "Die Nacht zum 24.12.2026 ging die Information über eine Backdoor, die in Debian entdeckt wurde, auf X um. Konkret befindet sich der Code für die Backdoor in anacron –…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "25 Dec 2026, 09:03 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/27f3cf0a6c70.html"
-  },
-  {
-   "id": "7c882282404a",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "25 Dec 2026, 06:53 UTC",
-   "sources": "The Hacker News",
-   "url": "story/7c882282404a.html"
-  },
-  {
-   "id": "352d4106f9cb",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "25 Dec 2026, 06:09 UTC",
-   "sources": "The Hacker News",
-   "url": "story/352d4106f9cb.html"
-  },
-  {
-   "id": "ed64ef5091a0",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "25 Dec 2026, 05:46 UTC",
-   "sources": "The Hacker News",
-   "url": "story/ed64ef5091a0.html"
   },
   {
    "id": "c56c5ab286a0",
@@ -1279,6 +1229,56 @@
    "date": "21 Dec 2026, 08:37 UTC",
    "sources": "SecurityWeek",
    "url": "story/1834648a13ab.html"
+  },
+  {
+   "id": "97f72a19083b",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "25 Dec 2026, 09:15 UTC",
+   "sources": "The Hacker News",
+   "url": "story/97f72a19083b.html"
+  },
+  {
+   "id": "27f3cf0a6c70",
+   "title": "Backdoor in Debian anacron seit 2025",
+   "summary": "Die Nacht zum 24.12.2026 ging die Information über eine Backdoor, die in Debian entdeckt wurde, auf X um. Konkret befindet sich der Code für die Backdoor in anacron –…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "25 Dec 2026, 09:03 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/27f3cf0a6c70.html"
+  },
+  {
+   "id": "7c882282404a",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "25 Dec 2026, 06:53 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7c882282404a.html"
+  },
+  {
+   "id": "352d4106f9cb",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "25 Dec 2026, 06:09 UTC",
+   "sources": "The Hacker News",
+   "url": "story/352d4106f9cb.html"
+  },
+  {
+   "id": "ed64ef5091a0",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "25 Dec 2026, 05:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/ed64ef5091a0.html"
   },
   {
    "id": "ebb75d44fa76",
