@@ -1034,6 +1034,48 @@
    "instructions_checked": true
   },
   {
+   "id": "28c1c0e3862a",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "published": "2026-12-28T04:16:20+00:00",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "instructions": [
+    "In its security advisory , the project said a WS or WSS connector must be enabled and reachable for an attack to work, and that WebSocket transport is \"disabled by default in the standard broker configuration.\" It credits security researcher Kimheng Lim, under the handle scarface, with the find.",
+    "The Apache Airflow project published 11 advisories for nine of its provider packages over the weekend, all listed in its advisory index .",
+    "Version 0.15.0 narrows the roles, and existing realms pick up the change only after the administrator runs airflow keycloak-auth-manager create-permissions again, according to the Keycloak advisory .",
+    "The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "ebbd21dbb85f",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published": "2026-12-28T05:46:55+00:00",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "instructions": [
+    "The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw 9.8 out of 10, and names no fixed release.",
+    "If the configuration is counted as an extra hurdle instead, the advisory gives 8.1.",
+    "An earlier fix, for the cross-site scripting flaw CVE-2018-10059, pointed the page-name code at its current source, and that source can still carry text from the URL, the advisory says.",
+    "The security advisory includes a suggested code change that decides by the file that actually runs, and the attack created no account on a 1.2.31 copy carrying it."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "280c9be8135b",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1074,25 +1116,6 @@
     "The Internet Systems Consortium (ISC), which maintains BIND, says no workaround is known, and the other projects list none.",
     "Its advisory also names no fixed release for the older 9.18 branch.",
     "PowerDNS scored the flaw 7.5 out of 10, the same severity BIND's maintainer assigned, and its advisory lists \"Risk of system compromise: None.\""
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "f22b26f96187",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "published": "2026-12-21T07:27:23+00:00",
-   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
-   "cves": [],
-   "first_seen": "2026-12-21T16:17:23.449158+00:00",
-   "instructions": [
-    "The development coincides with the discovery of a new campaign that involves distributing fake job repositories containing read-only commands like \"git status\" to install malware.",
-    "The victim doesn't have to run npm install, a build or any script from the project or execute any malicious Git hooks implementation.\""
    ],
    "instructions_checked": true
   },
@@ -1273,6 +1296,27 @@
    "instructions_checked": true
   },
   {
+   "id": "e0e651f89c24",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "published": "2026-12-28T03:49:24+00:00",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "instructions": [
+    "They had no fixed version available as of the vendor's latest update, and the vendor advised them to block the affected endpoints at the firewall or take the server down.",
+    "Its default mode resets an administrator password and temporarily leaves a privileged API application in place, security company Previdian said in a mitigation FAQ .",
+    "Operators should preserve IIS, application, database and endpoint logs before cleaning up, isolate servers where compromise is found, rebuild any machine where code execution on Windows is confirmed, and rotate exposed credentials, including those stored in tickets or used by integrations.",
+    "It plans to disable anonymous access and unauthenticated functions when instances come back online, which could affect features some customers use."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "c160a64b505c",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1287,6 +1331,26 @@
    "first_seen": "2026-12-26T02:13:50.828628+00:00",
    "instructions": [
     "\"INTERPOL's secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "b8ecf05da1d9",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "published": "2026-12-28T04:34:56+00:00",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "instructions": [
+    "Nothing about the incident appeared on its security advisories page or in its trust center updates as of Monday.",
+    "As a precaution, it told affected users to revoke and replace any credentials or secrets that may have been stored in an affected sandbox, and to check their accounts for unusual activity.",
+    "Review the Mistral GitHub App's access in GitHub's account settings, and remove repository grants and authorizations the assistant no longer needs."
    ],
    "instructions_checked": true
   },
@@ -1752,6 +1816,29 @@
    "cves": [],
    "first_seen": "2026-12-22T11:23:09.740671+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "1535b36aa7ac",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "published": "2026-12-28T03:04:29+00:00",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+   "cves": [
+    "CVE-2026-160591"
+   ],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "instructions": [
+    "The project closed the hole in patch 9.2.1608 , which rejects any attempt to set a key code from a modeline or inside the sandbox, as described in its security advisory .",
+    "On distributions, check the vendor advisory for these CVE identifiers, because packages can carry the fixes under older version numbers.",
+    "No public report of attacks using the flaw had appeared by publication time, and the advisory does not mention any.",
+    "Patch 9.2.1608 fixes this flaw, and 9.2.1611 or later, the last of the six patches, includes the whole batch."
+   ],
    "instructions_checked": true
   },
   {
@@ -2384,28 +2471,6 @@
    "instructions": [
     "However, the information accessed could be used to impersonate you, for example to open accounts or apply for services in your name, or to make fraudulent emails, calls, or messages more convincing,\" it added.",
     "Update December 21, 14:16 EST: Revised the title to clarify that the data breach was not due to a Coinbase incident.",
-    "Book a Token Security demo to see how to review and revoke agent access."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "922b219737d5",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "published": "2026-12-21T03:53:54+00:00",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).",
-   "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
-   "cves": [],
-   "first_seen": "2026-12-21T06:27:18.197455+00:00",
-   "image_checked": true,
-   "instructions": [
-    "On December 17, the Computer Emergency Response Team for the European Union (CERT-EU) issued an advisory warning that the flaw affects deployments using external identity brokering, including Red Hat builds of Keycloak 26.4 and 26.6 and Red Hat Single Sign-On 7.6.",
-    "Given the release of a public exploit code and reports of suspected attacks, administrators should install the security updates as soon as possible.",
-    "The post's title was subsequently changed to remove the claim of active exploitation.",
     "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
@@ -3667,6 +3732,23 @@
    "instructions_checked": true
   },
   {
+   "id": "92107bb764cf",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published": "2026-12-28T05:41:08+00:00",
+   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "38749b4077a4",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -3764,6 +3846,26 @@
    "instructions": [],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "61e4b3dd6f8e",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "published": "2026-12-28T07:50:08+00:00",
+   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.",
+    "The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "3909bd126ca4",
@@ -3997,6 +4099,28 @@
    "image_checked": true,
    "instructions": [
     "It can also apply virtual patches to prevent exploitation while permanent fixes are developed."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e8b4068bee21",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "published": "2026-12-28T07:27:09+00:00",
+   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+   "cves": [],
+   "first_seen": "2026-12-28T07:58:02.167995+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Customers on those versions should upgrade to version 26 to receive the fixes.",
+    "PaperCut recommends that administrators temporarily block all inbound connections to web-accessible servers and ensure their security products are up-to-date and actively monitored.",
+    "Additionally, you should activate your organization’s security response procedures and follow standard incident protocols,” PaperCut says.",
+    "Pointing to the increased use of AI to reverse engineer and weaponize fixes, PaperCut urges customers to be prepared to update their instances as soon as the fixes are released."
    ],
    "instructions_checked": true
   },

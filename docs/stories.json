@@ -41,14 +41,14 @@
    "url": "story/d4b7e7c996af.html"
   },
   {
-   "id": "922b219737d5",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including…",
+   "id": "b8ecf05da1d9",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The…",
    "priority": "High",
-   "category": "Patch Radar",
-   "date": "21 Dec 2026, 03:53 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/922b219737d5.html"
+   "category": "AI Risk Lab",
+   "date": "28 Dec 2026, 04:34 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b8ecf05da1d9.html"
   },
   {
    "id": "d461037c15c2",
@@ -119,6 +119,46 @@
    "date": "21 Dec 2026, 15:10 UTC",
    "sources": "The Hacker News",
    "url": "story/2bfa370fefb6.html"
+  },
+  {
+   "id": "61e4b3dd6f8e",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 07:50 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/61e4b3dd6f8e.html"
+  },
+  {
+   "id": "ebbd21dbb85f",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 05:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/ebbd21dbb85f.html"
+  },
+  {
+   "id": "92107bb764cf",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 05:41 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/92107bb764cf.html"
+  },
+  {
+   "id": "28c1c0e3862a",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 04:16 UTC",
+   "sources": "The Hacker News",
+   "url": "story/28c1c0e3862a.html"
   },
   {
    "id": "7159ae83f9f0",
@@ -209,6 +249,16 @@
    "date": "22 Dec 2026, 10:05 UTC",
    "sources": "BleepingComputer",
    "url": "story/21bd7aa4c1f7.html"
+  },
+  {
+   "id": "e8b4068bee21",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 07:27 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/e8b4068bee21.html"
   },
   {
    "id": "17a9de14ad22",
@@ -369,6 +419,26 @@
    "date": "09 Feb 2027, 16:00 UTC",
    "sources": "Dark Reading",
    "url": "story/59c0cccf8051.html"
+  },
+  {
+   "id": "e0e651f89c24",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 03:49 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e0e651f89c24.html"
+  },
+  {
+   "id": "1535b36aa7ac",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 03:04 UTC",
+   "sources": "The Hacker News",
+   "url": "story/1535b36aa7ac.html"
   },
   {
    "id": "ada30f1d438a",
@@ -811,16 +881,6 @@
    "url": "story/a4d4eb392296.html"
   },
   {
-   "id": "90da9cebf1c7",
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "26 Dec 2026, 06:46 UTC",
-   "sources": "The Hacker News",
-   "url": "story/90da9cebf1c7.html"
-  },
-  {
    "id": "c56c5ab286a0",
    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software…",
@@ -1189,6 +1249,16 @@
    "date": "21 Dec 2026, 08:37 UTC",
    "sources": "SecurityWeek",
    "url": "story/1834648a13ab.html"
+  },
+  {
+   "id": "90da9cebf1c7",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "26 Dec 2026, 06:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/90da9cebf1c7.html"
   },
   {
    "id": "c160a64b505c",
@@ -1759,16 +1829,6 @@
    "date": "21 Dec 2026, 11:30 UTC",
    "sources": "The Hacker News",
    "url": "story/993e626fc65e.html"
-  },
-  {
-   "id": "f22b26f96187",
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "21 Dec 2026, 07:27 UTC",
-   "sources": "The Hacker News",
-   "url": "story/f22b26f96187.html"
   }
  ]
 }
