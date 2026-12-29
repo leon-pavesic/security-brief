@@ -157,10 +157,10 @@
    "source_name": "Born's IT and Windows Blog",
    "official": false,
    "source_type": "news",
-   "title": "Cybervorfall bei HornetSecurity",
+   "title": "Cybervorfall bei HornetSECURITY, N-able MarketPlace und Ansible Galaxy",
    "link": "https://borncity.com/blog/2026/12/29/cybervorfall-bei-hornetsecurity/",
    "published": "2026-12-29T01:31:17+00:00",
-   "summary": "Der IT-Sicherheitsanbieter HornetSECURITY ist indirekt Opfer eines Sicherheitsvorfalls geworden. Dessen Partneranbieter Unifyr wurde zum Opfer eines Sicherheitsvorfalls – wobei das Datum des Vorfalls offen bleibt. Das Unifyr-Portal wurde darauf hin offline genommen. HornetSECURITY ist von diesem Vorfall indirekt…",
+   "summary": "Der IT-Sicherheitsanbieter HornetSECURITY ist indirekt Opfer eines Sicherheitsvorfalls geworden. Dessen Partneranbieter Unifyr wurde zum Opfer eines Sicherheitsvorfalls – wobei das Datum des Vorfalls offen bleibt. Das Unifyr-Portal wurde darauf hin offline genommen. Ergänzung: Inzwischen ist bekannt, dass auch N-able…",
    "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
    "cves": [],
    "first_seen": "2026-12-29T02:19:42.906991+00:00",
@@ -300,63 +300,6 @@
    "instructions_checked": true
   },
   {
-   "id": "bebaa80d1ede",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-   "published": "2026-12-22T08:27:53+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-134401"
-   ],
-   "first_seen": "2026-12-16T22:35:44.496662+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "af5d7206c02e",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-   "published": "2026-12-22T08:28:00+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141687"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "46b45e682074",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
-   "published": "2026-12-22T08:28:06+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141701"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "b9d260d346e0",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -376,44 +319,6 @@
    "instructions_checked": true
   },
   {
-   "id": "1e36050c208b",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
-   "published": "2026-12-22T08:28:12+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141714"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "0eb97db4f5ad",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
-   "published": "2026-12-22T08:28:19+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141726"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "9da74197be35",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -431,82 +336,6 @@
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
-  },
-  {
-   "id": "020d45bf63a3",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-   "published": "2026-12-22T08:28:25+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141760"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "4807d120a7be",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-   "published": "2026-12-22T08:28:32+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141766"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "62f2c357eaa7",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-   "published": "2026-12-22T08:28:39+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141774"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "e717351dc477",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-   "published": "2026-12-22T08:28:46+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141782"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "b7dcc191563d",
@@ -566,44 +395,6 @@
    "instructions_checked": true
   },
   {
-   "id": "db705118dae9",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
-   "published": "2026-12-22T08:28:52+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141843"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "25d27974de30",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
-   "published": "2026-12-22T08:28:58+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141849"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
    "id": "3bbe5ad64e19",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -621,196 +412,6 @@
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
-  },
-  {
-   "id": "65972b33c84f",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
-   "published": "2026-12-22T08:29:04+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141859"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "595c8d4357e6",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
-   "published": "2026-12-22T08:29:10+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141872"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "43e060ed01ac",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
-   "published": "2026-12-22T08:29:16+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141879"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "1851ee0aee54",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
-   "published": "2026-12-22T08:29:21+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141881"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "dac574b9c000",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
-   "published": "2026-12-22T08:29:27+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141882"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "bc2cc9cefeb9",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
-   "published": "2026-12-22T08:29:33+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141884"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
-  },
-  {
-   "id": "921a92ace929",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-   "published": "2026-12-22T08:29:39+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141889"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "4d26059c309e",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
-   "published": "2026-12-22T08:29:46+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141891"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "669e9501fa77",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
-   "published": "2026-12-22T08:29:53+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141900"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "16e2d1545378",
-   "source": "msrc",
-   "source_name": "Microsoft Security Response Center",
-   "official": true,
-   "source_type": "advisory",
-   "title": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
-   "published": "2026-12-22T08:30:02+00:00",
-   "summary": "Information published.",
-   "image": null,
-   "cves": [
-    "CVE-2026-141906"
-   ],
-   "first_seen": "2026-12-22T18:05:45.720701+00:00",
-   "instructions": [],
-   "instructions_checked": true,
-   "image_checked": true
   },
   {
    "id": "f4a0968d2ed2",
@@ -999,7 +600,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b617d148d05d",
@@ -1036,7 +638,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "33f79e5321e5",
@@ -1073,7 +676,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "9d0000ef041e",
@@ -1110,7 +714,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "31dac41fc510",
@@ -1128,7 +733,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "3ccd334a14b7",
@@ -1146,7 +752,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "47d706c7db5c",
@@ -1240,7 +847,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "40936d768f60",
@@ -1258,7 +866,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "b036402ec688",
@@ -1365,7 +974,9 @@
    "cves": [
     "CVE-2026-96912"
    ],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "fd0e822e5065",
@@ -1381,7 +992,9 @@
    "cves": [
     "CVE-2026-96921"
    ],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "56c3806de4bc",
@@ -1467,27 +1080,6 @@
    "instructions_checked": true
   },
   {
-   "id": "faf1780da4d8",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "published": "2026-12-22T02:39:40+00:00",
-   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "first_seen": "2026-12-22T04:00:02.528628+00:00",
-   "instructions": [
-    "In light of active exploitation, users are advised to apply the latest updates for optimal protection.",
-    "The patch likely resolves the vulnerability that security researchers Talal Haj Bakry and Tommy Mysk revealed last week."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "e24ba72ff7ed",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1543,20 +1135,23 @@
    "instructions_checked": true
   },
   {
-   "id": "42169fa881ff",
+   "id": "94b0dd7a8d64",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "published": "2026-12-22T02:26:28+00:00",
-   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "published": "2026-12-29T03:48:40+00:00",
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
    "cves": [],
-   "first_seen": "2026-12-22T04:00:02.528628+00:00",
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
    "instructions": [
-    "Online customers: Remove the client secret (password) associated with the Click application registration in Microsoft Entra ID."
+    "The release notes for the base rolling patches, last published on December 8, list no security fixes, so administrators already on Rolling Patch 15 or Rolling Patch 10 builds should confirm that their installations include the fix.",
+    "The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.",
+    "Rotate API keys and access tokens configured in the service, including Apple VPP and DEP tokens.",
+    "Reset Active Directory and Microsoft Entra ID credentials set up through the service, including the LDAP bind service account password, which the service uses to read user data from the directory."
    ],
    "instructions_checked": true
   },
@@ -1679,7 +1274,11 @@
    "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg",
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "However, these moves have also raised worries that they block legitimate defensive testing and open mathematical research."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "ed64ef5091a0",
@@ -1780,6 +1379,27 @@
    "instructions_checked": true
   },
   {
+   "id": "b6e534469736",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "published": "2026-12-29T03:17:05+00:00",
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "instructions": [
+    "The researchers advise anyone who has ever signed in to Galaxy with GitHub to revoke the registry's access in their GitHub settings, even people who downloaded nothing this month.",
+    "StepSecurity's incident investigation recommends these steps:",
+    "The next Ansible community package, 15.2.0, and collection releases including community.general 14.2.0 must wait for Galaxy to return, maintainer Felix Fontein said yesterday.",
+    "If you ever signed in with GitHub, open Settings, then Applications, then Authorized OAuth Apps in your GitHub account, and revoke the \"Ansible Galaxy\" entry."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "519f96845a14",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1814,6 +1434,29 @@
    "cves": [],
    "first_seen": "2026-12-25T21:55:02.040894+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "10b019e7896d",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "published": "2026-12-29T07:50:25+00:00",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "instructions": [
+    "In the interim, users are recommended to consider removing the project, look for unexpected child processes of the server if it's reachable on the intent, pass \"--host 127.0.0.1,\" and set the host explicitly to stop DNS rebinding.",
+    "According to Pluto Security, which discovered and reported the flaw in June 2026, ByteDance merged a patch for the issue on GitHub, but never ported that fix to npm.",
+    "In December 2025, the maintainers of the official MCP TypeScript software development kit (SDK) disclosed that it does not enable DNS rebinding protection by default for HTTP-based servers ( CVE-2025-66414 , CVSS score: 7.6).",
+    "The Hacker News has contacted VulnCheck for comment, and we will update the story if we hear back."
+   ],
    "instructions_checked": true
   },
   {
@@ -1854,6 +1497,27 @@
    "first_seen": "2026-12-24T17:14:27.466390+00:00",
    "instructions": [
     "Users who run a payment page are advised to search for the injector, check the libraries they host, monitor for WebRTC connections, review the scripts loaded across the website, pin and verify dependencies, avoid broad permissions in the content security policy (CSP), and restrict dynamic code execution"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e81137fbc70d",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "published": "2026-12-29T04:18:04+00:00",
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "instructions": [
+    "Halo, for its part, has released indicators of compromise (IoCs) associated with the activity starting December 27, 2026, urging customers to update to versions 2.250.115 (stable) and 2.264.9 (beta) for optimal protection -",
+    "If compromise is suspected, users are advised to isolate the host, retain logs, and then contact Halo support with the matching log lines, the file list, and the query results.",
+    "\"We strongly recommend that all self-hosted customers carry out these checks, regardless of when they applied the patch, as patching an instance protects against new exploits but does not address any compromise that may have occurred prior to the upgrade,\" Halo said.",
+    "\"Before upgrading, we strongly recommend preserving logs and taking a database backup.\""
    ],
    "instructions_checked": true
   },
@@ -1917,6 +1581,27 @@
    "instructions_checked": true
   },
   {
+   "id": "c9f91b395dcc",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "published": "2026-12-29T04:07:44+00:00",
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "instructions": [
+    "There is no public evidence that anyone has used the key to push a fake update.",
+    "An installed copy of the app accepts an update only if it is signed with the certificate it already trusts, so a new key would cut those users off from updates until a separate migration teaches installed apps to accept it.",
+    "The choice matters most to people who install the app from lantern.io or GitHub because Google Play is blocked where they live.",
+    "Whoever holds the exposed key can sign an app installed via direct download, which would be accepted as a valid update."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "ae09608f5ff7",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1954,22 +1639,23 @@
    "instructions_checked": true
   },
   {
-   "id": "abccb1d5f0ad",
+   "id": "02f577df0603",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "published": "2026-12-22T02:28:11+00:00",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "published": "2026-12-29T03:01:25+00:00",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
    "cves": [],
-   "first_seen": "2026-12-22T04:00:02.528628+00:00",
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
    "instructions": [
-    "Ivanti is also recommending that customers immediately rotate credentials to reduce risk to their environment following reports that \"credentials harvested during the attack have been used on a limited number of customers' environments.\"",
-    "\"These categories are recommended as the first rotations, followed by the remaining categories in the order listed.\"",
-    "Ivanti Neurons / Bots / Patch (Application registration client secrets)"
+    "If updating must wait, either set SKIP_SOGO=y in mailcow.conf and run docker compose up -d , which turns off webmail, CalDAV, CardDAV and ActiveSync, or create data/conf/nginx/site.sogo-workaround.custom with the project's rules below and run docker compose restart .",
+    "Update to 2026-12b by running ./update.sh from the mailcow-dockerized directory.",
+    "If DOVECOT_MASTER_PASS is set by hand in mailcow.conf , change it after updating and apply the change with docker compose up -d , as the master-password guide shows.",
+    "Among them is CVE-2026-160955, a path traversal that needs a signed-in user, detailed in a separate advisory published yesterday."
    ],
    "instructions_checked": true
   },
@@ -2066,23 +1752,23 @@
    "instructions_checked": true
   },
   {
-   "id": "6897a54dd161",
+   "id": "fe77d07c53a1",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "published": "2026-12-22T08:51:20+00:00",
-   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "published": "2026-12-29T03:36:54+00:00",
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
    "cves": [],
-   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
    "instructions": [
-    "\"Their exploit depends on the heap layout of that build, but other builds and architectures should be considered exploitable too,\" the advisory said.",
-    "If you cannot upgrade yet, follow the advisory's workarounds: allow access to the web interface only from trusted devices or networks, with firewall rules or by binding the service to a management address.",
-    "The fix shipped in OpenWrt 25.12.7 and later and in snapshot builds made since November 6, according to the project's security advisory .",
-    "Users who build their own images or update packages separately need uhttpd package version 2026.11.05~93b05e0b or newer."
+    "Sites on 24.x or earlier get no fix for these issues and should move to 26.0.8 after checking the upgrade requirements.",
+    "On Linux and macOS, 25.0.15 does not include that bulletin's Print Provider fixes, so the vendor recommends 26.0.8 there.",
+    "Servers that cannot be upgraded straight away should stay blocked from inbound internet access, including through reverse proxies, with internal access limited to trusted users and devices.",
+    "Where compromise is suspected, the vendor advises securing current backups, completely wiping and rebuilding the Application Server, and restoring a clean backup taken before any suspicious behavior was detected."
    ],
    "instructions_checked": true
   },
@@ -2113,7 +1799,7 @@
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
    "published": "2026-12-28T16:27:40+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division…",
+   "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
@@ -2126,7 +1812,7 @@
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "published": "2026-12-28T17:00:39+00:00",
    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
@@ -2286,22 +1972,6 @@
    "instructions_checked": true
   },
   {
-   "id": "bc872b7ed567",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "published": "2026-12-22T07:33:08+00:00",
-   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T11:23:09.740671+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "1535b36aa7ac",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2339,6 +2009,27 @@
    "first_seen": "2026-12-26T08:51:56.024403+00:00",
    "instructions": [
     "The disclosure also follows a decision by Electrolux to disable online payment gateways on its Australian websites following the discovery of an RTCGnaw-linked skimmer, ABC News and News.com.au reported."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "fc5254121ab1",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "published": "2026-12-29T03:18:00+00:00",
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "instructions": [
+    "Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash across EDR.",
+    "The planning and orchestration between them still run at human speed: choosing what runs next, noticing when a log source goes quiet, re-checking exposure in the morning, and catching the vendor advisory that changes midweek.",
+    "It schedules its own check-ins, such as a nightly retro-hunt, and acts when something changes the job: an updated advisory, a rule whose input drops to zero, a connector that stops sending.",
+    "On a Tuesday morning, a zero-day in an edge VPN hits the advisory list."
    ],
    "instructions_checked": true
   },
@@ -2522,7 +2213,9 @@
    "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "a93e102c773a",
@@ -2782,23 +2475,6 @@
    "instructions_checked": true
   },
   {
-   "id": "2dc527aa66fe",
-   "source": "grahamcluley",
-   "source_name": "Graham Cluley",
-   "official": false,
-   "source_type": "news",
-   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
-   "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
-   "published": "2026-12-22T09:36:25+00:00",
-   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog.",
-   "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/energy-hacker.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T11:23:09.740671+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "2011bb0ebc6d",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2841,7 +2517,13 @@
    "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "Microsoft to disable Exchange Online basic auth by default in January",
+    "A new update revealed that SMTP AUTH Basic Authentication will be disabled by default for existing tenants, with the option to re-enable it if needed by mid-March 2027.",
+    "CISA orders feds to mitigate exploited Exchange zero-day by Thursday"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "c16969f7c5b6",
@@ -2869,7 +2551,12 @@
    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "Anthropic’s Addy Osmani confirmed the presence of the scanner on some Claude Desktop accounts, part of an experiment to block account resellers.",
+    "Mistral AI discloses breach, asks users to rotate credentials"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "21bd7aa4c1f7",
@@ -2965,6 +2652,50 @@
    "instructions": [
     "Casio continues to assess the incident's potential impact and advises customers to remain vigilant against suspicious emails and text messages.",
     "Customers who made purchases through Casio's official online stores and have accounts on the platforms should be cautious of unsolicited communications, avoid clicking suspicious links or downloading attachments, and never share their passwords or payment details with unknown senders."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "1f8a48d3aba0",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "published": "2026-12-29T09:16:32+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "image_checked": true,
+   "instructions": [
+    "\"Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities and follow the security recommendations in the SonicWall Knowledge Base article .\"",
+    "However, exploitation affecting customer systems remains unconfirmed,\" SonicWall warned in a security advisory published two weeks ago.",
+    "Admins who can't immediately patch their SMA1000 appliances are advised to restrict access to the management interface and block inbound SSH access.",
+    "One month later, multiple cybersecurity firms flagged another maximum-severity SMA1000 security issue (CVE-2026-102255) as actively exploited , but SonicWall has yet to update its security advisory to confirm these reports."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "524da6f3b0aa",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "published": "2026-12-29T08:14:58+00:00",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Citrix advised all CEM cloud service users to rotate access tokens and API keys configured in CEM, renew or replace the certificates associated with each CEM instance, and warn their users to watch for targeted phishing attacks that may use their name, email address, or mobile number.",
+    "Financial services giant Voya discloses data breach affecting advisors",
+    "Citrix discloses breach, urges customers to rotate credentials",
+    "\"We have fixed the cause of the incident and patched the CEM cloud service to remove the vulnerable component and issued a patch for XenMobile Server (an on-premises alternative to CEM cloud).\""
    ],
    "instructions_checked": true
   },
@@ -3285,7 +3016,13 @@
    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "The AI company advised affected customers to review their accounts for suspicious activity and noted that information shared with Vibe after November 4 is not affected.",
+    "Mistral AI discloses breach, asks users to rotate credentials",
+    "Mistral began emailing affected customers on December 24, urging them to revoke or rotate any secrets or credentials that may have been stored in their temporary Vibe environments."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "ada30f1d438a",
@@ -3387,25 +3124,6 @@
    "image_checked": true,
    "instructions": [
     "No further breaches have been detected after a security update was installed in October."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "d036d4c5678e",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "published": "2026-12-22T09:01:11+00:00",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T11:23:09.740671+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Book a Token Security demo to see how to review and revoke agent access."
    ],
    "instructions_checked": true
   },
@@ -3620,7 +3338,9 @@
    "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-29T02:19:42.906991+00:00"
+   "first_seen": "2026-12-29T02:19:42.906991+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "27073030255c",
@@ -3937,30 +3657,6 @@
    "instructions_checked": true
   },
   {
-   "id": "e490a367aec6",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-   "published": "2026-12-22T07:06:58+00:00",
-   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2023/11/iOS-security-vulnerabilities.jpg",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "first_seen": "2026-12-22T11:23:09.740671+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Its exploitation can lead to arbitrary code execution when a malicious SQLite database is processed. “Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,” Apple said in its advisory .",
-    "Advisories published the same day for older iOS and iPadOS versions do not list the CVE and do not say whether those versions are affected.",
-    "Apple published 15 new advisories on Monday, covering just two other vulnerabilities.",
-    "The most widespread of the two is CVE-2026-114015, a certificate validation issue in BoringSSL that appears in every advisory."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d9ba1ab2b770",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4174,22 +3870,20 @@
    "instructions_checked": true
   },
   {
-   "id": "03beff685cde",
+   "id": "4d9908f3ea52",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-   "published": "2026-12-22T09:44:41+00:00",
-   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "published": "2026-12-29T08:22:46+00:00",
+   "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
    "cves": [],
-   "first_seen": "2026-12-22T11:23:09.740671+00:00",
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
    "image_checked": true,
-   "instructions": [
-    "Organizations are advised to review the IoCs, hunt for suspicious activity, and rotate potentially exposed credentials as soon as possible."
-   ],
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -4305,6 +3999,28 @@
     "PaperCut recommends that administrators temporarily block all inbound connections to web-accessible servers and ensure their security products are up-to-date and actively monitored.",
     "Additionally, you should activate your organization’s security response procedures and follow standard incident protocols,” PaperCut says.",
     "Pointing to the increased use of AI to reverse engineer and weaponize fixes, PaperCut urges customers to be prepared to update their instances as soon as the fixes are released."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "365b839985a1",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "published": "2026-12-29T08:42:00+00:00",
+   "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/08/PaperCut-print-management.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-29T09:48:06.752453+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Customers should upgrade to versions 26.0.8 or 25.0.15 as soon as possible.",
+    "In a fresh advisory detailing the security defects, the company reveals that the attackers have been chaining up to four bugs to achieve remote code execution (RCE).",
+    "As good security practice, we recommend all customers remain vigilant and review the indicators of compromise in this bulletin, even after upgrading,” it notes.",
+    "The former is a lack of permission checks enforcement in PaperCut MF/NG, allowing attackers to modify restricted settings and remove security controls."
    ],
    "instructions_checked": true
   },

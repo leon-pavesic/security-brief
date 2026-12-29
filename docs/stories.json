@@ -1,14 +1,14 @@
 {
  "stories": [
   {
-   "id": "cf9436cdbd7c",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI…",
-   "priority": "Critical",
+   "id": "10b019e7896d",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The…",
+   "priority": "High",
    "category": "Patch Radar",
-   "date": "22 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories, SecurityWeek, The Hacker News",
-   "url": "story/cf9436cdbd7c.html"
+   "date": "29 Dec 2026, 07:50 UTC",
+   "sources": "The Hacker News",
+   "url": "story/10b019e7896d.html"
   },
   {
    "id": "538006770148",
@@ -41,21 +41,51 @@
    "url": "story/d4b7e7c996af.html"
   },
   {
-   "id": "b8ecf05da1d9",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The…",
+   "id": "cf9436cdbd7c",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "22 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/cf9436cdbd7c.html"
+  },
+  {
+   "id": "1f8a48d3aba0",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in…",
    "priority": "High",
-   "category": "AI Risk Lab",
-   "date": "28 Dec 2026, 04:34 UTC",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 09:16 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/1f8a48d3aba0.html"
+  },
+  {
+   "id": "524da6f3b0aa",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 08:14 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/524da6f3b0aa.html"
+  },
+  {
+   "id": "94b0dd7a8d64",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 03:48 UTC",
    "sources": "The Hacker News",
-   "url": "story/b8ecf05da1d9.html"
+   "url": "story/94b0dd7a8d64.html"
   },
   {
    "id": "7eaa7eb58abd",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
+   "category": "Patch Radar",
    "date": "28 Dec 2026, 17:00 UTC",
    "sources": "The Hacker News",
    "url": "story/7eaa7eb58abd.html"
@@ -171,14 +201,14 @@
    "url": "story/1ebbb40dc603.html"
   },
   {
-   "id": "c15e472621d7",
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard…",
+   "id": "b8ecf05da1d9",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 09:04 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/c15e472621d7.html"
+   "category": "AI Risk Lab",
+   "date": "28 Dec 2026, 04:34 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b8ecf05da1d9.html"
   },
   {
    "id": "c3b19866b4e3",
@@ -221,6 +251,46 @@
    "url": "story/084bd074643d.html"
   },
   {
+   "id": "4d9908f3ea52",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 08:22 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/4d9908f3ea52.html"
+  },
+  {
+   "id": "e81137fbc70d",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA)…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 04:18 UTC",
+   "sources": "The Hacker News",
+   "url": "story/e81137fbc70d.html"
+  },
+  {
+   "id": "c9f91b395dcc",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 04:07 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c9f91b395dcc.html"
+  },
+  {
+   "id": "b6e534469736",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 03:17 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b6e534469736.html"
+  },
+  {
    "id": "d98d15f21a0a",
    "title": "Japan suspends some online services after My Number Portal breach",
    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of…",
@@ -259,16 +329,6 @@
    "date": "28 Dec 2026, 18:59 UTC",
    "sources": "The Record",
    "url": "story/1565bc601899.html"
-  },
-  {
-   "id": "9a1e48027e23",
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "28 Dec 2026, 16:27 UTC",
-   "sources": "The Hacker News",
-   "url": "story/9a1e48027e23.html"
   },
   {
    "id": "79314947bbb5",
@@ -321,44 +381,14 @@
    "url": "story/3f75a4622725.html"
   },
   {
-   "id": "61e4b3dd6f8e",
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta…",
+   "id": "c15e472621d7",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 07:50 UTC",
+   "date": "28 Dec 2026, 09:04 UTC",
    "sources": "SecurityWeek",
-   "url": "story/61e4b3dd6f8e.html"
-  },
-  {
-   "id": "ebbd21dbb85f",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 05:46 UTC",
-   "sources": "The Hacker News",
-   "url": "story/ebbd21dbb85f.html"
-  },
-  {
-   "id": "92107bb764cf",
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 05:41 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/92107bb764cf.html"
-  },
-  {
-   "id": "28c1c0e3862a",
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 04:16 UTC",
-   "sources": "The Hacker News",
-   "url": "story/28c1c0e3862a.html"
+   "url": "story/c15e472621d7.html"
   },
   {
    "id": "d461037c15c2",
@@ -391,16 +421,6 @@
    "url": "story/111e9d0e7908.html"
   },
   {
-   "id": "9a35b8d8d09e",
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "23 Dec 2026, 03:35 UTC",
-   "sources": "Microsoft Security Blog, The Hacker News",
-   "url": "story/9a35b8d8d09e.html"
-  },
-  {
    "id": "b0131a4859cc",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML…",
@@ -429,6 +449,26 @@
    "date": "22 Dec 2026, 10:05 UTC",
    "sources": "BleepingComputer",
    "url": "story/21bd7aa4c1f7.html"
+  },
+  {
+   "id": "fc5254121ab1",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "29 Dec 2026, 03:18 UTC",
+   "sources": "The Hacker News",
+   "url": "story/fc5254121ab1.html"
+  },
+  {
+   "id": "9a1e48027e23",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI)…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "28 Dec 2026, 16:27 UTC",
+   "sources": "The Hacker News",
+   "url": "story/9a1e48027e23.html"
   },
   {
    "id": "803230f6664b",
@@ -501,14 +541,44 @@
    "url": "story/535832d7115b.html"
   },
   {
-   "id": "e8b4068bee21",
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks…",
+   "id": "61e4b3dd6f8e",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 07:50 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/61e4b3dd6f8e.html"
+  },
+  {
+   "id": "ebbd21dbb85f",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "28 Dec 2026, 07:27 UTC",
+   "date": "28 Dec 2026, 05:46 UTC",
+   "sources": "The Hacker News",
+   "url": "story/ebbd21dbb85f.html"
+  },
+  {
+   "id": "92107bb764cf",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 05:41 UTC",
    "sources": "SecurityWeek",
-   "url": "story/e8b4068bee21.html"
+   "url": "story/92107bb764cf.html"
+  },
+  {
+   "id": "28c1c0e3862a",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 04:16 UTC",
+   "sources": "The Hacker News",
+   "url": "story/28c1c0e3862a.html"
   },
   {
    "id": "7159ae83f9f0",
@@ -621,16 +691,6 @@
    "url": "story/b9d260d346e0.html"
   },
   {
-   "id": "5c9dde347603",
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "22 Dec 2026, 11:11 UTC",
-   "sources": "BleepingComputer, SecurityWeek",
-   "url": "story/5c9dde347603.html"
-  },
-  {
    "id": "45768f51e97c",
    "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
    "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes…",
@@ -651,8 +711,38 @@
    "url": "story/59c0cccf8051.html"
   },
   {
+   "id": "365b839985a1",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 08:42 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/365b839985a1.html"
+  },
+  {
+   "id": "fe77d07c53a1",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 03:36 UTC",
+   "sources": "The Hacker News",
+   "url": "story/fe77d07c53a1.html"
+  },
+  {
+   "id": "02f577df0603",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 03:01 UTC",
+   "sources": "The Hacker News",
+   "url": "story/02f577df0603.html"
+  },
+  {
    "id": "545cfb044bc1",
-   "title": "Cybervorfall bei HornetSecurity",
+   "title": "Cybervorfall bei HornetSECURITY, N-able MarketPlace und Ansible Galaxy",
    "summary": "Der IT-Sicherheitsanbieter HornetSECURITY ist indirekt Opfer eines Sicherheitsvorfalls geworden. Dessen Partneranbieter Unifyr wurde zum Opfer eines Sicherheitsvorfalls…",
    "priority": "Standard",
    "category": "Industry & Research",
@@ -751,24 +841,14 @@
    "url": "story/d95980e376c1.html"
   },
   {
-   "id": "e0e651f89c24",
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the…",
+   "id": "e8b4068bee21",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "28 Dec 2026, 03:49 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e0e651f89c24.html"
-  },
-  {
-   "id": "1535b36aa7ac",
-   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 03:04 UTC",
-   "sources": "The Hacker News",
-   "url": "story/1535b36aa7ac.html"
+   "date": "28 Dec 2026, 07:27 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/e8b4068bee21.html"
   },
   {
    "id": "17a9de14ad22",
@@ -1001,6 +1081,16 @@
    "url": "story/8e0376cbfef9.html"
   },
   {
+   "id": "9a35b8d8d09e",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "23 Dec 2026, 03:35 UTC",
+   "sources": "Microsoft Security Blog",
+   "url": "story/9a35b8d8d09e.html"
+  },
+  {
    "id": "51f151ad4a65",
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
@@ -1081,24 +1171,34 @@
    "url": "story/6cbf07ebfed7.html"
   },
   {
-   "id": "d036d4c5678e",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums…",
+   "id": "5c9dde347603",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 09:01 UTC",
+   "category": "AI Risk Lab",
+   "date": "22 Dec 2026, 11:11 UTC",
    "sources": "BleepingComputer",
-   "url": "story/d036d4c5678e.html"
+   "url": "story/5c9dde347603.html"
   },
   {
-   "id": "6897a54dd161",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the…",
+   "id": "e0e651f89c24",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "22 Dec 2026, 08:51 UTC",
+   "date": "28 Dec 2026, 03:49 UTC",
    "sources": "The Hacker News",
-   "url": "story/6897a54dd161.html"
+   "url": "story/e0e651f89c24.html"
+  },
+  {
+   "id": "1535b36aa7ac",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 03:04 UTC",
+   "sources": "The Hacker News",
+   "url": "story/1535b36aa7ac.html"
   },
   {
    "id": "ada30f1d438a",
@@ -1759,36 +1859,6 @@
    "date": "22 Dec 2026, 12:17 UTC",
    "sources": "BleepingComputer",
    "url": "story/34a0837d72df.html"
-  },
-  {
-   "id": "2dc527aa66fe",
-   "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
-   "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "22 Dec 2026, 09:36 UTC",
-   "sources": "Graham Cluley",
-   "url": "story/2dc527aa66fe.html"
-  },
-  {
-   "id": "bc872b7ed567",
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 07:33 UTC",
-   "sources": "The Hacker News",
-   "url": "story/bc872b7ed567.html"
-  },
-  {
-   "id": "42169fa881ff",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a…",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "22 Dec 2026, 02:26 UTC",
-   "sources": "The Hacker News",
-   "url": "story/42169fa881ff.html"
   }
  ]
 }
