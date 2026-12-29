@@ -1,6 +1,164 @@
 {
  "items": [
   {
+   "id": "a04bf32adbbc",
+   "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the…",
+   "published": "2026-12-29T00:15:13+00:00",
+   "products": [
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "981620f22fe4",
+   "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the…",
+   "published": "2026-12-29T00:15:13+00:00",
+   "products": [
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "b2b70db693bf",
+   "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+   "summary": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account. GA date: February CY2027",
+   "published": "2026-12-29T00:15:13+00:00",
+   "products": [
+    "Entra",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "c641e922446b",
+   "title": "Copilot Studio: Service principal owner for workflows in GCC",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+   "summary": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account. GA date: January CY2027",
+   "published": "2026-12-29T00:15:13+00:00",
+   "products": [
+    "Entra",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "e89d1dfefbe5",
+   "title": "Viva Glint: View and export deleted users",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583497",
+   "summary": "Glint service admins can view and export a list of eligible deleted users, including deletion details, to support user management, auditing, and reconciliation. The view is read-only and does not restore users. GA date: February CY2027",
+   "published": "2026-12-29T00:15:13+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "26267d25097e",
+   "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583235",
+   "summary": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA date: January CY2027",
+   "published": "2026-12-29T00:15:13+00:00",
+   "products": [
+    "Outlook"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "3c0829603f4a",
+   "title": "Dynamics 365 Contact Center: Personalized overflow and transfer experiences for DID overflows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580878",
+   "summary": "Enhance DID overflow with more flexible, context-aware actions when a dialed-in user is unable to accept a call. Using Conversation Orchestration playbooks, organizations can tailor the overflow experience based on the dialed user and give callers multiple paths to continue their interaction. Key capabilities…",
+   "published": "2026-12-29T00:07:22+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "1c8286e479c5",
+   "title": "Dynamics 365 Project Operations: Enable Scheduled Vendor Invoices Auto-Matching and Confirmation",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582577",
+   "summary": "This feature supports reliable subcontract vendor invoice processing in environments that use asynchronous dual-write. When the feature is enabled, vendor invoice line matching and vendor invoice confirmation are performed through scheduled processing instead of being triggered immediately when records are created in…",
+   "published": "2026-12-29T00:05:42+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "aba58c3f7935",
+   "title": "Outlook: Quick Actions for Calendar Events",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
+   "summary": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027",
+   "published": "2026-12-29T00:05:34+00:00",
+   "products": [
+    "Outlook"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "a1f0207d720b",
+   "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+   "summary": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI, Claude Code, Codex, Cursor, and OpenCode. By connecting AI coding assistants to Power Automate for…",
+   "published": "2026-12-29T00:04:11+00:00",
+   "products": [
+    "Copilot"
+   ],
+   "stage": "Preview",
+   "feature_id": null
+  },
+  {
+   "id": "d848a17c45bd",
+   "title": "Power Automate: Replay desktop flow runs in the designer",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582582",
+   "summary": "We're introducing a new debugging experience in Power Automate for desktop that enables makers to open previously executed desktop flow runs directly from the Power Automate portal and replay them in the designer. Instead of investigating execution logs separately, makers can now examine the flow's actions, execution…",
+   "published": "2026-12-29T00:03:59+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "7984aafb3c8d",
+   "title": "Power Automate: Access desktop flow execution logs from external logging systems",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582583",
+   "summary": "We're introducing a new capability that allows organizations to access desktop flow execution logs stored in their own external logging systems directly from Power Automate. Organizations can configure an external logging URL at the environment level. When users investigate a desktop flow run, Power Automate provides…",
+   "published": "2026-12-29T00:03:53+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "5be920b2ce74",
+   "title": "Dynamics 365 Contact Center: Enhanced conversation supervision",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582958",
+   "summary": "Conversation supervision and actions are now built into the new supervisor application. Supervisors can see what is happening in any ongoing conversation and take action without switching to another app. Key capabilities include: • Conversation details: Open any ongoing or closed conversation from the Conversations…",
+   "published": "2026-12-29T00:03:36+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "b80eba06f315",
    "title": "Microsoft Edge: Modernized network error pages",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
@@ -99,78 +257,6 @@
    "feature_id": null
   },
   {
-   "id": "c88b1d8a8ac4",
-   "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
-   "summary": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
-   "published": "2026-12-22T00:03:26+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "d777bc779d55",
-   "title": "SharePoint: Target news notifications to a specific audience",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
-   "summary": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to…",
-   "published": "2026-12-18T23:15:16+00:00",
-   "products": [
-    "SharePoint"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "81a9b11d3b9c",
-   "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
-   "summary": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users…",
-   "published": "2026-12-18T23:15:16+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "7b23a1f356a7",
-   "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
-   "summary": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching the app has no…",
-   "published": "2026-12-18T23:15:16+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "f4256ee33c8c",
-   "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573622",
-   "summary": "The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so ISVs can reach a wider market. Some features move to the…",
-   "published": "2026-12-18T23:07:57+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "e6798f58d604",
-   "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
-   "summary": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue. This feature…",
-   "published": "2026-12-17T00:15:34+00:00",
-   "products": [
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "6c99e1823c57",
    "title": "Dynamics 365 Sales: Customer Context",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577899",
@@ -187,18 +273,6 @@
    "title": "Microsoft Teams: Real-time queue metrics in the Queues app on Mobile",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579859",
    "summary": "Calling representative and Supervisor leads can view real-time call queue metrics directly from the Queues app on Mobile, giving them greater visibility into current queue activity and performance while on the go. Users can quickly understand the state of their queues, monitor key operational metrics, and make more…",
-   "published": "2026-11-11T00:56:01+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "37e6fbf40297",
-   "title": "Microsoft Teams: Tenant policy controls who can record and transcribe",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579860",
-   "summary": "Teams administrators can use meeting policies to control who can start recording and transcription, helping organizations apply consistent meeting settings. Administrators can restrict these permissions to organizers and co-organizers or extend them to presenters. They can also determine whether meeting organizers can…",
    "published": "2026-11-11T00:56:01+00:00",
    "products": [
     "Teams"
@@ -268,11 +342,11 @@
    "feature_id": null
   },
   {
-   "id": "97a2dd9ef756",
-   "title": "Planner: Custom Views for plans",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576275",
-   "summary": "Custom views lets users save a custom view of a plan and return to it later without re-applying filters, sorting, grouping, and other view customizations. A team can reuse saved views for triage, prioritization, work tracking, and more. GA date: January CY2027",
-   "published": "2026-10-23T21:59:27+00:00",
+   "id": "c1e6e6a2099d",
+   "title": "Microsoft Edge: Select Password from the context menu",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570662",
+   "summary": "Users can now manually access saved credentials when password suggestions don't appear automatically. When a user right-clicks a recognized username or password field, a new Select Password option appears in the context menu. This provides a reliable fallback path for sign-in scenarios where autofill suggestions are…",
+   "published": "2026-10-30T22:08:34+00:00",
    "products": [
     "Microsoft 365"
    ],
@@ -280,11 +354,11 @@
    "feature_id": null
   },
   {
-   "id": "d1d5302d4f0a",
-   "title": "PowerApps: Building modern apps - Modernize model-driven apps with the header and navigation refresh feature",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576781",
-   "summary": "The header and navigation refresh feature delivers a modern, intuitive, and efficient model app experience across the app shell, form pages, and view pages. This update improves visual clarity, reduces vertical space usage, and aligns with modern Microsoft 365 design patterns. As the feature transitions to general…",
-   "published": "2026-10-16T19:08:59+00:00",
+   "id": "97a2dd9ef756",
+   "title": "Planner: Custom Views for plans",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576275",
+   "summary": "Custom views lets users save a custom view of a plan and return to it later without re-applying filters, sorting, grouping, and other view customizations. A team can reuse saved views for triage, prioritization, work tracking, and more. GA date: January CY2027",
+   "published": "2026-10-23T21:59:27+00:00",
    "products": [
     "Microsoft 365"
    ],
@@ -301,18 +375,6 @@
     "Copilot",
     "Outlook",
     "Microsoft 365 Apps"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "9890fe2a0f20",
-   "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
-   "summary": "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins. GA date: December…",
-   "published": "2026-10-02T22:01:21+00:00",
-   "products": [
-    "Copilot"
    ],
    "stage": null,
    "feature_id": null
@@ -366,62 +428,11 @@
    "feature_id": null
   },
   {
-   "id": "9e6b60601e0f",
-   "title": "SharePoint: HTML pages",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
-   "summary": "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages. GA date…",
-   "published": "2026-08-11T22:53:53+00:00",
-   "products": [
-    "SharePoint",
-    "Copilot"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "f5d951919bb4",
-   "title": "Microsoft Teams: Additional health signals available for Teams Rooms on Android on Pro Management Portal",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566856",
-   "summary": "Expanded Pro Management Portal (PMP) health monitoring for Teams Rooms on Android by surfacing device health signals including storage health, Teams meeting app, calendar sync, secondary display health and network. When issues are detected, PMP will automatically generate actionable alerts and support ticket creation…",
-   "published": "2026-08-04T22:45:42+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "234dd2d5a0e1",
-   "title": "SharePoint: Entra B2B integration for external sharing in OneDrive & SharePoint",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=557682",
-   "summary": "OneDrive and SharePoint will use Microsoft Entra B2B as the invitation and authentication method for external users, replacing the legacy SharePoint One Time Passcode (SPO OTP) experience. External sharing will automatically create B2B guest accounts in your directory, delivering consistent external collaboration…",
-   "published": "2026-03-25T23:15:06+00:00",
-   "products": [
-    "SharePoint",
-    "OneDrive",
-    "Entra"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "5596cd1e0e96",
-   "title": "Microsoft Edge: Watermarking Protection",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=547827",
-   "summary": "Watermarking Protection in Microsoft Edge helps organizations visibly reinforce data protection policies by overlaying a persistent watermark on sensitive content viewed in the browser. This feature is designed to deter unauthorized sharing, support compliance efforts, and increase user awareness when handling…",
-   "published": "2026-01-17T01:15:10+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "f53f71d0915e",
-   "title": "Microsoft Edge: Protected Clipboard",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=547828",
-   "summary": "Admins shouldn’t have to choose between locking down copy/paste and risking data leaks. Protected Clipboard offers a smarter way for keeping sensitive data safe without disrupting user workflows. Leveraging Purview DLP policies to define trusted boundaries across managed cloud apps. Data inside those admin defined…",
-   "published": "2026-01-17T01:15:10+00:00",
+   "id": "b1d04c1f3118",
+   "title": "Microsoft Purview: Data Loss Prevention – Inline DLP for Prompts for Microsoft Foundry apps and agents",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=558565",
+   "summary": "With Purview enabled in Microsoft Foundry, Purview admins can setup inline DLP policies to prompts on Foundry built apps and agents to ensure data loss prevention of sensitive data. Updated December 28, 2026: We have decided not to move forward with this change at this time. We apologize for any inconvenience. GA…",
+   "published": "2026-04-02T23:15:15+00:00",
    "products": [
     "Purview"
    ],
@@ -429,13 +440,38 @@
    "feature_id": null
   },
   {
-   "id": "f98eae4bc5e4",
-   "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
-   "summary": "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered…",
-   "published": "2025-10-27T23:15:26+00:00",
+   "id": "007545292d44",
+   "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=513284",
+   "summary": "Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents. GA date: December CY2025",
+   "published": "2025-10-24T22:00:49+00:00",
+   "products": [
+    "SharePoint",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "153b6feefba5",
+   "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=515161",
+   "summary": "Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector. GA date: December CY2025",
+   "published": "2025-10-23T23:00:40+00:00",
    "products": [
     "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "dd4720fb4c13",
+   "title": "Microsoft Edge: PDF Viewer Performance Improvement and Minor Visual Updates",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=516043",
+   "summary": "The PDF Viewer in Microsoft Edge is enhancing responsiveness and introducing a series of subtle visual upgrades aimed at improving overall usability and utility. This migration ensures UI coherence with the rest of the browser while maintaining the same user experience. The update focuses on improving underlying…",
+   "published": "2025-10-16T23:15:52+00:00",
+   "products": [
+    "Microsoft 365"
    ],
    "stage": null,
    "feature_id": null
@@ -448,42 +484,6 @@
    "published": "2025-09-26T22:15:02+00:00",
    "products": [
     "SharePoint"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "fe7459010886",
-   "title": "SharePoint: Design Ideas Suggests Images from Org Assets",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=484053",
-   "summary": "SharePoint Design ideas can now pull from your Org Asset images to use within design ideas. If available when performing image suggestion, the first 3 ideas will show suggestions with images from org assets, whereas the rest of the ideas will use stock images. GA date: March CY2025",
-   "published": "2025-03-06T22:45:53+00:00",
-   "products": [
-    "SharePoint"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "86820631f003",
-   "title": "SharePoint: Design Ideas for Blank Flexible Sections",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=484054",
-   "summary": "When you add a blank flexible section to your page, you will now be able to open up the Design Ideas panel to get blank section suggestions just as you can for standard sections. GA date: March CY2025",
-   "published": "2025-03-06T22:45:53+00:00",
-   "products": [
-    "SharePoint"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "9949648737ed",
-   "title": "Microsoft 365: Information Barriers (IB) upgrading from IB v1 to IB v2 with new capabilities",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=115482",
-   "summary": "Information Barriers (IB) V2 brings new capabilities including larger segment scale support, multi-segment support, and flexible people discoverability etc. Existing IB v1 tenants require an upgrade to IB v2 to take advantage of these new capabilities. This roadmap item is intended only for all IB v1 customers. All…",
-   "published": "2023-01-31T00:44:51+00:00",
-   "products": [
-    "Microsoft 365"
    ],
    "stage": null,
    "feature_id": null

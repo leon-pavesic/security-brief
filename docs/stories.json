@@ -11,6 +11,16 @@
    "url": "story/cf9436cdbd7c.html"
   },
   {
+   "id": "538006770148",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/538006770148.html"
+  },
+  {
    "id": "dfda7a508010",
    "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
    "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata…",
@@ -19,16 +29,6 @@
    "date": "23 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/dfda7a508010.html"
-  },
-  {
-   "id": "c3b19866b4e3",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "24 Dec 2026, 05:48 UTC",
-   "sources": "The Hacker News, CISA Cybersecurity Advisories",
-   "url": "story/c3b19866b4e3.html"
   },
   {
    "id": "d4b7e7c996af",
@@ -61,14 +61,44 @@
    "url": "story/7eaa7eb58abd.html"
   },
   {
-   "id": "2aa30252a0e3",
-   "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+   "id": "a8961c8495a7",
+   "title": "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
    "priority": "Standard",
    "category": "Patch Radar",
    "date": "28 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
-   "url": "story/2aa30252a0e3.html"
+   "url": "story/a8961c8495a7.html"
+  },
+  {
+   "id": "3de213439970",
+   "title": "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/3de213439970.html"
+  },
+  {
+   "id": "63a4bba614f4",
+   "title": "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/63a4bba614f4.html"
+  },
+  {
+   "id": "2b84887b6e19",
+   "title": "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/2b84887b6e19.html"
   },
   {
    "id": "8487f77b7148",
@@ -91,36 +121,6 @@
    "url": "story/33f79e5321e5.html"
   },
   {
-   "id": "f73baf53845e",
-   "title": "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/f73baf53845e.html"
-  },
-  {
-   "id": "fd0e822e5065",
-   "title": "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/fd0e822e5065.html"
-  },
-  {
-   "id": "63a4bba614f4",
-   "title": "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/63a4bba614f4.html"
-  },
-  {
    "id": "7d5c70419b44",
    "title": "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -131,16 +131,6 @@
    "url": "story/7d5c70419b44.html"
   },
   {
-   "id": "2b84887b6e19",
-   "title": "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/2b84887b6e19.html"
-  },
-  {
    "id": "fbfa97f3679c",
    "title": "CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -149,6 +139,16 @@
    "date": "28 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/fbfa97f3679c.html"
+  },
+  {
+   "id": "fd0e822e5065",
+   "title": "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/fd0e822e5065.html"
   },
   {
    "id": "9f189192657b",
@@ -181,14 +181,14 @@
    "url": "story/c15e472621d7.html"
   },
   {
-   "id": "d461037c15c2",
-   "title": "Sicherheits-News – Sammelbeitrag zum 27.12.2026",
-   "summary": "In den letzten Stunden sind mir wieder Sicherheitsvorfälle unter die Augen gekommen, die neu bekannt geworden sind. Die Ransomware-Gruppe \"The Gentleman\" listet z.B. das…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "26 Dec 2026, 23:01 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/d461037c15c2.html"
+   "id": "c3b19866b4e3",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "24 Dec 2026, 05:48 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c3b19866b4e3.html"
   },
   {
    "id": "4e67fbbc0fdc",
@@ -219,6 +219,46 @@
    "date": "22 Dec 2026, 21:25 UTC",
    "sources": "BleepingComputer",
    "url": "story/084bd074643d.html"
+  },
+  {
+   "id": "d98d15f21a0a",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 22:51 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d98d15f21a0a.html"
+  },
+  {
+   "id": "4d67993bdc1e",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 21:37 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4d67993bdc1e.html"
+  },
+  {
+   "id": "769f87ec4ab5",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 19:59 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/769f87ec4ab5.html"
+  },
+  {
+   "id": "1565bc601899",
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 18:59 UTC",
+   "sources": "The Record",
+   "url": "story/1565bc601899.html"
   },
   {
    "id": "9a1e48027e23",
@@ -321,6 +361,16 @@
    "url": "story/28c1c0e3862a.html"
   },
   {
+   "id": "d461037c15c2",
+   "title": "Sicherheits-News – Sammelbeitrag zum 27.12.2026",
+   "summary": "In den letzten Stunden sind mir wieder Sicherheitsvorfälle unter die Augen gekommen, die neu bekannt geworden sind. Die Ransomware-Gruppe \"The Gentleman\" listet z.B. das…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "26 Dec 2026, 23:01 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/d461037c15c2.html"
+  },
+  {
    "id": "d701f336a61a",
    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
    "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared…",
@@ -381,6 +431,16 @@
    "url": "story/21bd7aa4c1f7.html"
   },
   {
+   "id": "803230f6664b",
+   "title": "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/803230f6664b.html"
+  },
+  {
    "id": "b617d148d05d",
    "title": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -391,26 +451,6 @@
    "url": "story/b617d148d05d.html"
   },
   {
-   "id": "1c6e2d538cd8",
-   "title": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/1c6e2d538cd8.html"
-  },
-  {
-   "id": "d3d292d27b81",
-   "title": "CVE-2026-70294 Win32k Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/d3d292d27b81.html"
-  },
-  {
    "id": "3ccd334a14b7",
    "title": "CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -419,6 +459,16 @@
    "date": "28 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/3ccd334a14b7.html"
+  },
+  {
+   "id": "1c6e2d538cd8",
+   "title": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/1c6e2d538cd8.html"
   },
   {
    "id": "ef7a1a5b4d10",
@@ -601,6 +651,26 @@
    "url": "story/59c0cccf8051.html"
   },
   {
+   "id": "545cfb044bc1",
+   "title": "Cybervorfall bei HornetSecurity",
+   "summary": "Der IT-Sicherheitsanbieter HornetSECURITY ist indirekt Opfer eines Sicherheitsvorfalls geworden. Dessen Partneranbieter Unifyr wurde zum Opfer eines Sicherheitsvorfalls…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "29 Dec 2026, 01:31 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/545cfb044bc1.html"
+  },
+  {
+   "id": "8fc898b2f53a",
+   "title": "University of Arizona delays classes after cyberattack",
+   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 19:15 UTC",
+   "sources": "The Record",
+   "url": "story/8fc898b2f53a.html"
+  },
+  {
    "id": "cc794371447f",
    "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
    "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
@@ -629,6 +699,16 @@
    "date": "28 Dec 2026, 16:09 UTC",
    "sources": "The Hacker News",
    "url": "story/9b7b9b9f1b1d.html"
+  },
+  {
+   "id": "21c9f39503be",
+   "title": "A Tour of Hacktivism in the United States",
+   "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "28 Dec 2026, 14:30 UTC",
+   "sources": "Dark Reading",
+   "url": "story/21c9f39503be.html"
   },
   {
    "id": "1b31355d5490",
@@ -1021,36 +1101,6 @@
    "url": "story/6897a54dd161.html"
   },
   {
-   "id": "3b27e6fce4fe",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 23:00 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/3b27e6fce4fe.html"
-  },
-  {
-   "id": "0453a29beff9",
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 21:48 UTC",
-   "sources": "Dark Reading",
-   "url": "story/0453a29beff9.html"
-  },
-  {
-   "id": "4dd8e20cb6ef",
-   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-   "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 21:20 UTC",
-   "sources": "The Record",
-   "url": "story/4dd8e20cb6ef.html"
-  },
-  {
    "id": "ada30f1d438a",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take…",
@@ -1279,46 +1329,6 @@
    "date": "22 Dec 2026, 12:00 UTC",
    "sources": "The Hacker News",
    "url": "story/1d74cd32766a.html"
-  },
-  {
-   "id": "9643fec95523",
-   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-   "summary": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "22 Dec 2026, 02:00 UTC",
-   "sources": "Microsoft Security Blog",
-   "url": "story/9643fec95523.html"
-  },
-  {
-   "id": "cf3c713a18ac",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "21 Dec 2026, 23:18 UTC",
-   "sources": "Dark Reading",
-   "url": "story/cf3c713a18ac.html"
-  },
-  {
-   "id": "4280acacd89b",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "21 Dec 2026, 21:02 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/4280acacd89b.html"
-  },
-  {
-   "id": "58779bbaf7ae",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "21 Dec 2026, 19:02 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/58779bbaf7ae.html"
   },
   {
    "id": "a4d4eb392296",
@@ -1779,36 +1789,6 @@
    "date": "22 Dec 2026, 02:26 UTC",
    "sources": "The Hacker News",
    "url": "story/42169fa881ff.html"
-  },
-  {
-   "id": "c529b7d71ebb",
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 23:05 UTC",
-   "sources": "KrebsOnSecurity",
-   "url": "story/c529b7d71ebb.html"
-  },
-  {
-   "id": "1e371e8b2f04",
-   "title": "Samba-Schwachstelle CVE-2026-125632",
-   "summary": "Alle Samba-Versionen weisen bei Standardeinstellungen ab Version 3.4.0 eine kritische Schwachstelle CVE-2026-125632 (CVSS 3.1 Base Score 9,8) auf. Die Schwachstelle…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "21 Dec 2026, 22:53 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/1e371e8b2f04.html"
-  },
-  {
-   "id": "8aac241eac87",
-   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "21 Dec 2026, 19:31 UTC",
-   "sources": "Dark Reading",
-   "url": "story/8aac241eac87.html"
   }
  ]
 }
