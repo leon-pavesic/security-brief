@@ -34,23 +34,6 @@
    "instructions_checked": true
   },
   {
-   "id": "053a350f4aa9",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Sicherheitslücke in Starface (Telefonanlagen): Anlagen möglicherweise kompromittiert",
-   "link": "https://borncity.com/blog/2026/12/23/sicherheitsluecke-in-starface-telefonanlagen-anlagen-moeglicherweise-kompromittiert/",
-   "published": "2026-12-22T23:05:50+00:00",
-   "summary": "Äußerst unschöne Überraschung für Betreiber und Administratoren von Starface-Telefonanlagen. Es gibt eine schwere Sicherheitslücke (Backdoor) in deren Software, so dass die Telefonanlagen in deren Cloud oder On-Premises-Installationen kompromittiert werden können. Angriffe per Internet finden seit Sonntag, den 20…",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "4e67fbbc0fdc",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -224,6 +207,24 @@
    "instructions_checked": true
   },
   {
+   "id": "46ddb5d571c3",
+   "source": "krebs",
+   "source_name": "KrebsOnSecurity",
+   "official": false,
+   "source_type": "news",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:17:21+00:00",
+   "summary": "Image: Shutterstock.com. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+   "cves": [],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "instructions": [
+    "Nobody should expect intrusions from these attack frameworks to taper off anytime soon."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "fbdcb0aeca40",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -239,6 +240,24 @@
    ],
    "first_seen": "2026-12-24T02:49:50.309630+00:00",
    "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "937c78375d5d",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2018-8256"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -300,6 +319,82 @@
    "instructions_checked": true
   },
   {
+   "id": "acf3ba7e4510",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-119856"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "6a97303d0010",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-119872"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "cfa672a7d5b9",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-122505"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "de4c9ed7b4a0",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-122560"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "2aa30252a0e3",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -338,6 +433,60 @@
    "instructions_checked": true
   },
   {
+   "id": "dea131313bbf",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-62701"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "bc839bc3a3e9",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-62703"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "ac68fe6bc044",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-69386"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "63a4bba614f4",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -357,6 +506,24 @@
    "instructions_checked": true
   },
   {
+   "id": "fb3ca63f48c0",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-69617"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "2b84887b6e19",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -371,6 +538,43 @@
     "CVE-2026-69675"
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "a6fb67e57c67",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-69720"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "d2f9b477c20b",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-69898"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -566,6 +770,25 @@
    "image_checked": true
   },
   {
+   "id": "cf2fae24009d",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-83830"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "31dac41fc510",
    "source": "msrc",
    "source_name": "Microsoft Security Response Center",
@@ -732,6 +955,25 @@
     "CVE-2026-85834"
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "03800ff1a3df",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-87709"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
    "instructions": [],
    "instructions_checked": true
   },
@@ -2085,25 +2327,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a93e102c773a",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-   "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-   "published": "2026-12-22T18:14:00+00:00",
-   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-   "image": "https://cms.therecord.media/uploads/oberon_copeland_veryinformed_com_T_Wc_T7g_G59js_unsplash_924e6c630a.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
-   "image_checked": true,
-   "instructions": [
-    "These filters, however, are not in place in “numerous places” on Roblox, the FTC said, and do not apply to voice chats, which are accessible to users 13 years and older."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "31c59dfa1513",
    "source": "therecord",
    "source_name": "The Record",
@@ -2116,23 +2339,6 @@
    "image": "https://cms.therecord.media/uploads/Google_1_86308e03b0.jpg",
    "cves": [],
    "first_seen": "2026-12-29T17:53:25.817497+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "8f586e49341d",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-   "published": "2026-12-22T18:51:00+00:00",
-   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
-   "image": "https://cms.therecord.media/uploads/guitars_1295e766f5.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -2226,6 +2432,27 @@
    "instructions_checked": true
   },
   {
+   "id": "748fd4c2486b",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "link": "https://therecord.media/playstation-privacy-policy-ai",
+   "published": "2026-12-29T19:45:00+00:00",
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "image": "https://cms.therecord.media/uploads/Play_Station_64b83dc0e7.jpg",
+   "cves": [],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence, but consumers were not made aware of the change until after Christmas when the electronics and gaming giant sent an email notice about the update.",
+    "Sony sent customers’ emails about the update in the days after Christmas.",
+    "While players do not have the option to block Sony from using their data for model training, they can limit their exposure by allowing the gaming company to only collect the data it needs to operate its services, disable targeted ads and disallow collection of voice transcripts."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "64944d28a85c",
    "source": "therecord",
    "source_name": "The Record",
@@ -2272,6 +2499,23 @@
    "image": "https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg",
    "cves": [],
    "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "0a99f45f0242",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T21:19:00+00:00",
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "image": "https://cms.therecord.media/uploads/pete_alexopoulos_ce5kz0_Ztw_PI_unsplash_786c3fce27.jpg",
+   "cves": [],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -2334,23 +2578,6 @@
     "In particular, developers should not clone, download, or run code from an unverified repository on a work or personal computer.",
     "If you must examine code, do so in an isolated environment where the amount of harm which can be caused is significantly reduced."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "2011bb0ebc6d",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "published": "2026-12-22T18:50:58+00:00",
-   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2678,24 +2905,26 @@
    "instructions_checked": true
   },
   {
-   "id": "084bd074643d",
+   "id": "26f6f61eeabc",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "published": "2026-12-22T21:25:12+00:00",
-   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published": "2026-12-29T19:17:32+00:00",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/hacker-box.jpg",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "image_checked": true,
    "instructions": [
-    "Despite those measures, the firm warned that attackers may have established persistent access to affected tenants through rogue admin accounts or app registrations, and recommended that affected companies conduct additional investigations.",
-    "Partners, even those not contacted by Dicker Data, are advised to audit their Microsoft tenants for unauthorized accounts, privilege changes, application registrations, password resets, and changes to authentication settings.",
-    "“They then used our delegated administrative access to create user accounts, assign administrator privileges and reset user passwords in the affected tenancies.”",
-    "Hackers hijack AOMEI update servers to secretly spread malware"
+    "Since one critical UI-TARS flaw is actively exploited, with its fix never released to npm, and a second remains unpatched, developers are advised to switch the affected MCP servers to stdio mode, or remove or isolate them.",
+    "Organizations should investigate potentially exposed systems for unauthorized activity and rotate accessible SSH keys, cloud credentials, and authentication tokens.",
+    "The npm packages did not receive an update, and the current latest version, 1.2.4, is vulnerable to CVE-2026-81735.",
+    "Pluto says that the latest versions of Chrome and Firefox can block such attacks originating from public websites."
    ],
    "instructions_checked": true
   },
@@ -2740,25 +2969,6 @@
     "Of these advisories, 49 were rated critical, and 92 addressed vulnerabilities that attackers could exploit remotely without authentication.",
     "This month, 16 security advisories addressed exploited flaws in bundled software components, most commonly the Linux kernel and VMware vCenter in Dell products.",
     "InfraTrust recommends that administrators prioritize the following vulnerabilities for patching this month:"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "51f151ad4a65",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "published": "2026-12-22T22:32:06+00:00",
-   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
-   "image_checked": true,
-   "instructions": [
-    "According to the latest update from Sompo, the following data types have been confirmed as potentially affected:"
    ],
    "instructions_checked": true
   },
@@ -2921,6 +3131,28 @@
     "In a security advisory on December 24, PaperCut is alerting customers that it will release versions 26.0.8 and 25.0.15 of PaperCut NG and MF on December 28 at 23:00 UTC to address vulnerabilities already being exploited.",
     "Until fixes are available, PaperCut urges administrators to block all internet access to the servers, check for signs of compromise, and prepare to apply the updates immediately.",
     "The vendor understands this may disrupt business during the holiday season, but still recommends taking PaperCut NG/MF servers offline."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d93ab8ba10c8",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published": "2026-12-29T20:36:45+00:00",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg",
+   "cves": [],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Clients running versions 24.x and earlier of the products should move to a supported release of the 25.x or 26.x branches, as older versions did not receive any fixes.",
+    "PaperCut recommends that administrators block inbound internet access until the updates have been installed and verified, prioritize internet-facing installations, and check all servers for signs of compromise after patching.",
+    "Where compromise is suspected, administrators are advised to completely wipe and rebuild the Application Server and restore a clean backup.",
+    "The software vendor acknowledged that releasing an urgent upgrade at this time of year is disruptive for IT staff, but noted that, given the circumstances, it couldn’t wait until the new year."
    ],
    "instructions_checked": true
   },
@@ -3134,6 +3366,25 @@
    "first_seen": "2026-12-29T02:19:42.906991+00:00"
   },
   {
+   "id": "d93225689c76",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code…",
+   "image": null,
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-149358",
+    "CVE-2026-161211",
+    "CVE-2026-52728"
+   ],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00"
+  },
+  {
    "id": "e6213f203961",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3194,22 +3445,6 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-29T02:19:42.906991+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "27073030255c",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "published": "2026-12-22T22:27:55+00:00",
-   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -3309,38 +3544,6 @@
    "instructions": [
     "\"True inline prevention needs a choke point, so outside F5's path expect more detect-and-remediate than block,\" he says."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "ffa48b80d66d",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Identity Security 2027: Four Predictions and Recommendations",
-   "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-   "published": "2026-12-22T21:30:16+00:00",
-   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-23T17:36:19.300810+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "b872206fd043",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-   "published": "2026-12-22T19:22:06+00:00",
-   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-22T22:58:20.990159+00:00",
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3505,7 +3708,13 @@
    "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-29T17:53:25.817497+00:00"
+   "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "instructions": [
+    "The threat model should drive the technology, not the other way around.",
+    "The threat model should drive the technology, not the other way around.”",
+    "Combined, they create a dangerous illusion of security: if everyone is doing it and nothing has happened yet, it must be safe."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "3d71f1d33809",
@@ -3674,6 +3883,23 @@
     "Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.",
     "The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "b5a4fe0dc482",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "published": "2026-12-29T17:58:28+00:00",
+   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/04/Gemini.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {

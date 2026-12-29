@@ -1,14 +1,24 @@
 {
  "stories": [
   {
-   "id": "10b019e7896d",
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The…",
+   "id": "26f6f61eeabc",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
    "priority": "High",
    "category": "Patch Radar",
-   "date": "29 Dec 2026, 07:50 UTC",
-   "sources": "The Hacker News",
-   "url": "story/10b019e7896d.html"
+   "date": "29 Dec 2026, 19:17 UTC",
+   "sources": "BleepingComputer, The Hacker News",
+   "url": "story/26f6f61eeabc.html"
+  },
+  {
+   "id": "d93225689c76",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 12:00 UTC",
+   "sources": "CISA Cybersecurity Advisories",
+   "url": "story/d93225689c76.html"
   },
   {
    "id": "dfda7a508010",
@@ -41,16 +51,6 @@
    "url": "story/61da39fb5c3f.html"
   },
   {
-   "id": "538006770148",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 12:00 UTC",
-   "sources": "CISA Cybersecurity Advisories",
-   "url": "story/538006770148.html"
-  },
-  {
    "id": "d4b7e7c996af",
    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
@@ -61,6 +61,16 @@
    "url": "story/d4b7e7c996af.html"
   },
   {
+   "id": "d93ab8ba10c8",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against…",
+   "priority": "High",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 20:36 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d93ab8ba10c8.html"
+  },
+  {
    "id": "1f8a48d3aba0",
    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in…",
@@ -69,6 +79,76 @@
    "date": "29 Dec 2026, 09:16 UTC",
    "sources": "BleepingComputer",
    "url": "story/1f8a48d3aba0.html"
+  },
+  {
+   "id": "cfa672a7d5b9",
+   "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/cfa672a7d5b9.html"
+  },
+  {
+   "id": "de4c9ed7b4a0",
+   "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/de4c9ed7b4a0.html"
+  },
+  {
+   "id": "6a97303d0010",
+   "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/6a97303d0010.html"
+  },
+  {
+   "id": "fb3ca63f48c0",
+   "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/fb3ca63f48c0.html"
+  },
+  {
+   "id": "a6fb67e57c67",
+   "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/a6fb67e57c67.html"
+  },
+  {
+   "id": "bc839bc3a3e9",
+   "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/bc839bc3a3e9.html"
+  },
+  {
+   "id": "937c78375d5d",
+   "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/937c78375d5d.html"
   },
   {
    "id": "b8ecf05da1d9",
@@ -111,14 +191,14 @@
    "url": "story/d99de7097230.html"
   },
   {
-   "id": "084bd074643d",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments…",
+   "id": "b5a4fe0dc482",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 21:25 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/084bd074643d.html"
+   "category": "AI Risk Lab",
+   "date": "29 Dec 2026, 17:58 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/b5a4fe0dc482.html"
   },
   {
    "id": "2c91eb7e3b65",
@@ -201,46 +281,6 @@
    "url": "story/b6e534469736.html"
   },
   {
-   "id": "d98d15f21a0a",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 22:51 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/d98d15f21a0a.html"
-  },
-  {
-   "id": "4d67993bdc1e",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 21:37 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/4d67993bdc1e.html"
-  },
-  {
-   "id": "769f87ec4ab5",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 19:59 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/769f87ec4ab5.html"
-  },
-  {
-   "id": "1565bc601899",
-   "title": "Cyberattack disrupts access to hundreds of scientific journals",
-   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 18:59 UTC",
-   "sources": "The Record",
-   "url": "story/1565bc601899.html"
-  },
-  {
    "id": "7eaa7eb58abd",
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would…",
@@ -249,16 +289,6 @@
    "date": "28 Dec 2026, 17:00 UTC",
    "sources": "The Hacker News",
    "url": "story/7eaa7eb58abd.html"
-  },
-  {
-   "id": "a8961c8495a7",
-   "title": "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/a8961c8495a7.html"
   },
   {
    "id": "3de213439970",
@@ -291,26 +321,6 @@
    "url": "story/2b84887b6e19.html"
   },
   {
-   "id": "8487f77b7148",
-   "title": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/8487f77b7148.html"
-  },
-  {
-   "id": "33f79e5321e5",
-   "title": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/33f79e5321e5.html"
-  },
-  {
    "id": "7d5c70419b44",
    "title": "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
    "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -319,6 +329,36 @@
    "date": "28 Dec 2026, 16:00 UTC",
    "sources": "Microsoft Security Response Center",
    "url": "story/7d5c70419b44.html"
+  },
+  {
+   "id": "31dac41fc510",
+   "title": "CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/31dac41fc510.html"
+  },
+  {
+   "id": "47d706c7db5c",
+   "title": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/47d706c7db5c.html"
+  },
+  {
+   "id": "a7f9580991b4",
+   "title": "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/a7f9580991b4.html"
   },
   {
    "id": "fbfa97f3679c",
@@ -401,6 +441,16 @@
    "url": "story/111e9d0e7908.html"
   },
   {
+   "id": "748fd4c2486b",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "29 Dec 2026, 19:45 UTC",
+   "sources": "The Record",
+   "url": "story/748fd4c2486b.html"
+  },
+  {
    "id": "c8ea47fc7227",
    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
    "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its…",
@@ -409,6 +459,16 @@
    "date": "29 Dec 2026, 16:11 UTC",
    "sources": "The Hacker News",
    "url": "story/c8ea47fc7227.html"
+  },
+  {
+   "id": "acf3ba7e4510",
+   "title": "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/acf3ba7e4510.html"
   },
   {
    "id": "31c59dfa1513",
@@ -479,6 +539,46 @@
    "date": "29 Dec 2026, 03:18 UTC",
    "sources": "The Hacker News",
    "url": "story/fc5254121ab1.html"
+  },
+  {
+   "id": "d98d15f21a0a",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 22:51 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d98d15f21a0a.html"
+  },
+  {
+   "id": "4d67993bdc1e",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 21:37 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4d67993bdc1e.html"
+  },
+  {
+   "id": "769f87ec4ab5",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "28 Dec 2026, 19:59 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/769f87ec4ab5.html"
+  },
+  {
+   "id": "1565bc601899",
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "28 Dec 2026, 18:59 UTC",
+   "sources": "The Record",
+   "url": "story/1565bc601899.html"
   },
   {
    "id": "79314947bbb5",
@@ -641,6 +741,26 @@
    "url": "story/59c0cccf8051.html"
   },
   {
+   "id": "46ddb5d571c3",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "summary": "Image: Shutterstock.com. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "29 Dec 2026, 23:17 UTC",
+   "sources": "KrebsOnSecurity",
+   "url": "story/46ddb5d571c3.html"
+  },
+  {
+   "id": "0a99f45f0242",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 21:19 UTC",
+   "sources": "The Record",
+   "url": "story/0a99f45f0242.html"
+  },
+  {
    "id": "f6d0bd6af9b2",
    "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
    "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a…",
@@ -801,16 +921,6 @@
    "url": "story/545cfb044bc1.html"
   },
   {
-   "id": "8fc898b2f53a",
-   "title": "University of Arizona delays classes after cyberattack",
-   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "28 Dec 2026, 19:15 UTC",
-   "sources": "The Record",
-   "url": "story/8fc898b2f53a.html"
-  },
-  {
    "id": "9a1e48027e23",
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
    "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI)…",
@@ -819,16 +929,6 @@
    "date": "28 Dec 2026, 16:27 UTC",
    "sources": "The Hacker News",
    "url": "story/9a1e48027e23.html"
-  },
-  {
-   "id": "803230f6664b",
-   "title": "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "28 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/803230f6664b.html"
   },
   {
    "id": "b617d148d05d",
@@ -1161,54 +1261,14 @@
    "url": "story/9a35b8d8d09e.html"
   },
   {
-   "id": "51f151ad4a65",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
+   "id": "8fc898b2f53a",
+   "title": "University of Arizona delays classes after cyberattack",
+   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 22:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/51f151ad4a65.html"
-  },
-  {
-   "id": "27073030255c",
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 22:27 UTC",
-   "sources": "Dark Reading",
-   "url": "story/27073030255c.html"
-  },
-  {
-   "id": "ffa48b80d66d",
-   "title": "Identity Security 2027: Four Predictions and Recommendations",
-   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "22 Dec 2026, 21:30 UTC",
-   "sources": "Dark Reading",
-   "url": "story/ffa48b80d66d.html"
-  },
-  {
-   "id": "8f586e49341d",
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 18:51 UTC",
+   "date": "28 Dec 2026, 19:15 UTC",
    "sources": "The Record",
-   "url": "story/8f586e49341d.html"
-  },
-  {
-   "id": "a93e102c773a",
-   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-   "priority": "Standard",
-   "category": "Microsoft",
-   "date": "22 Dec 2026, 18:14 UTC",
-   "sources": "The Record",
-   "url": "story/a93e102c773a.html"
+   "url": "story/8fc898b2f53a.html"
   },
   {
    "id": "cc794371447f",
@@ -1459,26 +1519,6 @@
    "date": "23 Dec 2026, 10:00 UTC",
    "sources": "The Hacker News",
    "url": "story/a6a7ee3ff325.html"
-  },
-  {
-   "id": "053a350f4aa9",
-   "title": "Sicherheitslücke in Starface (Telefonanlagen): Anlagen möglicherweise kompromittiert",
-   "summary": "Äußerst unschöne Überraschung für Betreiber und Administratoren von Starface-Telefonanlagen. Es gibt eine schwere Sicherheitslücke (Backdoor) in deren Software, so dass…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "22 Dec 2026, 23:05 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/053a350f4aa9.html"
-  },
-  {
-   "id": "2011bb0ebc6d",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "22 Dec 2026, 18:50 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/2011bb0ebc6d.html"
   },
   {
    "id": "a4d4eb392296",
@@ -1819,16 +1859,6 @@
    "date": "23 Dec 2026, 08:21 UTC",
    "sources": "The Hacker News",
    "url": "story/e5428efaa32f.html"
-  },
-  {
-   "id": "b872206fd043",
-   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "22 Dec 2026, 19:22 UTC",
-   "sources": "Dark Reading",
-   "url": "story/b872206fd043.html"
   }
  ]
 }
