@@ -22,25 +22,6 @@
    "instructions_checked": true
   },
   {
-   "id": "eb5fb3dc2162",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Sicherheits-News – Sammelbeitrag zum 23.12.2026 (Toom, Digicert, M365 etc.)",
-   "link": "https://borncity.com/blog/2026/12/23/sicherheits-news-sammelbeitrag-zum-23-12-2026-toom-digicert-m365-etc/",
-   "published": "2026-12-23T07:04:15+00:00",
-   "summary": "Derzeit sitze ich fassungslos hier und denke \"Herr, lass abschalten\", Cybersecurity-mäßig brennt die Hütte lichterloh. Über die Starface-Telefonanlagen-Kompromittierung habe ich berichtet. Bei Toom brennt es, DigiCert hatte einen Kreditkarten-Skimmer auf seinen Seiten, Apple drückt den Alarm-Knopf und so weiter…",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Diese Lücke wurde zwar in älteren PHP Versionen (<8.5) durch einen Workaround behoben, dieser Workaround war jedoch nach dem aktuellen Stand nicht vollständig sicher."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "4e67fbbc0fdc",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -168,13 +149,14 @@
    "link": "https://borncity.com/blog/2026/12/29/sicherheits-news-sammelbeitrag-zum-29-12-2026/",
    "published": "2026-12-29T08:19:45+00:00",
    "summary": "In den letzten Stunden sind mir wieder Sicherheitsvorfälle unter die Augen gekommen, die neu bekannt geworden sind oder von Lesern gemeldet wurde. N-able, Citrix und HornetSECURITY sind mit dabei. Wie angekündigt, habe ich das Ganze in einen separaten Blog \"Born … Weiterlesen → Quelle",
-   "image": null,
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
    "cves": [],
    "first_seen": "2026-12-29T17:53:25.817497+00:00",
    "instructions": [
     "Adam zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f11ee08f16b0",
@@ -997,7 +979,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "03800ff1a3df",
@@ -1034,7 +1017,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "7447723b2c96",
@@ -1052,7 +1036,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "fbfa97f3679c",
@@ -1070,7 +1055,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a18991b6f115",
@@ -1088,7 +1074,8 @@
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "fd0e822e5065",
@@ -1282,6 +1269,29 @@
     "Trellix, in its own advisory, said it has released updates to \"remediate a zero-day vulnerability\" for which it received reports of active exploitation from a \"small number of HX customers.\"",
     "Besides urging customers to immediately apply the patches, the cybersecurity company is urging them to perform the following steps -",
     "Disconnect HX-DMZ appliances from the network and apply the latest patch, HX-DMZ HF1."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "0def7276f830",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "published": "2026-12-30T05:18:45+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
+   "instructions": [
+    "Federal Civilian Executive Branch (FCEB) agencies have been recommended to apply the necessary patches and mitigations by January 1, 2027, pursuant to Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk.",
+    "In an advisory released last week, CAREL said it detected active exploitation of CVE-2026-149358 in November 2026 as a zero-day but did not share any further specifics.",
+    "\"Any user with 'UPDATE' permissions for 'genericobject' types can inject arbitrary code by manipulating the type name within a PHP locale file generated by the plugin,\" Zambelli Aloi said in a LinkedIn post.",
+    "In response to the breach, W3C has also blocked the attacker's network addresses, reset all W3C account passwords, revoked compromised SSH keys, replaced credentials and TLS certificates, and rebuilt affected servers."
    ],
    "instructions_checked": true
   },
@@ -1504,25 +1514,6 @@
     "Where that role is Viewer, the advisory's no-account scenario applies.",
     "\"Arbitrary queries cannot be run against your data sources through externally shared dashboards,\" the external sharing documentation says, so a link alone does not give someone the query access the advisory describes.",
     "The advisory says a crafted expression that uses a recursive common table expression inside a grouped query could corrupt the server's memory."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "d99de7097230",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "published": "2026-12-23T08:06:55+00:00",
-   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "instructions": [
-    "Replace the credentials that were supplied to the service at each connected system, email and identity first, and remove the old ones.",
-    "However, our investigation is ongoing, and we will update this article if our understanding changes.\""
    ],
    "instructions_checked": true
   },
@@ -2105,23 +2096,21 @@
    "instructions_checked": true
   },
   {
-   "id": "a6a7ee3ff325",
+   "id": "488180969009",
    "source": "thehackernews",
    "source_name": "The Hacker News",
    "official": false,
    "source_type": "news",
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "published": "2026-12-23T10:00:46+00:00",
-   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "published": "2026-12-30T07:57:59+00:00",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
    "cves": [],
-   "first_seen": "2026-12-23T17:36:19.300810+00:00",
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
    "instructions": [
-    "The FAQ says the ID alone does not grant access, and restricting the role further should go through support first.",
-    "Its incident log shows a day spent cutting the attacker off: credentials replaced, the attacker's addresses blocked, and the control plane, the systems that run customer clusters, taken offline that evening to rotate every secret it held.",
-    "At 03:39 UTC on Saturday, the incident log carried the firm's assessment that the containment measures had \"blocked further unauthorized access through the known entry points.\" The same update said host-level analysis was still running.",
-    "The last access the firm confirmed in the records it reviewed came at 18:52 UTC that evening, more than 15 hours after the update."
+    "Users who are running older versions of iOS are advised to update to iOS 27.3.1, or to iOS 18.7.13 for devices that do not support iOS 27.",
+    "\"Security teams cannot block the Amazon, Alibaba or Tencent domains behind those buckets without breaking legitimate apps, and a phone fetching a logo from a cloud provider looks normal in DNS logs."
    ],
    "instructions_checked": true
   },
@@ -2205,27 +2194,6 @@
     "The planning and orchestration between them still run at human speed: choosing what runs next, noticing when a log source goes quiet, re-checking exposure in the morning, and catching the vendor advisory that changes midweek.",
     "It schedules its own check-ins, such as a nightly retro-hunt, and acts when something changes the job: an updated advisory, a rule whose input drops to zero, a connector that stops sending.",
     "On a Tuesday morning, a zero-day in an edge VPN hits the advisory list."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "e5428efaa32f",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "published": "2026-12-23T08:21:46+00:00",
-   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "instructions": [
-    "The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.",
-    "The announcement does not say how many chats have the upgrade so far.",
-    "Recent AI-assisted cryptanalysis has reduced the estimated security margins of today's encryption standards, it said in its migration update , adding that this does not mean such attacks can break encryption today.",
-    "The company has picked ML-KEM for establishing encryption keys and ML-DSA for digital signatures, though the update does not say which design the WhatsApp rollout itself uses."
    ],
    "instructions_checked": true
   },
@@ -2894,6 +2862,27 @@
    "instructions_checked": true
   },
   {
+   "id": "b31abb41083e",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "published": "2026-12-30T09:16:32+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+   "cves": [],
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
+   "image_checked": true,
+   "instructions": [
+    "\"The information accessed could be used to impersonate you, for example to open accounts or apply for services in your name, or to make fraudulent emails, calls, or messages more convincing,\" Coinbase warned at the time.",
+    "After detecting the attack on Christmas Day , Coinbase deployed a patch, added an automatic safeguard to pause Solana processing if discrepancies occur, and shared technical details with Crypto-ISAC and other crypto exchanges.",
+    "Mistral AI discloses breach, asks users to rotate credentials"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "880d98c082a8",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3123,23 +3112,6 @@
    "instructions_checked": true
   },
   {
-   "id": "3645aa37409d",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "published": "2026-12-23T08:30:49+00:00",
-   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "d46863fba7ac",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3178,6 +3150,28 @@
     "The AI company advised affected customers to review their accounts for suspicious activity and noted that information shared with Vibe after November 4 is not affected.",
     "Mistral AI discloses breach, asks users to rotate credentials",
     "Mistral began emailing affected customers on December 24, urging them to revoke or rotate any secrets or credentials that may have been stored in their temporary Vibe environments."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "cd451cd0776c",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "published": "2026-12-30T08:14:11+00:00",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux.jpg",
+   "cves": [],
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Tokyo-based cybersecurity firm Ikotas Labs found the vulnerability (tracked as CVE-2026-157642 ) in the kernel's Netfilter subsystem and submitted a patch last week.",
+    "While a standard connection attempt timed out, traffic sent via BunkerBuster bypassed the block, returned the OpenSSH banner, and allowed them to log in as a regular user.",
+    "Ikotas Labs has also reported the flaw to Linux kernel developers and submitted a patch for the upstream fix, which preserves the correct transport header offset during reassembly.",
+    "A fix based on the security researchers' patch is already available in Linux 6.6.166, 6.12.123, 6.18.69, 7.3.10, and 7.4, with Linux distros expected to backport the patch to older supported kernels.red"
    ],
    "instructions_checked": true
   },
@@ -3288,28 +3282,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d4b7e7c996af",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "published": "2026-12-23T09:34:17+00:00",
-   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/servicenow.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T17:36:19.300810+00:00",
-   "image_checked": true,
-   "instructions": [
-    "\"We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.\"",
-    "\"ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.",
-    "In a security advisory published last week, the company also warned that attackers exploited the vulnerability before patching and urged self-hosted customers to patch their systems as soon as possible.",
-    "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "ffab61f442dd",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3344,28 +3316,6 @@
    "image_checked": true,
    "instructions": [
     "Financial services giant Voya discloses data breach affecting advisors"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "6a2f2ad436db",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "published": "2026-12-23T10:40:05+00:00",
-   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T17:36:19.300810+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Although Voya has not yet revealed the total number of advisors whose data was stolen, it disclosed in filings with the offices of the Attorneys General in Texas and Massachusetts that the breach exposed the names and Social Security numbers of more than 8,400 advisors.",
-    "Financial services giant Voya discloses data breach affecting advisors",
-    "American financial services firm Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
-    "Voya added that a subsequent incident investigation found that the attackers stole the data of what it described as a \"significant number\" of financial advisors."
    ],
    "instructions_checked": true
   },
@@ -3854,28 +3804,6 @@
    "instructions_checked": true
   },
   {
-   "id": "38749b4077a4",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "published": "2026-12-23T09:22:29+00:00",
-   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/06/ServiceNow.webp",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "image_checked": true,
-   "instructions": [
-    "All customers who participated in its November patching program received the appropriate update. “We recommend self-hosted customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so,” the company notes.",
-    "In its advisory, ServiceNow says it delivered the fixes to hosted instances.",
-    "The US cybersecurity agency CISA is instructing federal agencies to immediately patch an exploited ServiceNow vulnerability.",
-    "On Tuesday, CISA added the security defect to its Known Exploited Vulnerabilities ( KEV ) catalog, urging federal civilian agencies to patch it by December 25 and to perform forensic triage, in line with BOD 26-04 requirements."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "b43b7dbabbc0",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -3939,25 +3867,20 @@
    "instructions_checked": true
   },
   {
-   "id": "8e0376cbfef9",
+   "id": "1974534ce2f2",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "published": "2026-12-23T06:47:22+00:00",
-   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-30T08:22:42+00:00",
+   "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
    "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
    "image_checked": true,
-   "instructions": [
-    "In an advisory published on December 14, Trellix said it had released updates to address three vulnerabilities in HX, an endpoint security platform used to monitor endpoints for malicious activity and investigate security incidents.",
-    "The wording in Trellix’s advisory suggests that only one of the security holes is a zero-day, but it does not specify which CVE it is.",
-    "Trellix released an initial patch on December 7, alerted customers, and began pushing automatic updates to appliances on December 12.",
-    "The company has released patches and additional updates to help find and remove malicious code."
-   ],
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3977,6 +3900,25 @@
    "instructions": [
     "Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly.",
     "The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "984e0f749f6f",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published": "2026-12-30T07:23:20+00:00",
+   "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
+   "image_checked": true,
+   "instructions": [
+    "SecurityWeek has reached out to ezTaxReturn for comment and will update this article if the company responds."
    ],
    "instructions_checked": true
   },
@@ -4091,6 +4033,25 @@
     "As of December 15, nearly 600 projects had enrolled in the program and Anthropic said it submitted more than 85,000 reports describing potential vulnerabilities, ordinary software bugs, and security hardening recommendations.",
     "In one case, Stenberg said, implementing one of the AI-generated recommendations would have created the very vulnerability it was intended to prevent.",
     "Anthropic is expanding OSS Scanner to let developers exclude lower-severity findings, receive reports through GitHub’s private security advisory system, and obtain warnings about security flaws in their software dependencies."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "dcb2e3b1a51e",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published": "2026-12-30T09:06:43+00:00",
+   "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/data-breach-healthcare-medical.jpg",
+   "cves": [],
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The credentials were obtained from sources outside Oscar, and the company reset the passwords for all affected accounts, the data breach notice shows."
    ],
    "instructions_checked": true
   },
@@ -4253,21 +4214,21 @@
    "instructions_checked": true
   },
   {
-   "id": "00e330a8dc9f",
+   "id": "459b36c1aa6e",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "published": "2026-12-23T09:15:10+00:00",
-   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/07/bank-cyber-heist-theft.jpeg",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "published": "2026-12-30T09:03:21+00:00",
+   "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
    "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
+   "first_seen": "2026-12-30T11:17:23.940499+00:00",
    "image_checked": true,
    "instructions": [
-    "US financial services giant Voya Financial has disclosed a cyberattack that resulted in the theft of financial advisors’ personal information."
+    "In its latest update on December 29, ETS reported progress in both recovery and the investigation."
    ],
    "instructions_checked": true
   }
