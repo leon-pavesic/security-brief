@@ -12,7 +12,14 @@
    "summary": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped…",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "For the assistant to do any of these things, though, it first must have authenticated access to a user’s most sensitive apps and data.",
+    "The vulnerability, which Meta ultimately mitigated, was the result of several poorly thought-out design decisions.",
+    "Not to be outdone, Anthropic’s Claude, OpenAI’s Codex, and Nous Research’s Hermes could be used to autonomously install malicious apps on networks of some of the world’s largest organizations.",
+    "The problem is that llms.txt and llms-full.txt files on thousands of sites instruct visiting agents to install non-existent open source files."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "eb5fb3dc2162",
@@ -163,7 +170,11 @@
    "summary": "In den letzten Stunden sind mir wieder Sicherheitsvorfälle unter die Augen gekommen, die neu bekannt geworden sind oder von Lesern gemeldet wurde. N-able, Citrix und HornetSECURITY sind mit dabei. Wie angekündigt, habe ich das Ganze in einen separaten Blog \"Born … Weiterlesen → Quelle",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-29T17:53:25.817497+00:00"
+   "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "instructions": [
+    "Adam zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f11ee08f16b0",
@@ -186,6 +197,30 @@
     "Damit der Patch angewendet werden kann, muss jeder Server einmal vollständig gestoppt und wieder gestartet werden.",
     "Dieses Update ist entscheidend für die Sicherheit all unserer Kunden und des Contabo-Netzwerks, daher spielen wir es unverzüglich ein.",
     "Wir können dieses Update jedoch nicht verschieben, ohne Ihre Daten und das Netzwerk einem Risiko auszusetzen."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "89cdf0a57bfc",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "ASUS warnt vor Touchpad Driver-Schwachstelle (CVE-2026-137719) – Geräte aussortieren!",
+   "link": "https://borncity.com/blog/2026/12/30/asus-warnt-vor-touchpad-driver-schwachstelle-cve-2026-137719-geraete-aussortieren/",
+   "published": "2026-12-30T00:58:38+00:00",
+   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es gibt aber wohl kein Treiber-Update, weshalb die älteren Notebooks aussortiert werden müssen. Ein Notebook ohne funktionsfähiges Touchpad ist ziemlich…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2012/07/Ultrabook.jpg",
+   "cves": [
+    "CVE-2026-137719"
+   ],
+   "first_seen": "2026-12-30T03:39:30.385199+00:00",
+   "image_checked": true,
+   "instructions": [
+    "As stated in the security advisory, ASUS recommends discontinuing use of the affected older notebook models .",
+    "Es gibt aber wohl kein Treiber-Update, weshalb die älteren Notebooks aussortiert werden müssen.",
+    "If you need to continue using the device temporarily, download ASGCoInstallerRemediation.zip to remove the files that pose a security risk.",
+    "Adam zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
    ],
    "instructions_checked": true
   },
@@ -259,7 +294,8 @@
    ],
    "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "a8961c8495a7",
@@ -448,7 +484,8 @@
    ],
    "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "bc839bc3a3e9",
@@ -466,7 +503,8 @@
    ],
    "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ac68fe6bc044",
@@ -484,7 +522,8 @@
    ],
    "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "63a4bba614f4",
@@ -521,7 +560,8 @@
    ],
    "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "2b84887b6e19",
@@ -558,7 +598,8 @@
    ],
    "first_seen": "2026-12-29T23:27:00.464970+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "d2f9b477c20b",
@@ -1169,6 +1210,27 @@
    "instructions_checked": true
   },
   {
+   "id": "00f96adf4335",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "published": "2026-12-30T02:38:42+00:00",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+   "cves": [],
+   "first_seen": "2026-12-30T03:39:30.385199+00:00",
+   "instructions": [
+    "Three release branches are affected, and the two older ones get no fixed release of their own, according to the project's security advisory .",
+    "Upgrade to 4.1.5 or 4.2.0, released December 18 and available from the project's fixed releases page.",
+    "Review the other advisories fixed by the same releases, which close 24 flaws in all.",
+    "On every version, including after an upgrade, check that the ConnId CMD connector JAR is not in the configured bundles directory, and remove it if it is."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "e24ba72ff7ed",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1235,7 +1297,14 @@
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
    "cves": [],
-   "first_seen": "2026-12-29T17:53:25.817497+00:00"
+   "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "instructions": [
+    "Rocket, in an update to its advisory released last week, said it's aware of \"reported exploitation\" of CVE-2026-155261, urging RTE Web customers to update to 10.3.1.5.",
+    "Last week, CISA also added two other flaws in Movable Type (CVE-2026-125615 and CVE-2026-144980) to the KEV catalog, requiring federal agencies to apply the fixes by December 26, 2026.",
+    "\"Whether or not they have upgraded, customers should change any mainframe credentials stored in RTE Web or WDM sessions and review access and network logs for unusual activity,\" Rocket said .",
+    "Federal Civilian Executive Branch (FCEB) agencies are recommended to update their instances to the latest patched version by December 31, 2026."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "94b0dd7a8d64",
@@ -2372,7 +2441,9 @@
    "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "bbafc4e6bd92",
@@ -2590,9 +2661,17 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
    "published": "2026-12-29T10:56:50+00:00",
    "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/Microsoft-Defender.jpg",
    "cves": [],
-   "first_seen": "2026-12-29T17:53:25.817497+00:00"
+   "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "image_checked": true,
+   "instructions": [
+    "\"No new customer data is stored or processed by Microsoft as part of this change; the recommended mitigation (disabling Connectivity Assist) is a device-level configuration performed by end users/admins outside Microsoft 365 services.\"",
+    "While Microsoft has yet to share a fix timeline, it provided a temporary workaround that requires users to disable the Connectivity Assist on affected devices.",
+    "\"This is a security behavior advisory about an Apple iOS 27 platform feature (Connectivity Assist) that can bypass Microsoft Defender for Endpoint Web Protection blocks,\" the company added.",
+    "Microsoft Defender fails to block malicious sites on iPhones"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "3f75a4622725",
@@ -2606,7 +2685,14 @@
    "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "This comes as an update to Weaponizable File Protection, a Teams messaging safety feature that blocks chat or channel messages with dangerous file attachments, and helps admins block attacks targeting their organization.",
+    "It's also important to note that organizations with custom blocking lists will no longer receive automatic updates to the Microsoft-recommended default list.",
+    "Microsoft Teams now lets admins block custom file extensions",
+    "To edit the block list via the admin center, go to Messaging > Messaging settings, turn the \"Weaponizable file protection\" toggle On and add or remove file extensions in the \"Add extensions\" pane."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "f6608a40dea3",
@@ -2640,7 +2726,11 @@
    "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "Mistral AI discloses breach, asks users to rotate credentials"
+   ],
+   "instructions_checked": true
   },
   {
    "id": "90f9ffd6b604",
@@ -3363,7 +3453,12 @@
     "CVE-2026-152654",
     "CVE-2026-155261"
    ],
-   "first_seen": "2026-12-29T02:19:42.906991+00:00"
+   "first_seen": "2026-12-29T02:19:42.906991+00:00",
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "d93225689c76",
@@ -3382,7 +3477,13 @@
     "CVE-2026-161211",
     "CVE-2026-52728"
    ],
-   "first_seen": "2026-12-29T23:27:00.464970+00:00"
+   "first_seen": "2026-12-29T23:27:00.464970+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "e6213f203961",
@@ -3513,6 +3614,27 @@
    "instructions_checked": true
   },
   {
+   "id": "878a53f7d9e3",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "published": "2026-12-30T02:00:00+00:00",
+   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-30T03:39:30.385199+00:00",
+   "instructions": [
+    "While it's important that organizations maintain consistent standards across their operations, the procedures used to meet those standards must account for local realities in these various countries.",
+    "As the conversation progresses, Tiku discusses how organizations can adapt AI strategies to APAC's diverse landscape, why data residency and sovereignty should influence technology decisions, and why ethical practices and long-term commitments are essential to building lasting relationships across the region.",
+    "However, the differentiating word that I introduced was this insistence sometimes that the procedures should also be similar.",
+    "When it comes to a global company entering an APAC market, what should it be evaluating first?"
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "59c0cccf8051",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3558,50 +3680,9 @@
    "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltad4f803119696e03/6b2c3c71488430095ca11e6f/crystalball-powerof-forever-GettyImages-1362755444.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
-  },
-  {
-   "id": "85955e349144",
-   "source": "msblog",
-   "source_name": "Microsoft Security Blog",
-   "official": false,
-   "source_type": "vendor_blog",
-   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "published": "2026-12-23T02:43:08+00:00",
-   "summary": "On December 17, 2026, the Node.js project disclosed CVE-2026-143945, a critical memory corruption vulnerability affecting the JSON.parse() function in Node.js 26. The vulnerability allows unauthenticated attackers to crash affected applications and, under specific conditions, execute code on the server. Attackers need…",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Malware-ransomware-1.jpg",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "image_checked": true,
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [
-    "Although the Node.js project released version 26.15.1 as a routine update on December 17, 2026, it subsequently issued a notice urging users to apply it as a security update without delay.",
-    "Organizations should prioritize internet-facing Node.js applications that accept JSON from unauthenticated users, particularly those supporting business-critical services.",
-    "Upgrade Node.js 26 to version 26.15.1 or later and Node.js 27 alpha builds to 27.0.0-alpha.0.4.0 or later, restart every Node.js process, and rebuild containers that use a vulnerable base image.",
-    "The application must return the parsed JSON in its HTTP response, as is or wrapped in another object, so that the attacker controls the size of the response."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "9a35b8d8d09e",
-   "source": "msblog",
-   "source_name": "Microsoft Security Blog",
-   "official": false,
-   "source_type": "vendor_blog",
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-   "published": "2026-12-23T03:35:12+00:00",
-   "summary": "Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under Microsoft Entra ID tenants. Ivanti has confirmed that a database storing credentials that customers shared with Ivanti IT Service Management (ITSM) was…",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-36.webp",
-   "cves": [],
-   "first_seen": "2026-12-23T10:35:44.155343+00:00",
-   "instructions": [
-    "Ivanti’s advisory recommends rotating the credentials stored in Ivanti ITSM, starting with email and collaboration, and identity and access management integrations.",
-    "Organizations should investigate and remove any unauthorized access because the affected applications are registered in their own Microsoft Entra ID tenants and cannot be disabled or have their credentials rotated by Ivanti.",
-    "The following timeline combines what Microsoft observed with dates from Ivanti’s security advisory.",
-    "December 20, 2026: According to Ivanti’s advisory , Ivanti begins observing activity in additional environments."
+    "\"I can see the argument here, i.e. that VCs want to see cyber resilience as well as growth potential in the start-ups they pump money into, though the cynic in me wonders whether they’re not just as happy to sign the cheques and apply pressure for the founders to sell to a big vendor they’ve lined up to buy them."
    ],
    "instructions_checked": true
   },
@@ -3677,7 +3758,12 @@
    "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager…",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [
+    "This patch would have been rejected in 2010, before all the anti-meritocracy and equity initiatives started.",
+    "No LLMs are needed to reject this particular long and obfuscated patch."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5bc7e765c6c5",
@@ -3714,7 +3800,8 @@
     "The threat model should drive the technology, not the other way around.”",
     "Combined, they create a dangerous illusion of security: if everyone is doing it and nothing has happened yet, it must be safe."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "3d71f1d33809",
@@ -3745,7 +3832,9 @@
    "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "92107bb764cf",
@@ -3839,9 +3928,15 @@
    "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
    "published": "2026-12-29T10:50:00+00:00",
    "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
    "cves": [],
-   "first_seen": "2026-12-29T17:53:25.817497+00:00"
+   "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The company has advised all CEM cloud customers to replace potentially compromised secrets, including certificates, API keys, Active Directory and Microsoft Entra ID credentials, and VPN and Wi-Fi passwords.",
+    "The company has also released security updates for XenMobile Server, the on-premises version of CEM. “Exploits of CVE-2026-90436 on unmitigated Citrix Endpoint Management – XenMobile Server instances have been observed,” Citrix said in a separate advisory ."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "8e0376cbfef9",
@@ -3912,9 +4007,17 @@
    "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
    "published": "2026-12-29T10:25:43+00:00",
    "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
    "cves": [],
-   "first_seen": "2026-12-29T17:53:25.817497+00:00"
+   "first_seen": "2026-12-29T17:53:25.817497+00:00",
+   "image_checked": true,
+   "instructions": [
+    "We strongly recommend all self-hosted customers to take their instance offline and apply the patch that has been published through our standard channels,” it said.",
+    "Self-hosted customers should update as soon as possible and check for potential intrusion signs, per Halo’s recommendations.",
+    "Halo reacted immediately, applying Web Application Firewall (WAF) rules across hosted instances and then taking them offline while working on a patch and investigating additional findings published by the researcher.",
+    "It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "d40cf565d754",
@@ -3966,7 +4069,9 @@
    "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "ff47f520d740",
@@ -4126,7 +4231,9 @@
    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.",
    "image": null,
    "cves": [],
-   "first_seen": "2026-12-28T18:54:30.670125+00:00"
+   "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "9b0c765aee62",

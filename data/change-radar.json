@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "id": "40840db3cf11",
+   "title": "Copilot Studio: Agent triggers for GCCHigh",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+   "summary": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving. More info…",
+   "published": "2026-12-30T00:00:14+00:00",
+   "products": [
+    "Teams",
+    "Copilot"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "c2e1fc6ae0a9",
+   "title": "Dynamics 365 Contact Center: Unlock deeper insights with additional metrics and reporting capabilities in real time streaming analytics",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582810",
+   "summary": "Enhance real-time streaming analytics with additional performance metrics and aggregated business unit insights to help supervisors monitor contact center operations more effectively. Key enhancements include: Additional performance metrics: Monitor Average Handle Time (AHT), Representative Transfer Rate, and…",
+   "published": "2026-12-29T23:57:37+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "351e68d6158b",
+   "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582961",
+   "summary": "Microsoft Edge is updating the downloads experience on Windows and macOS. When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to ‘Open', 'Save as', or 'Save’. Today, Edge can show a pop-up when a download starts…",
+   "published": "2026-12-29T23:57:24+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
    "id": "a04bf32adbbc",
    "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
@@ -232,31 +269,6 @@
    "feature_id": null
   },
   {
-   "id": "36abf310420f",
-   "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
-   "summary": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
-   "published": "2026-12-23T00:11:16+00:00",
-   "products": [
-    "Teams",
-    "OneDrive"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "47cd9f179334",
-   "title": "Planner: Undo and redo in unified plans",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583108",
-   "summary": "You can now undo and redo changes in unified plans in Microsoft Planner. If you make an edit by mistake, such as changing a task's details, moving a task, or deleting something, you can quickly reverse it with undo. If you change your mind, use redo to apply the change again. This makes it easier to correct mistakes…",
-   "published": "2026-12-23T00:10:49+00:00",
-   "products": [
-    "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
    "id": "6c99e1823c57",
    "title": "Dynamics 365 Sales: Customer Context",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577899",
@@ -264,30 +276,6 @@
    "published": "2026-11-17T22:45:29+00:00",
    "products": [
     "Microsoft 365"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "992c06586f86",
-   "title": "Microsoft Teams: Real-time queue metrics in the Queues app on Mobile",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579859",
-   "summary": "Calling representative and Supervisor leads can view real-time call queue metrics directly from the Queues app on Mobile, giving them greater visibility into current queue activity and performance while on the go. Users can quickly understand the state of their queues, monitor key operational metrics, and make more…",
-   "published": "2026-11-11T00:56:01+00:00",
-   "products": [
-    "Teams"
-   ],
-   "stage": null,
-   "feature_id": null
-  },
-  {
-   "id": "b9c8a9ceea21",
-   "title": "Microsoft Teams: Facilitator follow-up mode",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=566523",
-   "summary": "Chat naturally with Facilitator without tagging it each time. GA date: April CY2027 Preview date: April CY2027",
-   "published": "2026-11-06T23:04:41+00:00",
-   "products": [
-    "Teams"
    ],
    "stage": null,
    "feature_id": null
@@ -354,10 +342,22 @@
    "feature_id": null
   },
   {
-   "id": "97a2dd9ef756",
-   "title": "Planner: Custom Views for plans",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576275",
-   "summary": "Custom views lets users save a custom view of a plan and return to it later without re-applying filters, sorting, grouping, and other view customizations. A team can reuse saved views for triage, prioritization, work tracking, and more. GA date: January CY2027",
+   "id": "7c9bd28de9c5",
+   "title": "Power Apps: Model-driven apps - Use row summaries in US Government clouds",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576279",
+   "summary": "Row summaries are expanding to supported US Government clouds, giving users in regulated environments access to AI-generated insights that help them understand model-driven app records at a glance. This release brings the row summary experience available to commercial customers to supported government environments…",
+   "published": "2026-10-23T23:10:38+00:00",
+   "products": [
+    "Microsoft 365"
+   ],
+   "stage": null,
+   "feature_id": null
+  },
+  {
+   "id": "54a77957658a",
+   "title": "Power Apps: Expand model access and Maker Studio availability for generative pages via GitHub",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576285",
+   "summary": "Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience. This integration also brings Maker Studio…",
    "published": "2026-10-23T21:59:27+00:00",
    "products": [
     "Microsoft 365"
