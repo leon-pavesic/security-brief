@@ -1141,6 +1141,27 @@
    "instructions_checked": true
   },
   {
+   "id": "928245ecb2eb",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "published": "2026-12-31T01:14:13+00:00",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T06:05:59.046192+00:00",
+   "instructions": [
+    "Halo, in its own advisory, noted that the public exploit requires no login and works in two stages -",
+    "Organizations are recommended to patch their systems to the latest version, search ticket summaries and details since December 1, 2026, for references to \"numa\" or \"authorized assessment,\" block the operator IP address, and audit suspicious artifacts or unexpected changes to email templates and workflow stages.",
+    "\"While this work is ongoing, we recommend keeping unauthenticated functionality disabled as a precaution,\" Halo said .",
+    "\"It reaches the same end result the new advisory describes, the broker loading an attacker-hosted Spring XML file through a brokerConfig URL, but through the Jolokia API with the default admin:admin login."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "c8ea47fc7227",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1479,29 +1500,6 @@
    "instructions_checked": true
   },
   {
-   "id": "c3b19866b4e3",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "published": "2026-12-24T05:48:28+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
-   "cves": [
-    "CVE-2026-156441"
-   ],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "instructions": [
-    "As temporary mitigations until the updates can be implemented, Six Apart has recommended that customers take the following steps -",
-    "The addition of CVE-2026-156441 and CVE-2026-156442 follows an advisory from Quantum that the vulnerabilities have been exploited as a zero-day during a \"confirmed security incident involving a customer running CatDV Server 10.8.0.\"",
-    "As for CVE-2026-125615 and CVE-2026-144980, Japan Vulnerability Notes (JVN) has revealed in a pair of advisories that attacks exploiting the flaws have been detected in the wild.",
-    "In light of observed exploitation, Federal Civilian Executive Branch (FCEB) agencies have been urged to apply the fixes by December 26, 2026."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "36b882b9de62",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1798,6 +1796,27 @@
    "instructions_checked": true
   },
   {
+   "id": "d5dcffe004b1",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "published": "2026-12-31T02:17:50+00:00",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T06:05:59.046192+00:00",
+   "instructions": [
+    "Deprecation means the agency now advises moving off the two curves.",
+    "The joint statement says these should be \"mitigated immediately,\" by moving to approved cryptography, adding compensating controls or adding protective layers.",
+    "The new statement says the government's assessment has not changed, and that the call to migrate should be treated with more urgency and priority.",
+    "Prioritize high-value assets, data that must stay confidential for years, keys that anchor trust and authentication, internet-facing systems, and deployments that take longest to change."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "fe77d07c53a1",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2077,6 +2096,22 @@
    "instructions_checked": true
   },
   {
+   "id": "f4e48ab6d466",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "published": "2026-12-31T01:18:44+00:00",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+   "cves": [],
+   "first_seen": "2026-12-31T06:05:59.046192+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "74686739578c",
    "source": "therecord",
    "source_name": "The Record",
@@ -2229,11 +2264,12 @@
    "link": "https://therecord.media/krakow-poland-cyberattack-outages",
    "published": "2026-12-28T13:00:00+00:00",
    "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
-   "image": null,
+   "image": "https://cms.therecord.media/uploads/Krakow_Poland_ec19b40baf.jpg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "baa8130d8f5e",
@@ -2570,13 +2606,14 @@
    "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
    "published": "2026-12-28T12:23:41+00:00",
    "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [
     "Mistral AI discloses breach, asks users to rotate credentials"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "90f9ffd6b604",
@@ -3245,7 +3282,8 @@
     "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
     "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "d93225689c76",
@@ -3509,7 +3547,8 @@
     "This patch would have been rejected in 2010, before all the anti-meritocracy and equity initiatives started.",
     "No LLMs are needed to reject this particular long and obfuscated patch."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "5bc7e765c6c5",
@@ -3559,11 +3598,12 @@
    "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
    "published": "2026-12-28T09:04:53+00:00",
    "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2025/12/university.jpg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "92107bb764cf",
@@ -3810,11 +3850,12 @@
    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
    "published": "2026-12-28T12:15:22+00:00",
    "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Mistral.webp",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "ff47f520d740",
@@ -3991,11 +4032,12 @@
    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
    "published": "2026-12-28T09:57:23+00:00",
    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.",
-   "image": null,
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "459b36c1aa6e",

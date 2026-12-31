@@ -91,6 +91,16 @@
    "url": "story/61da39fb5c3f.html"
   },
   {
+   "id": "d5dcffe004b1",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "31 Dec 2026, 02:17 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d5dcffe004b1.html"
+  },
+  {
    "id": "5a0d4f048784",
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "summary": "Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses…",
@@ -121,16 +131,6 @@
    "url": "story/74686739578c.html"
   },
   {
-   "id": "00f96adf4335",
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 02:38 UTC",
-   "sources": "The Hacker News",
-   "url": "story/00f96adf4335.html"
-  },
-  {
    "id": "d93ab8ba10c8",
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against…",
@@ -149,16 +149,6 @@
    "date": "29 Dec 2026, 09:16 UTC",
    "sources": "BleepingComputer",
    "url": "story/1f8a48d3aba0.html"
-  },
-  {
-   "id": "c3b19866b4e3",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "24 Dec 2026, 05:48 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c3b19866b4e3.html"
   },
   {
    "id": "11bc0e57f996",
@@ -209,6 +199,16 @@
    "date": "30 Dec 2026, 09:06 UTC",
    "sources": "SecurityWeek",
    "url": "story/dcb2e3b1a51e.html"
+  },
+  {
+   "id": "00f96adf4335",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Dec 2026, 02:38 UTC",
+   "sources": "The Hacker News",
+   "url": "story/00f96adf4335.html"
   },
   {
    "id": "937c78375d5d",
@@ -301,6 +301,16 @@
    "url": "story/d701f336a61a.html"
   },
   {
+   "id": "928245ecb2eb",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "31 Dec 2026, 01:14 UTC",
+   "sources": "The Hacker News",
+   "url": "story/928245ecb2eb.html"
+  },
+  {
    "id": "b781ddd73fe0",
    "title": "Chicane: Tool hält AI-Angreifer in gefälschten Websites fest",
    "summary": "Wie können Firmen AI-gestützte Angriffe auf ihre Webseiten ausbremsen und ins Leere laufen lassen? Der im Bereich Cybersicherheit tätige Anbieter Manifold Security hat…",
@@ -349,16 +359,6 @@
    "date": "30 Dec 2026, 09:03 UTC",
    "sources": "SecurityWeek",
    "url": "story/459b36c1aa6e.html"
-  },
-  {
-   "id": "878a53f7d9e3",
-   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "30 Dec 2026, 02:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/878a53f7d9e3.html"
   },
   {
    "id": "b5a4fe0dc482",
@@ -419,36 +419,6 @@
    "date": "29 Dec 2026, 08:22 UTC",
    "sources": "SecurityWeek",
    "url": "story/4d9908f3ea52.html"
-  },
-  {
-   "id": "e81137fbc70d",
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA)…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "29 Dec 2026, 04:18 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e81137fbc70d.html"
-  },
-  {
-   "id": "c9f91b395dcc",
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "29 Dec 2026, 04:07 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c9f91b395dcc.html"
-  },
-  {
-   "id": "b6e534469736",
-   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "29 Dec 2026, 03:17 UTC",
-   "sources": "The Hacker News",
-   "url": "story/b6e534469736.html"
   },
   {
    "id": "7eaa7eb58abd",
@@ -621,6 +591,16 @@
    "url": "story/59c0cccf8051.html"
   },
   {
+   "id": "f4e48ab6d466",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 01:18 UTC",
+   "sources": "The Hacker News",
+   "url": "story/f4e48ab6d466.html"
+  },
+  {
    "id": "baa8130d8f5e",
    "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
    "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for…",
@@ -741,14 +721,14 @@
    "url": "story/488180969009.html"
   },
   {
-   "id": "89cdf0a57bfc",
-   "title": "ASUS warnt vor Touchpad Driver-Schwachstelle (CVE-2026-137719) – Geräte aussortieren!",
-   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es…",
+   "id": "878a53f7d9e3",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "30 Dec 2026, 00:58 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/89cdf0a57bfc.html"
+   "category": "AI Risk Lab",
+   "date": "30 Dec 2026, 02:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/878a53f7d9e3.html"
   },
   {
    "id": "748fd4c2486b",
@@ -841,14 +821,34 @@
    "url": "story/151ac202b4a4.html"
   },
   {
-   "id": "fc5254121ab1",
-   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and…",
+   "id": "e81137fbc70d",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA)…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "29 Dec 2026, 03:18 UTC",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 04:18 UTC",
    "sources": "The Hacker News",
-   "url": "story/fc5254121ab1.html"
+   "url": "story/e81137fbc70d.html"
+  },
+  {
+   "id": "c9f91b395dcc",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 04:07 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c9f91b395dcc.html"
+  },
+  {
+   "id": "b6e534469736",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 03:17 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b6e534469736.html"
   },
   {
    "id": "d98d15f21a0a",
@@ -1101,6 +1101,16 @@
    "url": "story/380b317eaf55.html"
   },
   {
+   "id": "89cdf0a57bfc",
+   "title": "ASUS warnt vor Touchpad Driver-Schwachstelle (CVE-2026-137719) – Geräte aussortieren!",
+   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "30 Dec 2026, 00:58 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/89cdf0a57bfc.html"
+  },
+  {
    "id": "46ddb5d571c3",
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "summary": "Image: Shutterstock.com. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us…",
@@ -1251,34 +1261,14 @@
    "url": "story/76e5e99cb06b.html"
   },
   {
-   "id": "fe77d07c53a1",
-   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on…",
+   "id": "fc5254121ab1",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "29 Dec 2026, 03:36 UTC",
+   "category": "AI Risk Lab",
+   "date": "29 Dec 2026, 03:18 UTC",
    "sources": "The Hacker News",
-   "url": "story/fe77d07c53a1.html"
-  },
-  {
-   "id": "02f577df0603",
-   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "29 Dec 2026, 03:01 UTC",
-   "sources": "The Hacker News",
-   "url": "story/02f577df0603.html"
-  },
-  {
-   "id": "545cfb044bc1",
-   "title": "Cybervorfall bei HornetSECURITY, N-able MarketPlace und Ansible Galaxy",
-   "summary": "Der IT-Sicherheitsanbieter HornetSECURITY ist indirekt Opfer eines Sicherheitsvorfalls geworden. Dessen Partneranbieter Unifyr wurde zum Opfer eines Sicherheitsvorfalls…",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "29 Dec 2026, 01:31 UTC",
-   "sources": "Born's IT and Windows Blog",
-   "url": "story/545cfb044bc1.html"
+   "url": "story/fc5254121ab1.html"
   },
   {
    "id": "9a1e48027e23",
@@ -1439,6 +1429,36 @@
    "date": "24 Dec 2026, 06:29 UTC",
    "sources": "SecurityWeek",
    "url": "story/ff47f520d740.html"
+  },
+  {
+   "id": "fe77d07c53a1",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 03:36 UTC",
+   "sources": "The Hacker News",
+   "url": "story/fe77d07c53a1.html"
+  },
+  {
+   "id": "02f577df0603",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 03:01 UTC",
+   "sources": "The Hacker News",
+   "url": "story/02f577df0603.html"
+  },
+  {
+   "id": "545cfb044bc1",
+   "title": "Cybervorfall bei HornetSECURITY, N-able MarketPlace und Ansible Galaxy",
+   "summary": "Der IT-Sicherheitsanbieter HornetSECURITY ist indirekt Opfer eines Sicherheitsvorfalls geworden. Dessen Partneranbieter Unifyr wurde zum Opfer eines Sicherheitsvorfalls…",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "29 Dec 2026, 01:31 UTC",
+   "sources": "Born's IT and Windows Blog",
+   "url": "story/545cfb044bc1.html"
   },
   {
    "id": "8fc898b2f53a",
