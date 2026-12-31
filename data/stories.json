@@ -22,28 +22,6 @@
    "instructions_checked": true
   },
   {
-   "id": "4e67fbbc0fdc",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Node.js: Proof of Concept (PoC) für CVE-2026-143945 aufgetaucht",
-   "link": "https://borncity.com/blog/2026/12/24/node-js-microsoft-beobachtet-angriffe-auf-cve-2026-143945/",
-   "published": "2026-12-23T23:01:26+00:00",
-   "summary": "In Node.js gibt es einen kritische Schwachstelle CVE-2026-143945 – hatte ich noch nicht im Blog thematisiert. Derzeit sind noch keine Angriffe beobachtet worden. Aber laut Microsoft gibt es bereits ein Proof of Concept (PoC) als Exploit für CVE-2026-143945. Es dürfte … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "first_seen": "2026-12-24T02:49:50.309630+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Dadurch werden die HandleScopes auf den einzelnen Ebenen in falscher Reihenfolge geschlossen, und ein noch verwendeter Handle-Block wird freigegeben und später wiederverwendet.",
-    "Unternehmen sollten Node.js-Anwendungen mit Internetanbindung, die JSON-Daten von nicht authentifizierten Benutzern akzeptieren, vorrangig behandeln, ein Upgrade auf Node.js 26.15.1 oder höher durchführen und jeden Node.js-Prozess neu starten."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "fa038eed36e8",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -191,7 +169,7 @@
    "title": "ASUS warnt vor Touchpad Driver-Schwachstelle (CVE-2026-137719) – Geräte aussortieren!",
    "link": "https://borncity.com/blog/2026/12/30/asus-warnt-vor-touchpad-driver-schwachstelle-cve-2026-137719-geraete-aussortieren/",
    "published": "2026-12-30T00:58:38+00:00",
-   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es gibt aber wohl kein Treiber-Update, weshalb die älteren Notebooks aussortiert werden müssen. Ein Notebook ohne funktionsfähiges Touchpad ist ziemlich…",
+   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es gibt aber wohl kein Treiber-Update, weshalb die älteren Notebooks laut ASUS aussortiert werden sollen. Ein Notebook ohne funktionsfähiges Touchpad ist ……",
    "image": "https://borncity.com/blog/wp-content/uploads/2012/07/Ultrabook.jpg",
    "cves": [
     "CVE-2026-137719"
@@ -207,20 +185,44 @@
    "instructions_checked": true
   },
   {
-   "id": "9e6d7513a498",
-   "source": "grahamcluley",
-   "source_name": "Graham Cluley",
+   "id": "abfa91043333",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
    "official": false,
    "source_type": "news",
-   "title": "Smashing Security podcast #498: Christmas special 2026",
-   "link": "https://grahamcluley.com/smashing-security-podcast-498/",
-   "published": "2026-12-23T19:15:37+00:00",
-   "summary": "It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running a festive quiz instead. Lianne Potter and Geoff White add entries to the Bletchley English Dictionary, mangle a security-themed \"Twelve Days of…",
-   "image": "https://grahamcluley.com/wp-content/uploads/2026/12/ss-episode-498.webp",
-   "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "title": "ConfusedTCP: Linux-TCP/IP-Lücke (CVE-2026-157840)",
+   "link": "https://borncity.com/blog/2026/12/30/confusedtcp-linux-tcp-ip-luecke-cve-2026-157840/",
+   "published": "2026-12-30T21:55:07+00:00",
+   "summary": "Im Linux-Kernel wurde eine neue Schwachstelle (CVE-2026-157840) im TCP/IP-Stack öffentlich, die seit 14 Jahren im Kernel steckt. Der Entdecker bezeichnet diese kritische Schwachstelle als ConfusedTCP, Die Auswirkungen reichen von Denial-of-Service bis zu Remote Code Execution. Es gibt erste Patches für … Weiterlesen →…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2015/11/Linux.jpg",
+   "cves": [
+    "CVE-2026-157840"
+   ],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
    "image_checked": true,
-   "instructions": [],
+   "instructions": [
+    "LinuxSecurity.com schreibt dazu: Linux Kernel 6.12.123-1 Fix for Trixie Risks – Debian's DSA-6739-1 addresses numerous Linux kernel vulnerabilities that could enable privilege escalation, denial of service, or information leaks.",
+    "Adam zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "b781ddd73fe0",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Chicane: Tool hält AI-Angreifer in gefälschten Websites fest",
+   "link": "https://borncity.com/blog/2026/12/31/chicane-tool-haelt-ai-angreifer-in-gefaelschten-websites-fest/",
+   "published": "2026-12-30T23:05:43+00:00",
+   "summary": "Wie können Firmen AI-gestützte Angriffe auf ihre Webseiten ausbremsen und ins Leere laufen lassen? Der im Bereich Cybersicherheit tätige Anbieter Manifold Security hat dafür das Tool Chicane entwickelt. Dieses gaukelt KI-Angreifern eine verwundbare Honeypot-Struktur mit gefälschten Daten vor, in der … Weiterlesen →…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Adam zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
+   ],
    "instructions_checked": true
   },
   {
@@ -408,6 +410,44 @@
     "CVE-2026-122920"
    ],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "0fdd5b70f7a8",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+   "published": "2026-12-30T16:00:00+00:00",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-142746"
+   ],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "2ea104575712",
+   "source": "msrc",
+   "source_name": "Microsoft Security Response Center",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+   "published": "2026-12-30T16:00:00+00:00",
+   "summary": "Added FAQ information. This is an informational change only.",
+   "image": null,
+   "cves": [
+    "CVE-2026-145337"
+   ],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
@@ -1115,26 +1155,6 @@
    "first_seen": "2026-12-29T17:53:25.817497+00:00",
    "instructions": [
     "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "81ab2af2103d",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "published": "2026-12-23T19:36:16+00:00",
-   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
-   "instructions": [
-    "An option to receive findings as individual private security advisories",
-    "In the remaining 34%, the maintainers were found to overhaul the Claude-written patch or write their own.",
-    "In what it described as a testament to its patch quality, Anthropic said that the fixes are \"less likely to be reverted\" by the maintainers and 85% of them addressed the issue without introducing a new one, compared to 62% of those written by maintainers."
    ],
    "instructions_checked": true
   },
@@ -2216,42 +2236,24 @@
    "instructions_checked": true
   },
   {
-   "id": "bbafc4e6bd92",
+   "id": "baa8130d8f5e",
    "source": "therecord",
    "source_name": "The Record",
    "official": false,
    "source_type": "news",
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "published": "2026-12-23T21:25:00+00:00",
-   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-   "image": "https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "published": "2026-12-30T22:00:00+00:00",
+   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "image": "https://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg",
    "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
    "image_checked": true,
    "instructions": [
-    "New York’s Department of Financial Services said the company violated several cybersecurity regulations before the cyberattack, including a requirement for a multi-factor authentication reset procedure, an adequate cybersecurity risk assessment policy and more.",
-    "The 15-page consent order said investigators found that hackers successfully impersonated MoneyGram employees and convinced the company’s IT help desk to reset credentials for multiple employee accounts.",
-    "The IT help desk ignored “multiple categories of factors to reset MFA credentials” that “rendered MoneyGram’s MFA controls ineffective, a weakness exploited by the threat actors.”"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "0754c253199f",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "published": "2026-12-23T20:00:00+00:00",
-   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-   "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
-   "image_checked": true,
-   "instructions": [
-    "“At a minimum, FEMA and CISA should be proactively engaging the affected states to assess their needs, identify potential cascading consequences and determine what federal resources could be made available under existing authorities."
+    "U.S. cybersecurity and intelligence agencies on Wednesday named four cryptographic algorithms that organizations should upgrade from to protect their networks from threats driven by artificial intelligence.",
+    "Some of the world’s largest tech and AI companies — including Anthropic, OpenAI and Google — added to the sense of urgency when they issued a rare joint statement that they “strongly” supported the federal guidance and that governments and organizations should update their systems as soon as possible.",
+    "The latest government alert does not reflect a newly worsening situation but is rather meant to provide additional details on the specific algorithms that should be prioritized for higher-security, post-quantum encryption standards, senior administration officials told reporters on a conference call.",
+    "Security experts have warned for years about the need to upgrade to post-quantum standards, due to concerns that quantum computers would eventually be capable of breaking some types of cryptography."
    ],
    "instructions_checked": true
   },
@@ -2294,6 +2296,23 @@
    "instructions_checked": true
   },
   {
+   "id": "a0d692c8718f",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "published": "2026-12-30T19:55:00+00:00",
+   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "image": "https://cms.therecord.media/uploads/Providence_county_courthouse_Rhode_Island_1_ebada5c62c.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
    "id": "64944d28a85c",
    "source": "therecord",
    "source_name": "The Record",
@@ -2311,6 +2330,26 @@
    "instructions_checked": true
   },
   {
+   "id": "11bc0e57f996",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "published": "2026-12-30T18:30:00+00:00",
+   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+   "image": "https://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Singapore first experienced a substantial uptick in cyberattacks in the late summer, according to a November advisory from the CSA, which said that between September and the first half of November the average rate of reported cyber incidents tripled compared to the first eight months of the year.",
+    "The incidents “reflect a broader global trend of opportunistic attacks” harnessing artificial intelligence, the advisory said."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "2508678e311d",
    "source": "therecord",
    "source_name": "The Record",
@@ -2325,6 +2364,28 @@
    "first_seen": "2026-12-30T18:36:39.471854+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "9328bc3880f9",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "published": "2026-12-30T20:52:00+00:00",
+   "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+   "image": "https://cms.therecord.media/uploads/snapchat_joshua_hoehne_M0gebv_RN_Fb_Y_unsplash_672178d1c3.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Snap also deployed harmful algorithms to recommend content, promoted dangerous beauty filters and pushed features designed to addict kids, the attorney generals said.",
+    "The notification and time limit restrictions notably do not apply to messaging features.",
+    "Golin also questioned why Snap is not including messaging in its time restrictions since the feature is a primary draw for kids and noted that since nude images can be easily unblurred the settlement should instead require an outright ban.",
+    "Snap also agreed to institute pauses at 60 minutes of daily use and notices at 15 minutes of continuous use, block minors from using the app from midnight to 6 a.m. by default and implement blocks on notifications sent to minors by default between 10 pm and 7 am daily and also from 8 am to 3 pm during the school year."
+   ],
    "instructions_checked": true
   },
   {
@@ -2466,7 +2527,7 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
    "published": "2026-12-28T13:28:56+00:00",
    "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/Microsoft-Teams-phishing.jpg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [
@@ -2475,7 +2536,8 @@
     "Microsoft Teams now lets admins block custom file extensions",
     "To edit the block list via the admin center, go to Messaging > Messaging settings, turn the \"Weaponizable file protection\" toggle On and add or remove file extensions in the \"Add extensions\" pane."
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "f6608a40dea3",
@@ -2487,7 +2549,7 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
    "published": "2026-12-28T14:39:18+00:00",
    "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
-   "image": null,
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
    "cves": [],
    "first_seen": "2026-12-28T18:54:30.670125+00:00",
    "instructions": [
@@ -2495,7 +2557,8 @@
     "A new update revealed that SMTP AUTH Basic Authentication will be disabled by default for existing tenants, with the option to re-enable it if needed by mid-March 2027.",
     "CISA orders feds to mitigate exploited Exchange zero-day by Thursday"
    ],
-   "instructions_checked": true
+   "instructions_checked": true,
+   "image_checked": true
   },
   {
    "id": "c16969f7c5b6",
@@ -2578,25 +2641,6 @@
    "instructions_checked": true
   },
   {
-   "id": "32a326985973",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "published": "2026-12-23T20:19:22+00:00",
-   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The decision follows an advisory from the Australian Signals Directorate (ASD) last week, urging critical infrastructure operators to consider disconnecting non-essential internet-facing systems before the holidays."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "4d67993bdc1e",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2614,26 +2658,6 @@
     "The company advises users to be cautious of phishing attempts.",
     "The recommendation is to enforce multi-factor authentication (MFA) and ensure their identity providers sign both SAML responses and assertions.",
     "Mistral AI discloses breach, asks users to rotate credentials"
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "213f4ab6d70f",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "published": "2026-12-23T20:56:29+00:00",
-   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg",
-   "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Casio continues to assess the incident's potential impact and advises customers to remain vigilant against suspicious emails and text messages.",
-    "Customers who made purchases through Casio's official online stores and have accounts on the platforms should be cautious of unsolicited communications, avoid clicking suspicious links or downloading attachments, and never share their passwords or payment details with unknown senders."
    ],
    "instructions_checked": true
   },
@@ -2970,6 +2994,28 @@
    "instructions_checked": true
   },
   {
+   "id": "22494c23da08",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "published": "2026-12-30T22:47:28+00:00",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The agencies also advised considering whether systems are internet-facing, how long data must remain confidential, and whether keys support authentication or trust infrastructure.",
+    "The agencies described DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography as \"the most vulnerable\" and said they should be mitigated immediately.",
+    "“Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA,” the agencies said .",
+    "While the assessment has not changed, migration should be treated with greater urgency."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "ada30f1d438a",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3227,6 +3273,35 @@
    "instructions_checked": true
   },
   {
+   "id": "bb6d18169a65",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-30T12:00:00+00:00",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console…",
+   "image": null,
+   "cves": [
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-13403",
+    "CVE-2026-149566",
+    "CVE-2026-160616",
+    "CVE-2026-160618",
+    "CVE-2026-160619",
+    "CVE-2026-94182"
+   ],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "a4f8d2916649",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3291,22 +3366,6 @@
    "instructions_checked": true
   },
   {
-   "id": "5e71ec480592",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-   "published": "2026-12-23T20:00:16+00:00",
-   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-23T22:14:06.334692+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "be34ea6aa5a9",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3333,22 +3392,6 @@
    "published": "2026-12-24T14:30:00+00:00",
    "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "b2ee2c5edb0a",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "Healthcare Gets New AI-Focused Playbooks",
-   "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-   "published": "2026-12-23T18:49:38+00:00",
-   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6b501fd239cea948/6a7205c2f2df87f4451c6c0b/Playbook(1800)_Ivelin_Radkov_Alamy.png?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-24T17:14:27.466390+00:00",
    "instructions": [],
@@ -3392,24 +3435,6 @@
    "instructions_checked": true
   },
   {
-   "id": "330d95eb94a7",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-   "published": "2026-12-23T22:51:14+00:00",
-   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [
-    "\"True inline prevention needs a choke point, so outside F5's path expect more detect-and-remediate than block,\" he says."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "97aaab849b25",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3428,23 +3453,25 @@
    "instructions_checked": true
   },
   {
-   "id": "a6dd26e2925d",
+   "id": "5a0d4f048784",
    "source": "msblog",
    "source_name": "Microsoft Security Blog",
    "official": false,
    "source_type": "vendor_blog",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-   "published": "2026-12-23T22:22:29+00:00",
-   "summary": "In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover…",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-39.webp",
-   "cves": [],
-   "first_seen": "2026-12-24T02:49:50.309630+00:00",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "published": "2026-12-30T21:00:00+00:00",
+   "summary": "Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat…",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-2.webp",
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "first_seen": "2026-12-31T00:05:21.344041+00:00",
    "instructions": [
-    "For example, one of the worker agents asked whether it should continue brute forcing administrator access.",
-    "These restrictions did not apply to explicit requests for progress updates or reports, which the coordinator was expected to provide to the operator in full.",
-    "The configuration even specified how to handle uncertainty about whether an update was necessary:",
-    "Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for evidence of compromise, and take targeted remediation actions to remove persistent attacker access."
+    "Apply security updates as soon as possible, prioritizing internet-facing and business-critical systems, and use recommended mitigations where immediate patching is not possible.",
+    "Customers who installed Node.js 26.15.0 still need to upgrade to version 26.15.1 or later.",
+    "Upgrade Node.js 26 to version 26.15.1 or later and existing Node.js 27 alpha builds to version 27.0.0-alpha.0.4.0 or later, prioritizing internet-facing applications that accept untrusted JSON.",
+    "Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026 , this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week."
    ],
    "instructions_checked": true
   },
