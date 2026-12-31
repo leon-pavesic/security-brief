@@ -1835,24 +1835,6 @@
    "instructions_checked": true
   },
   {
-   "id": "c56c5ab286a0",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "published": "2026-12-24T16:02:30+00:00",
-   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [
-    "It has advised users who are still on earlier releases to upgrade to version 26 as soon as possible and then apply the new release once it's available."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "42c3c152ce0f",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2056,6 +2038,25 @@
    "instructions_checked": true
   },
   {
+   "id": "96396d344e9c",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "published": "2026-12-31T15:17:26+00:00",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "instructions": [
+    "\"We cannot confirm whether these keys were accessed and we have no evidence of this occurring,\" ZeroTier said in an update posted this week.",
+    "Reset the current ZeroTier multi-factor authentication (MFA) setup and enroll again."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "f4e48ab6d466",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2105,6 +2106,23 @@
    "instructions": [
     "“AI-assisted attacks can move exceptionally quickly and spread rapidly, which informed our decision to temporarily restrict remote access to university computing services and some websites,” said Carnegie Mellon chief information officer Stan Waddell."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d5f6fd2bba18",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "published": "2026-12-31T14:37:00+00:00",
+   "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "image": "https://cms.therecord.media/uploads/brunello_cucinelli_0641ef1e89.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2217,6 +2235,27 @@
    "image_checked": true
   },
   {
+   "id": "c2f91f5b1a53",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "link": "https://therecord.media/france-cyberattacks-website-offline",
+   "published": "2026-12-31T14:15:00+00:00",
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+   "image": "https://cms.therecord.media/uploads/ANSSI_9afa0eb9cf.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "It called on organizations to immediately apply basic security measures to reduce the exposure of their systems and the impact of these attacks.",
+    "Under measures announced in November, every ministry must dedicate at least 5% of its digital budget to cybersecurity in 2027, rising to 10% by 2030.",
+    "The French shutdowns are part of a wider wave of disruption that has led banks across Europe to restrict online services."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "31c59dfa1513",
    "source": "therecord",
    "source_name": "The Record",
@@ -2270,23 +2309,6 @@
     "The latest government alert does not reflect a newly worsening situation but is rather meant to provide additional details on the specific algorithms that should be prioritized for higher-security, post-quantum encryption standards, senior administration officials told reporters on a conference call.",
     "Security experts have warned for years about the need to upgrade to post-quantum standards, due to concerns that quantum computers would eventually be capable of breaking some types of cryptography."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "ebb75d44fa76",
-   "source": "therecord",
-   "source_name": "The Record",
-   "official": false,
-   "source_type": "news",
-   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-   "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-   "published": "2026-12-24T15:00:00+00:00",
-   "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-   "image": "https://cms.therecord.media/uploads/pentagon_dod_sign_88f707b288.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -2573,6 +2595,26 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "8270ffa0d3ea",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "published": "2026-12-31T16:14:11+00:00",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "While Amodei believes democratic countries must maintain their lead over autocratic nations in AI development, he acknowledges that such an advantage is meaningless if intellectual property and AI models can be stolen.",
+    "The entire industry needs to do this in tandem: we must have a Race to the Top on security,\" said Amodei."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "90f9ffd6b604",
@@ -3055,21 +3097,21 @@
    "instructions_checked": true
   },
   {
-   "id": "ffab61f442dd",
+   "id": "278b500f7ddd",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
    "official": false,
    "source_type": "news",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "published": "2026-12-24T20:35:45+00:00",
-   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "published": "2026-12-31T15:49:47+00:00",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg",
    "cves": [],
-   "first_seen": "2026-12-24T22:04:47.173742+00:00",
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
    "image_checked": true,
    "instructions": [
-    "No further breaches have been detected after a security update was installed in October."
+    "The threat group claimed to hold 270GB of data containing 120,000 employee records and 329,000 customer emails with engagement history, including nearly 1,800 password reset emails."
    ],
    "instructions_checked": true
   },
@@ -3092,6 +3134,25 @@
     "According to the Vim maintainers' advisory , attacker-supplied commands execute with the privileges of the user who opens the crafted file.",
     "Organizations should also be cautious when handling untrusted text files, third-party source code repositories, and associated tags files.",
     "Depending on the target user's privileges, successful exploitation could allow an attacker to access sensitive information, modify files, install malicious software, or compromise development environments."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "11193879d502",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "published": "2026-12-31T20:56:54+00:00",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Mistral AI discloses breach, asks users to rotate credentials"
    ],
    "instructions_checked": true
   },
@@ -3154,6 +3215,25 @@
     "\"Additionally, before returning online, each service must undergo a comprehensive security evaluation, vulnerability remediation, and credential reset,\" Clines explained.",
     "Given that data theft was confirmed at yesterday’s press conference, Wyoming residents are advised to monitor their financial accounts, watch for phishing attempts, change reused passwords, and enable multi-factor authentication (MFA) where possible.",
     "Financial services giant Voya discloses data breach affecting advisors"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "59d1c9ef5fba",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "published": "2026-12-31T14:45:30+00:00",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Communications that request payments or sensitive information and contain genuine invoicing or subscription details should be verified with the relevant third parties before taking any action."
    ],
    "instructions_checked": true
   },
@@ -3236,6 +3316,28 @@
    "instructions_checked": true
   },
   {
+   "id": "051f01863b5e",
+   "source": "cisa",
+   "source_name": "CISA Cybersecurity Advisories",
+   "official": true,
+   "source_type": "advisory",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-31T12:00:00+00:00",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious…",
+   "image": null,
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+    "BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "a4f8d2916649",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3300,22 +3402,6 @@
    "instructions_checked": true
   },
   {
-   "id": "fa02de0bf3ed",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-   "published": "2026-12-24T14:30:00+00:00",
-   "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "48e72d623643",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3350,6 +3436,22 @@
     "However, the differentiating word that I introduced was this insistence sometimes that the procedures should also be similar.",
     "When it comes to a global company entering an APAC market, what should it be evaluating first?"
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "d00067abeba3",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "published": "2026-12-31T14:30:54+00:00",
+   "summary": "",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd066ef06ad2271b4/6b2c2d6b7586536e29af9591/analytics-andreypopov-getty-2264719422.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3428,6 +3530,28 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "f5263fca1208",
+   "source": "schneier",
+   "source_name": "Schneier on Security",
+   "official": false,
+   "source_type": "news",
+   "title": "Dutch Court Bans Meta Smart Glasses",
+   "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+   "published": "2026-12-31T17:03:09+00:00",
+   "summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Meta, Alphabet, OpenAI and Anthropic founders and management staff should be jailed, and most employees put on a list of persons of interest for the goverments and LEOs around the world.",
+    "I would like to believe that, in the nineties, a corporation that writes attack software and uses it to break dozens of airlines, banks and supermarket chains should be managed as a terrorist organization.",
+    "It must be a joke, but it is a classical joke in the European Union.",
+    "Meta should consider paying those €10,000,000 on january 1st, and continue selling those aberrant glasses in the Netherlands."
+   ],
+   "instructions_checked": true
   },
   {
    "id": "5bc7e765c6c5",
@@ -3916,6 +4040,22 @@
    "instructions": [
     "SecurityWeek has emailed Zoho for additional information and will update this article if the company responds."
    ],
+   "instructions_checked": true
+  },
+  {
+   "id": "99650fa7cd33",
+   "source": "troyhunt",
+   "source_name": "Troy Hunt",
+   "official": false,
+   "source_type": "news",
+   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+   "link": "https://www.troyhunt.com/weekly-update-536/",
+   "published": "2026-12-31T15:44:51+00:00",
+   "summary": "We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and I'll try and get one more video out from this end of the world with Scott so he can share the worst of it (his news dropped just before pushing this…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/vActEeNgyXo.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T20:58:30.812437+00:00",
+   "instructions": [],
    "instructions_checked": true
   }
  ]
