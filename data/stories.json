@@ -22,48 +22,6 @@
    "instructions_checked": true
   },
   {
-   "id": "fa038eed36e8",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Sicherheitsvorfälle bei NoSpamProxy und SEPPMail (zum 23.12.2026)",
-   "link": "https://borncity.com/blog/2026/12/24/sicherheitsvorfaelle-bei-nospamproxy-und-seppmail-zum-23-12-2026/",
-   "published": "2026-12-24T11:34:51+00:00",
-   "summary": "Special News for special incidents, ich stelle mal die beiden Sicherheitsvorfälle, die mir gerade aus der Leserschaft zugespielt wurden, in einen separaten Beitrag hier in den Blog. Der Anbieter SEPPMail berichtet seit dem 23.12.2026 von einem \"ongoing incident\". Und NoSpamProxy … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Sicherheit_klein.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Aus dem DNV-Netzwerk Windows-Upgrade: Fehlendes Secure-Boot-Zertifikat könnte Millionen PCs sperren News 24."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "111e9d0e7908",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Windows 11/Server 2022/2025: CVE-2026-126983 in SMB 3.1.1",
-   "link": "https://borncity.com/blog/2026/12/24/windows-11-server-2022-2025-cve-2026-126983-in-smb-3-1-1/",
-   "published": "2026-12-24T10:50:40+00:00",
-   "summary": "Spezielles Problem in der Implementierung der SMB 3-Signierung (AES-128-GMAC). Dort wurde (im Samba-Umfeld bereits zum 10. Dezember 2026) die Schwachstelle CVE-2026-126983 bekannt, die eine Fälschung von Signaturen ermöglicht. Nun warnt Microsoft zum 23.12.2026, da Windows 11 (23H2 – 26H2) sowie … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2021/04/Windows-klein.jpg",
-   "cves": [
-    "CVE-2026-126983"
-   ],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Das Kürzel SMB (Server Message Block) steht für ein Client-Server-Netzwerkprotokoll, mit dem Geräte Dateien, Ordner, Drucker und andere Ressourcen in einem Netzwerk gemeinsam nutzen können.",
-    "Die Schwachstelle wurde mit einem CVSS Score von 7.4 versehen, und es gibt derzeit keinen Patch für Windows (Samba ist m.W. gepatcht).",
-    "Aus dem DNV-Netzwerk Windows-Upgrade: Fehlendes Secure-Boot-Zertifikat könnte Millionen PCs sperren News 24."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "27f3cf0a6c70",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -115,6 +73,28 @@
    "first_seen": "2026-12-29T02:19:42.906991+00:00",
    "image_checked": true,
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "bad091cff09a",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Linux Kernel-Schwachstelle BunkerBuster (CVE-2026-157642)",
+   "link": "https://borncity.com/blog/2026/12/29/linux-kernel-schwachstelle-bunkerbuster-cve-2026-157642/",
+   "published": "2026-12-29T10:40:41+00:00",
+   "summary": "Sicherheitsforscher haben zum 28.12.2026 eine neue Schwachstelle (CVE-2026-157642) im Linux-Kernel öffentlich gemacht. Diese ermöglicht Angreifern unter bestimmten Voraussetzungen Dienste zu erreichen, die eigentlich durch eine lokale Firewall abgeschirmt sein sollten. Betroffen ist die Verarbeitung fragmentierter…",
+   "image": "https://borncity.com/blog/wp-content/uploads/2015/11/Linux.jpg",
+   "cves": [
+    "CVE-2026-157642"
+   ],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Ein bereitgestelltes Update sollte zeitnah installiert und anschließend sichergestellt werden, dass der korrigierte Kernel auch tatsächlich läuft – üblicherweise nach einem Neustart.",
+    "Aus dem DNV-Netzwerk Android 17: Update erreicht alle 21 Pixel-Modelle vom Pixel 6 bis Fold News 31."
+   ],
    "instructions_checked": true
   },
   {
@@ -1162,6 +1142,25 @@
    "instructions_checked": true
   },
   {
+   "id": "e18599940cbb",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "published": "2026-12-31T08:51:31+00:00",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "instructions": [
+    "\"I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen.",
+    "Google's disclosure also came two days after French AI company Mistral said it suffered a security incident that impacted a limited number of Vibe sandboxes in early November 2026, urging customers to revoke and replace any credentials or secrets that may have been stored in the affected sandboxes."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "c8ea47fc7227",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1217,29 +1216,6 @@
    "instructions_checked": true
   },
   {
-   "id": "d888781c5acc",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "published": "2026-12-24T09:24:16+00:00",
-   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
-   "cves": [
-    "CVE-2026-107101"
-   ],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "instructions": [
-    "\"The vulnerabilities can be exploited without authentication,\" the Netherlands National Cyber Security Centre (NCSC-NL) said in an advisory.",
-    "Trellix, in its own advisory, said it has released updates to \"remediate a zero-day vulnerability\" for which it received reports of active exploitation from a \"small number of HX customers.\"",
-    "Besides urging customers to immediately apply the patches, the cybersecurity company is urging them to perform the following steps -",
-    "Disconnect HX-DMZ appliances from the network and apply the latest patch, HX-DMZ HF1."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "0def7276f830",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1259,6 +1235,29 @@
     "In an advisory released last week, CAREL said it detected active exploitation of CVE-2026-149358 in November 2026 as a zero-day but did not share any further specifics.",
     "\"Any user with 'UPDATE' permissions for 'genericobject' types can inject arbitrary code by manipulating the type name within a PHP locale file generated by the plugin,\" Zambelli Aloi said in a LinkedIn post.",
     "In response to the breach, W3C has also blocked the attacker's network addresses, reset all W3C account passwords, revoked compromised SSH keys, replaced credentials and TLS certificates, and rebuilt affected servers."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "1ac00fd23408",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "published": "2026-12-31T08:48:35+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "instructions": [
+    "\"We're aware of a small number of attacks on servers accessible from the internet,\" PaperCut said, urging customers to apply the updates as soon as possible, or limit internet exposure where possible and reconnect only after the upgrade if public access is required.",
+    "It's also recommended to limit access to the internal network to trusted users and devices.",
+    "Federal Civilian Executive Branch (FCEB) agencies have been urged to apply fixes for CVE-2026-107101, CVE-2026-107105, CVE-2026-13403, CVE-2026-149566, CVE-2026-94182, and CVE-2026-160619 by January 2, 2027, and the remaining two PaperCut flaws by January 13, 2027.",
+    "Unexpected plug-ins in [install dir]/server/lib-ext/ (this directory usually contains no *.jar files for most installs), or a missing, shortened, or altered server.log file."
    ],
    "instructions_checked": true
   },
@@ -1368,6 +1367,24 @@
    "instructions_checked": true
   },
   {
+   "id": "c925fe82a2ab",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "published": "2026-12-31T11:54:01+00:00",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "instructions": [
+    "He noted that the company may share a partial update if \"it takes longer.\""
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "ef7a1a5b4d10",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1399,6 +1416,25 @@
    "cves": [],
    "first_seen": "2026-12-29T17:53:25.817497+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "b0f0f1532c1e",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "published": "2026-12-31T08:34:19+00:00",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "instructions": [
+    "Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack.\"",
+    "\"Looking ahead, we are working to bring MTCs to Android to enable efficient, quantum-resistant server authentication.\""
+   ],
    "instructions_checked": true
   },
   {
@@ -1496,24 +1532,6 @@
     "According to Pluto Security, which discovered and reported the flaw in June 2026, ByteDance merged a patch for the issue on GitHub, but never ported that fix to npm.",
     "In December 2025, the maintainers of the official MCP TypeScript software development kit (SDK) disclosed that it does not enable DNS rebinding protection by default for HTTP-based servers ( CVE-2025-66414 , CVSS score: 7.6).",
     "The Hacker News has contacted VulnCheck for comment, and we will update the story if we hear back."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "36b882b9de62",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "published": "2026-12-24T14:09:37+00:00",
-   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [
-    "Users who run a payment page are advised to search for the injector, check the libraries they host, monitor for WebRTC connections, review the scripts loaded across the website, pin and verify dependencies, avoid broad permissions in the content security policy (CSP), and restrict dynamic code execution"
    ],
    "instructions_checked": true
   },
@@ -1693,27 +1711,6 @@
     "Update to 2026-12b by running ./update.sh from the mailcow-dockerized directory.",
     "If DOVECOT_MASTER_PASS is set by hand in mailcow.conf , change it after updating and apply the change with docker compose up -d , as the master-password guide shows.",
     "Among them is CVE-2026-160955, a path traversal that needs a signed-in user, detailed in a separate advisory published yesterday."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "380b317eaf55",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "published": "2026-12-24T06:32:03+00:00",
-   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "instructions": [
-    "The advisory's first step is an inventory: identify which systems negotiate AES-GMAC signing and, separately, which use SMB over RDMA, because the answers determine which of the three options is safe to apply.",
-    "Once the update ships, the advisory says to install it and then review whether the temporary changes should stay.",
-    "\"Microsoft is developing a security update,\" the company said in its advisory, which lists three temporary options for administrators.",
-    "Systems that run SMB over RDMA should use only one of them: requiring SMB encryption."
    ],
    "instructions_checked": true
   },
@@ -1958,22 +1955,6 @@
    "instructions_checked": true
   },
   {
-   "id": "5d6d007f96a1",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "published": "2026-12-24T09:24:19+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "488180969009",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1989,27 +1970,6 @@
    "instructions": [
     "Users who are running older versions of iOS are advised to update to iOS 27.3.1, or to iOS 18.7.13 for devices that do not support iOS 27.",
     "\"Security teams cannot block the Amazon, Alibaba or Tencent domains behind those buckets without breaking legitimate apps, and a phone fetching a logo from a cloud provider looks normal in DNS logs."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "85146fb91c01",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "published": "2026-12-24T14:06:20+00:00",
-   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [
-    "The chipmaker said it coordinated with internal product units and industry partners to deploy updates and mitigations across affected enterprise Ethernet controllers and adapters prior to public disclosure ( CVE-2024-23497 , CVSS score: 9.3).",
-    "Restrict access outside business hours where it isn't operationally required,\" it added .",
-    "PromptLayer is urging users to revoke every API key stored in its service.",
-    "\"The pages swap the legit install command for one that downloads and runs a script from the attacker's host,\" Push Security said ."
    ],
    "instructions_checked": true
   },
@@ -2221,6 +2181,25 @@
    "instructions_checked": true
   },
   {
+   "id": "419584889c10",
+   "source": "therecord",
+   "source_name": "The Record",
+   "official": false,
+   "source_type": "news",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "published": "2026-12-31T11:00:00+00:00",
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "image_checked": true,
+   "instructions": [
+    "“It’s clear that we must be prepared for attacks at a completely different speed and in a much higher volume,” she said."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "777d214dbed7",
    "source": "therecord",
    "source_name": "The Record",
@@ -2425,20 +2404,22 @@
    "instructions_checked": true
   },
   {
-   "id": "f9723d4f526d",
+   "id": "d16b2ade6a70",
    "source": "therecord",
    "source_name": "The Record",
    "official": false,
    "source_type": "news",
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "published": "2026-12-24T09:30:00+00:00",
-   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-   "image": "https://cms.therecord.media/uploads/Support_Forces_of_Ukraine_soldier_installing_a_Starlink_terminal_1c3952720c.png",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "link": "https://therecord.media/spain-football-rfef-cyberattack",
+   "published": "2026-12-31T13:15:00+00:00",
+   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "image": "https://cms.therecord.media/uploads/Spain_WC_557cb184e2.jpg",
    "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
    "image_checked": true,
-   "instructions": [],
+   "instructions": [
+    "Under the federation’s regulations, players applying for their first license must submit a copy of their national identity card or passport, while minors must provide authorization from a parent or legal guardian."
+   ],
    "instructions_checked": true
   },
   {
@@ -2490,28 +2471,6 @@
    "first_seen": "2026-12-29T17:53:25.817497+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "938287971985",
-   "source": "grahamcluley",
-   "source_name": "Graham Cluley",
-   "official": false,
-   "source_type": "news",
-   "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
-   "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
-   "published": "2026-12-24T08:58:37+00:00",
-   "summary": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog.",
-   "image": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/fake-meta-app.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Anyone who has made the mistake of installing one of the fake apps should delete it from their devices immediately.",
-    "Any accounts logged in to via the app should also be considered compromised.",
-    "Users who signed in to Facebook through one of the apps should also take the following steps:",
-    "Business users should also look for unknown people, partners, or administrators in Business Settings ."
-   ],
    "instructions_checked": true
   },
   {
@@ -2781,28 +2740,6 @@
    "instructions_checked": true
   },
   {
-   "id": "880d98c082a8",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "published": "2026-12-24T09:49:51+00:00",
-   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "image_checked": true,
-   "instructions": [
-    "​MongoDB admins who can't immediately apply patches are advised to disable open self-registration by setting mms.user.invitationOnly=true in the Ops Manager configuration file so unauthenticated users cannot create accounts on their own.",
-    "They should also restrict access to the management console to a VPN or internal network and check Ops Manager logs for newly registered accounts with Unicode spellings similar to existing administrators or unexpected password reset events.",
-    "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
-    "Tracked as CVE-2026-155101 , this authentication bypass flaw lets unauthenticated attackers reset the password of any local user when self-registration is enabled (this feature is toggled on by default)."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "4002a00eb67f",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2947,47 +2884,6 @@
    "instructions_checked": true
   },
   {
-   "id": "0bdc250ceaea",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "published": "2026-12-24T14:00:43+00:00",
-   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Customers are advised to be cautious of suspicious communications, avoid clicking URLs or opening attachments, and contact its customer support line if they identify unauthorized account activity or KFC Card charges."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "d46863fba7ac",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "published": "2026-12-24T10:50:25+00:00",
-   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "However, admins should also be aware that each mitigation trades some performance or functionality for protection, so they should choose the option that fits their environment.",
-    "Install the Microsoft security update when it is released, then review whether each mitigation should remain in place.",
-    "If none of these mitigations can be deployed immediately, Microsoft recommends restricting TCP port 445 traffic to trusted network segments only.",
-    "\"An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session,\" Microsoft explained in a Wednesday advisory."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "9f189192657b",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3070,28 +2966,6 @@
     "In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and employees, and its systems.",
     "In a Christmas Day update, Orlando Health said its IT teams continue to make progress in containing the ARTEX threat and are requiring password resets for employees.",
     "In a Saturday update, Orlando Health said it believes the cyberattack has been contained and is working with its cybersecurity experits to verify that its systems are secure."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "a6c398fd2238",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "published": "2026-12-24T13:02:50+00:00",
-   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "The software vendor noted that the fixes cannot be backported to version 24 or earlier, so users who are still on earlier releases are advised to upgrade to a more recent branch as soon as possible.",
-    "In a security advisory on December 24, PaperCut is alerting customers that it will release versions 26.0.8 and 25.0.15 of PaperCut NG and MF on December 28 at 23:00 UTC to address vulnerabilities already being exploited.",
-    "Until fixes are available, PaperCut urges administrators to block all internet access to the servers, check for signs of compromise, and prepare to apply the updates immediately.",
-    "The vendor understands this may disrupt business during the holiday season, but still recommends taking PaperCut NG/MF servers offline."
    ],
    "instructions_checked": true
   },
@@ -3196,6 +3070,28 @@
    "image_checked": true,
    "instructions": [
     "No further breaches have been detected after a security update was installed in October."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "eec837a818cc",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "published": "2026-12-31T08:15:23+00:00",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Document_triggers_terminal.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Users and system administrators are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix.",
+    "According to the Vim maintainers' advisory , attacker-supplied commands execute with the privileges of the user who opens the crafted file.",
+    "Organizations should also be cautious when handling untrusted text files, third-party source code repositories, and associated tags files.",
+    "Depending on the target user's privileges, successful exploitation could allow an attacker to access sensitive information, modify files, install malicious software, or compromise development environments."
    ],
    "instructions_checked": true
   },
@@ -3356,22 +3252,6 @@
    "instructions_checked": true
   },
   {
-   "id": "bd6b6eeac872",
-   "source": "darkreading",
-   "source_name": "Dark Reading",
-   "official": false,
-   "source_type": "news",
-   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-   "published": "2026-12-24T14:00:33+00:00",
-   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "b83171799849",
    "source": "darkreading",
    "source_name": "Dark Reading",
@@ -3432,6 +3312,22 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
    "cves": [],
    "first_seen": "2026-12-24T17:14:27.466390+00:00",
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "48e72d623643",
+   "source": "darkreading",
+   "source_name": "Dark Reading",
+   "official": false,
+   "source_type": "news",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "published": "2026-12-31T14:00:00+00:00",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4ae72fd6f56a5013/6b23e73c52e72e42888fe7e0/Good_news-jadamprostore-GettyImages-1362465371.jpg?width=720&quality=80&disable=upscale",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
    "instructions": [],
    "instructions_checked": true
   },
@@ -3511,23 +3407,6 @@
     "Upgrade Node.js 26 to version 26.15.1 or later and existing Node.js 27 alpha builds to version 27.0.0-alpha.0.4.0 or later, prioritizing internet-facing applications that accept untrusted JSON.",
     "Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026 , this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "b72ee3651171",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "Anthropic’s 222 Cryptography Research Results",
-   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-   "published": "2026-12-24T12:07:46+00:00",
-   "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check…",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -3620,27 +3499,6 @@
    "first_seen": "2026-12-28T07:58:02.167995+00:00",
    "image_checked": true,
    "instructions": [],
-   "instructions_checked": true
-  },
-  {
-   "id": "b43b7dbabbc0",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-   "published": "2026-12-24T12:34:14+00:00",
-   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Customers should upgrade using the available fix immediately,” Quantum said.",
-    "CVE-2026-156441 exists because CatDV did not properly restrict the creation of user accounts, allowing remote attackers to create administrative accounts and use them to access the application.",
-    "On December 23, CISA added both security defects to its Known Exploited Vulnerabilities ( KEV ) catalog, pressing federal civilian agencies to patch them by December 26."
-   ],
    "instructions_checked": true
   },
   {
@@ -3803,6 +3661,25 @@
    "instructions_checked": true
   },
   {
+   "id": "9de55f857dce",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "published": "2026-12-31T10:47:21+00:00",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "image_checked": true,
+   "instructions": [
+    "While hackers could have accessed hosted controller keys that would enable network configuration manipulation, ZeroTier has found no evidence that they did so."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "d40cf565d754",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -3858,27 +3735,6 @@
    "image_checked": true
   },
   {
-   "id": "ff47f520d740",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "published": "2026-12-24T06:29:15+00:00",
-   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "image_checked": true,
-   "instructions": [
-    "As of December 15, nearly 600 projects had enrolled in the program and Anthropic said it submitted more than 85,000 reports describing potential vulnerabilities, ordinary software bugs, and security hardening recommendations.",
-    "In one case, Stenberg said, implementing one of the AI-generated recommendations would have created the very vulnerability it was intended to prevent.",
-    "Anthropic is expanding OSS Scanner to let developers exclude lower-severity findings, receive reports through GitHub’s private security advisory system, and obtain warnings about security flaws in their software dependencies."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "dcb2e3b1a51e",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -3894,25 +3750,6 @@
    "image_checked": true,
    "instructions": [
     "The credentials were obtained from sources outside Oscar, and the company reset the passwords for all affected accounts, the data breach notice shows."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "96e5a290c4bb",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "published": "2026-12-24T08:59:53+00:00",
-   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-24T10:06:50.764824+00:00",
-   "image_checked": true,
-   "instructions": [
-    "It can also apply virtual patches to prevent exploitation while permanent fixes are developed."
    ],
    "instructions_checked": true
   },
@@ -3982,43 +3819,25 @@
    "instructions_checked": true
   },
   {
-   "id": "4586c4d4f4e2",
+   "id": "d3b684888db8",
    "source": "securityweek",
    "source_name": "SecurityWeek",
    "official": false,
    "source_type": "news",
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "published": "2026-12-24T12:19:04+00:00",
-   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
-   "image_checked": true,
-   "instructions": [
-    "ScyllaDB customers are advised to rotate credentials for all databases, review how the credentials were used starting December 16, remove unknown IP addresses from allowlists, and remove all permissions, roles, or users they did not create.",
-    "Eleven customers were affected, and data exfiltration was observed on a small set of clusters, ScyllaDB noted in an incident update ."
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "published": "2026-12-31T10:30:44+00:00",
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg",
+   "cves": [
+    "CVE-2026-149566"
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "d701f336a61a",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "published": "2026-12-24T12:25:47+00:00",
-   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg",
-   "cves": [],
-   "first_seen": "2026-12-24T17:14:27.466390+00:00",
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
    "image_checked": true,
    "instructions": [
-    "Because older, end-of-life (EOL) Movable Type releases are also affected by these flaws, all organizations are advised to update to newer, supported versions.",
-    "On December 24, Six Apart updated its advisory to warn that threat actors are exploiting another vulnerability fixed with the same security updates.",
-    "CISA is pressing federal civilian agencies to patch the exploited Movable Type vulnerabilities by December 26."
+    "No workarounds exist, and Broadcom recommends updating the vulnerable deployments as soon as possible.",
+    "The company’s December 17 advisory makes no mention of CVE-2026-149566 being exploited in the wild, but CISA added it to its Known Exploited Vulnerabilities (KEV) catalog on December 30, urging federal agencies to patch it by January 2, 2027.",
+    "A separate asynchronous patch was released for Cloud Foundation 5.x, and Broadcom has published a knowledge base article (requires login) with instructions for Telco Cloud customers."
    ],
    "instructions_checked": true
   },
@@ -4040,6 +3859,28 @@
    "image_checked": true
   },
   {
+   "id": "d5d62ae2917e",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "published": "2026-12-31T08:33:19+00:00",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2026/12/encryption-cryptography.jpeg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "image_checked": true,
+   "instructions": [
+    "The government considers the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups, and elliptic curve pairing-based cryptography to be the most vulnerable and recommends immediate mitigation.",
+    "The US government on Wednesday identified several types of public-key cryptography that organizations should prioritize replacing following recent discoveries by AI companies.",
+    "The companies have restricted access to their findings and are withholding details on their research methods. “Our assessment has not changed, and this call for accelerated Post-Quantum Cryptographic (PQC) migration should be treated with an increased sense of urgency and prioritization,” the government agencies said.",
+    "Migration priorities should take into account the value of affected assets, their exposure to attacks, the security of the algorithms they use, and the need to protect sensitive data over extended periods."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "459b36c1aa6e",
    "source": "securityweek",
    "source_name": "SecurityWeek",
@@ -4055,6 +3896,25 @@
    "image_checked": true,
    "instructions": [
     "In its latest update on December 29, ETS reported progress in both recovery and the investigation."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e539d5c89f97",
+   "source": "securityweek",
+   "source_name": "SecurityWeek",
+   "official": false,
+   "source_type": "news",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "published": "2026-12-31T10:11:07+00:00",
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek.",
+   "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+   "cves": [],
+   "first_seen": "2026-12-31T14:22:21.997355+00:00",
+   "image_checked": true,
+   "instructions": [
+    "SecurityWeek has emailed Zoho for additional information and will update this article if the company responds."
    ],
    "instructions_checked": true
   }
