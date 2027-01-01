@@ -203,6 +203,25 @@
    "instructions_checked": true
   },
   {
+   "id": "08151285bf49",
+   "source": "borncity",
+   "source_name": "Born's IT and Windows Blog",
+   "official": false,
+   "source_type": "news",
+   "title": "Foxit-Lücke: Secrets erlauben Zugriff auf Microsoft-Konten",
+   "link": "https://borncity.com/blog/2027/01/01/foxit-luecke-secrets-erlauben-zugriff-auf-microsoft-konten/",
+   "published": "2027-01-01T14:43:40+00:00",
+   "summary": "SecurityJemand aus der Leserschaft, der die PDF-Software Foxit im Umfeld von Microsoft Entra ID einsetzt? Es gibt eine Schwachstelle in der Anwendung, die einem Angreifer die Möglichkeit gewährt, geheime Zugangsschlüssel (Client Secrets) für den Entra ID-Zugang abzuziehen und damit unbefugt … Weiterlesen → Quelle",
+   "image": "https://vg07.met.vgwort.de/na/eca71d36ae8c43a6ae29c43f1306809a",
+   "cves": [],
+   "first_seen": "2027-01-01T22:55:39.880616+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Die gestohlenen Secrets bleiben auch nach dem Patch gültig, bis jedes betroffene Unternehmen sie selbst löscht und dann erneuert."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "46ddb5d571c3",
    "source": "krebs",
    "source_name": "KrebsOnSecurity",
@@ -1176,22 +1195,6 @@
    "instructions_checked": true
   },
   {
-   "id": "e24ba72ff7ed",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-   "published": "2026-12-25T18:28:52+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T21:55:02.040894+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "0def7276f830",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1516,24 +1519,6 @@
     "Its default mode resets an administrator password and temporarily leaves a privileged API application in place, security company Previdian said in a mitigation FAQ .",
     "Operators should preserve IIS, application, database and endpoint logs before cleaning up, isolate servers where compromise is found, rebuild any machine where code execution on Windows is confirmed, and rotate exposed credentials, including those stored in tickets or used by integrations.",
     "It plans to disable anonymous access and unauthenticated functions when instances come back online, which could affect features some customers use."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "c160a64b505c",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "published": "2026-12-25T22:10:54+00:00",
-   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
-   "cves": [],
-   "first_seen": "2026-12-26T02:13:50.828628+00:00",
-   "instructions": [
-    "\"INTERPOL's secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders."
    ],
    "instructions_checked": true
   },
@@ -3581,23 +3566,6 @@
    "instructions_checked": true
   },
   {
-   "id": "5bc7e765c6c5",
-   "source": "schneier",
-   "source_name": "Schneier on Security",
-   "official": false,
-   "source_type": "news",
-   "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-   "published": "2026-12-25T22:01:41+00:00",
-   "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
-   "image": null,
-   "cves": [],
-   "first_seen": "2026-12-26T02:13:50.828628+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "93014809156d",
    "source": "schneier",
    "source_name": "Schneier on Security",
@@ -3617,6 +3585,23 @@
    ],
    "instructions_checked": true,
    "image_checked": true
+  },
+  {
+   "id": "5183465130d0",
+   "source": "schneier",
+   "source_name": "Schneier on Security",
+   "official": false,
+   "source_type": "news",
+   "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+   "link": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+   "published": "2027-01-01T22:01:41+00:00",
+   "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "image": null,
+   "cves": [],
+   "first_seen": "2027-01-01T22:55:39.880616+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
   },
   {
    "id": "c15e472621d7",
