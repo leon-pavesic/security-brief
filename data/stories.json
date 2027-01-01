@@ -22,26 +22,6 @@
    "instructions_checked": true
   },
   {
-   "id": "27f3cf0a6c70",
-   "source": "borncity",
-   "source_name": "Born's IT and Windows Blog",
-   "official": false,
-   "source_type": "news",
-   "title": "Backdoor in Debian anacron seit 2025",
-   "link": "https://borncity.com/blog/2026/12/25/backdoor-in-debian-anacron-seit-2025/",
-   "published": "2026-12-25T09:03:52+00:00",
-   "summary": "Die Nacht zum 24.12.2026 ging die Information über eine Backdoor, die in Debian entdeckt wurde, auf X um. Konkret befindet sich der Code für die Backdoor in anacron – ein Programm zur zeitgesteuerten Ausführung von Aufgaben. Derzeit ist unklar, was … Weiterlesen → Quelle",
-   "image": "https://borncity.com/blog/wp-content/uploads/2015/11/Linux.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T16:52:15.747571+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Windows 11 26H2: Update erreicht nicht verwaltete PCs mit 24H2 und 25H2 News 25.",
-    "Margarete zu Update zu Vorfällen bei Hanseatic Bank, easybank und mehr"
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d461037c15c2",
    "source": "borncity",
    "source_name": "Born's IT and Windows Blog",
@@ -1455,24 +1435,6 @@
    "instructions_checked": true
   },
   {
-   "id": "ed64ef5091a0",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "published": "2026-12-25T05:46:28+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T09:32:18.495808+00:00",
-   "instructions": [
-    "A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author.\""
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "88041659ff8a",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1690,27 +1652,6 @@
    "instructions_checked": true
   },
   {
-   "id": "352d4106f9cb",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "published": "2026-12-25T06:09:38+00:00",
-   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T09:32:18.495808+00:00",
-   "instructions": [
-    "And the project itself opened a community discussion on December 10 on whether its repositories should require signed commits.",
-    "SafeDep raised the alarm in a public issue at 14:40 UTC yesterday, 46 minutes before the listing changed, and filed a private advisory with the project.",
-    "apt: StepSecurity advised pausing installs and upgrades from packages.adoptium.net , including the adoptium-ca-certificates package, until the project confirms credential rotation and a repository review.",
-    "Search DNS, proxy and CI logs for both, and block *.dnslog.cn on build runners and developer machines."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "02f577df0603",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1910,50 +1851,6 @@
    "instructions_checked": true
   },
   {
-   "id": "97f72a19083b",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "published": "2026-12-25T09:15:38+00:00",
-   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T16:52:15.747571+00:00",
-   "instructions": [
-    "In his tests, each of the three flaws allowed a client who should have failed that check to get through.",
-    "A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected.",
-    "The first of the pair is rated Low on the vendor's advisory index , and its CVE record points at a different pull request.",
-    "The company's machine-readable advisories are organized one document per CVE, so a feed or scanner built on them has no entry that points at these behaviors."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "7c882282404a",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "published": "2026-12-25T06:53:34+00:00",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
-   "cves": [
-    "CVE-2026-114015"
-   ],
-   "first_seen": "2026-12-25T09:32:18.495808+00:00",
-   "instructions": [
-    "The advisory that accompanied the fix described only a risk of traffic interception.",
-    "A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own AirDrop documentation .",
-    "The fix listed in Monday's security advisory makes that parse failure fatal.",
-    "Its maintainers said in a BoringSSL advisory that the defect sits only in this build and that other software using the library needs no action."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "488180969009",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2087,6 +1984,92 @@
    "cves": [],
    "first_seen": "2026-12-31T06:05:59.046192+00:00",
    "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "8b38d9f6c310",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "published": "2027-01-01T05:47:13+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV)…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "first_seen": "2027-01-01T09:38:32.681624+00:00",
+   "instructions": [
+    "In an update to its advisory, Halo said the customer associated with the hosted instance reported the incident to the company, and that it's treating it as a separate case.",
+    "The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring federal agencies to apply the fixes by January 3, 2027.",
+    "\"We recommend that all customers enforce single sign-on or multi-factor authentication for agents, and review their API applications, removing any that are unused, ensuring they are using the necessary privileges only,\" Halo said.",
+    "\"This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.\""
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "e11e4fb4ad53",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "published": "2027-01-01T07:02:29+00:00",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+   "cves": [],
+   "first_seen": "2027-01-01T09:38:32.681624+00:00",
+   "instructions": [
+    "\"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+    "Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -",
+    "Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synchronization, along with any older Foxit secrets that are no longer in use.",
+    "Foxit said that deleting the secret stops directory sync, but pointed SSO sign-in keeps working unless users also disable the enterprise app."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "888326b900ea",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "published": "2027-01-01T02:03:26+00:00",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg",
+   "cves": [],
+   "first_seen": "2027-01-01T09:38:32.681624+00:00",
+   "instructions": [
+    "In addition, entities should establish a baseline Cryptographic Bill of Materials (CBOM) for their critical systems no later than December 31, 2027.",
+    "\"As a precaution, Kaseya has already disabled Autotask API users associated with the Simplesat integration and is currently evaluating options for Kaseya BMS.\" Customers using Simplesat with Autotask or Kaseya BMS are advised to rotate their API credentials.",
+    "\"Beginning in the second half of 2027, production drivers - the drivers that ship to customers on retail Windows devices - must pass Hardware Lab Kit (HLK) testing and be signed through the Windows Hardware Compatibility Program (WHCP),\" the tech giant said .",
+    "Even an upgrade meant to make digital wallets safer has ended up costing users millions."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "2d88ff376e3e",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "published": "2027-01-01T06:54:38+00:00",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+   "cves": [],
+   "first_seen": "2027-01-01T09:38:32.681624+00:00",
+   "instructions": [
+    "Users should consider them as potentially exposed if API keys, bearer tokens, authorization headers, or passwords in Webhooks steps, Code by Zapier steps (including the StoreClient utility), or URLs have been entered directly into Zap configurations rather than using Zapier's secure credential storage functionality.",
+    "\"This is not a recommended security practice, as credentials entered directly into Zap steps are stored as part of the Zap configuration data rather than in Zapier's encrypted credential store,\" Zapier said.",
+    "\"While we cannot confirm which individual values were retained or used, you should treat any credentials entered directly into Zap steps as exposed.\"",
+    "Customers are also advised to perform the following actions -"
+   ],
    "instructions_checked": true
   },
   {
