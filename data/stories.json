@@ -129,7 +129,7 @@
    "title": "ASUS warnt vor Touchpad Driver-Schwachstelle (CVE-2026-137719) – Geräte aussortieren!",
    "link": "https://borncity.com/blog/2026/12/30/asus-warnt-vor-touchpad-driver-schwachstelle-cve-2026-137719-geraete-aussortieren/",
    "published": "2026-12-30T00:58:38+00:00",
-   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es gibt aber wohl kein Treiber-Update, weshalb die älteren Notebooks laut ASUS aussortiert werden sollen. Ein Notebook ohne funktionsfähiges Touchpad ist ……",
+   "summary": "Der Hersteller ASUS hat zum 28. Dezember 2026 eine Sicherheitswarnung herausgebracht. Dort wird vor einer Touchpad Driver-Schwachstelle (CVE-2026-137719) gewarnt. Es gibt aber wohl kein Treiber-Update, weshalb die älteren Notebooks laut ASUS aussortiert werden sollen. Ergänzung: Nach Kritik scheint ASUS den ……",
    "image": "https://borncity.com/blog/wp-content/uploads/2012/07/Ultrabook.jpg",
    "cves": [
     "CVE-2026-137719"
@@ -1097,27 +1097,6 @@
    "instructions_checked": true
   },
   {
-   "id": "e0673355fb32",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "published": "2026-12-25T15:53:47+00:00",
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T21:55:02.040894+00:00",
-   "instructions": [
-    "Version 6.3.4 puts the check in the shared PDO code, which the advisory says covers every PDO driver.",
-    "July brought an unauthenticated code execution flaw through the Microsoft SQL Server driver, whose severity vector today's advisory reuses, and September brought two pre-authentication server-side request forgery flaws in the Elasticsearch and ClickHouse drivers, per the project's advisory record .",
-    "Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.",
-    "No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "928245ecb2eb",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1476,22 +1455,6 @@
    "instructions_checked": true
   },
   {
-   "id": "89c144aa7398",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "published": "2026-12-25T17:19:21+00:00",
-   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T21:55:02.040894+00:00",
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "10b019e7896d",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1633,22 +1596,6 @@
     "\"Livewire 4.3.2 through 4.4.13 allowed an unauthenticated attacker to get the server to sign crafted data that Livewire later trusted as type information during a component update, letting the attacker instantiate objects of arbitrary classes,\" Livewire said in an advisory.",
     "While Livewire makes no mention of the flaw being exploited in the wild, users who suspect they may have been targeted prior to the upgrade are recommended to rotate their APP_KEY and other credentials stored in the configuration."
    ],
-   "instructions_checked": true
-  },
-  {
-   "id": "ae09608f5ff7",
-   "source": "thehackernews",
-   "source_name": "The Hacker News",
-   "official": false,
-   "source_type": "news",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "published": "2026-12-25T10:01:01+00:00",
-   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten…",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T16:52:15.747571+00:00",
-   "instructions": [],
    "instructions_checked": true
   },
   {
@@ -1987,6 +1934,46 @@
    "instructions_checked": true
   },
   {
+   "id": "7eb745acd846",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "published": "2027-01-01T11:30:00+00:00",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+   "cves": [],
+   "first_seen": "2027-01-01T17:45:25.215879+00:00",
+   "instructions": [
+    "Before any autonomous testing touches production, security teams should define asset-level scope, which includes both in-scope assets (like IP addresses, domains, hostnames, applications, and API endpoints in scope) and anything that should be excluded.",
+    "The number of remediated vulnerabilities says little about whether a security team has actually closed proven attack paths, and it's why boardrooms should be measuring security team performance on the number of exploitable vulnerabilities have been closed.",
+    "Teams should also not have to worry about an AI going rogue with testing intensity (how aggressively each environment can be tested, so fragile or business-critical systems are handled conservatively).",
+    "With exploitation now outpacing patch cycles, the organizations that set this operating model in the first quarter of 2027 will spend the rest of the year fixing proven exposures instead of triaging findings."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "0897eed15c39",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "published": "2027-01-01T10:32:44+00:00",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg",
+   "cves": [],
+   "first_seen": "2027-01-01T17:45:25.215879+00:00",
+   "instructions": [
+    "Users of Claude's mobile apps are advised to update to version 1.260709 or later.",
+    "Those who use Claude or Claude Duet on the web or in Claude Desktop, it's advised to refresh any open tabs and restart the app."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "8b38d9f6c310",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -2027,6 +2014,24 @@
     "Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions -",
     "Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synchronization, along with any older Foxit secrets that are no longer in use.",
     "Foxit said that deleting the secret stops directory sync, but pointed SSO sign-in keeps working unless users also disable the enterprise app."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "90eb99858eda",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "published": "2027-01-01T11:20:28+00:00",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
+   "cves": [],
+   "first_seen": "2027-01-01T17:45:25.215879+00:00",
+   "instructions": [
+    "\"We still treat the leak seriously and recommend rotating credentials that were exfiltrated,\" Gal Nagli, head of Offensive AI at Google, said."
    ],
    "instructions_checked": true
   },
@@ -2820,25 +2825,6 @@
    "instructions_checked": true
   },
   {
-   "id": "4a3ad37d1c0f",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "published": "2026-12-25T15:21:32+00:00",
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T16:52:15.747571+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Users running affected versions of Anacron should upgrade to a package containing the fix and check their systems for signs of compromise."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "26f6f61eeabc",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2965,6 +2951,27 @@
     "While a standard connection attempt timed out, traffic sent via BunkerBuster bypassed the block, returned the OpenSSH banner, and allowed them to log in as a regular user.",
     "Ikotas Labs has also reported the flaw to Linux kernel developers and submitted a patch for the upstream fix, which preserves the correct transport header offset during reassembly.",
     "A fix based on the security researchers' patch is already available in Linux 6.6.166, 6.12.123, 6.18.69, 7.3.10, and 7.4, with Linux distros expected to backport the patch to older supported kernels.red"
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "639d5646de2a",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "published": "2027-01-01T13:31:39+00:00",
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/apple-raining.jpg",
+   "cves": [],
+   "first_seen": "2027-01-01T17:45:25.215879+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Older iPads that cannot upgrade to iPadOS 27 should install iPadOS 26.7.4 or later.",
+    "iVerify recommends that users update their devices to iOS or iPadOS 27.3.1 or later.",
+    "Microsoft Defender fails to block malicious sites on iPhones"
    ],
    "instructions_checked": true
   },
@@ -3820,27 +3827,6 @@
    "image_checked": true,
    "instructions": [
     "While hackers could have accessed hosted controller keys that would enable network configuration manipulation, ZeroTier has found no evidence that they did so."
-   ],
-   "instructions_checked": true
-  },
-  {
-   "id": "d40cf565d754",
-   "source": "securityweek",
-   "source_name": "SecurityWeek",
-   "official": false,
-   "source_type": "news",
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "published": "2026-12-25T12:33:46+00:00",
-   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek.",
-   "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-   "cves": [],
-   "first_seen": "2026-12-25T16:52:15.747571+00:00",
-   "image_checked": true,
-   "instructions": [
-    "Services have been restored and customers have been advised to rotate credentials.",
-    "Microsoft is not aware of exploitation and is developing a patch.",
-    "The botnet can find new targets, remove rival malware, and launch DDoS attacks."
    ],
    "instructions_checked": true
   },

@@ -31,26 +31,6 @@
    "url": "story/8b38d9f6c310.html"
   },
   {
-   "id": "ac44a25a3f50",
-   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "30 Dec 2026, 17:34 UTC",
-   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
-   "url": "story/ac44a25a3f50.html"
-  },
-  {
-   "id": "88041659ff8a",
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from…",
-   "priority": "Critical",
-   "category": "Patch Radar",
-   "date": "30 Dec 2026, 15:18 UTC",
-   "sources": "The Hacker News",
-   "url": "story/88041659ff8a.html"
-  },
-  {
    "id": "26f6f61eeabc",
    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
@@ -81,6 +61,26 @@
    "url": "story/888326b900ea.html"
   },
   {
+   "id": "ac44a25a3f50",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "30 Dec 2026, 17:34 UTC",
+   "sources": "SecurityWeek, CISA Cybersecurity Advisories",
+   "url": "story/ac44a25a3f50.html"
+  },
+  {
+   "id": "88041659ff8a",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from…",
+   "priority": "Critical",
+   "category": "Patch Radar",
+   "date": "30 Dec 2026, 15:18 UTC",
+   "sources": "The Hacker News",
+   "url": "story/88041659ff8a.html"
+  },
+  {
    "id": "1974534ce2f2",
    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
    "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks…",
@@ -91,10 +91,20 @@
    "url": "story/1974534ce2f2.html"
   },
   {
+   "id": "7eb745acd846",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Jan 2027, 11:30 UTC",
+   "sources": "The Hacker News",
+   "url": "story/7eb745acd846.html"
+  },
+  {
    "id": "96396d344e9c",
    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central…",
-   "priority": "High",
+   "priority": "Standard",
    "category": "Patch Radar",
    "date": "31 Dec 2026, 15:17 UTC",
    "sources": "The Hacker News",
@@ -104,11 +114,41 @@
    "id": "d5f6fd2bba18",
    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
    "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware…",
-   "priority": "High",
+   "priority": "Standard",
    "category": "Attacks & Breaches",
    "date": "31 Dec 2026, 14:37 UTC",
    "sources": "The Record",
    "url": "story/d5f6fd2bba18.html"
+  },
+  {
+   "id": "248e80a20b90",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "29 Dec 2026, 16:11 UTC",
+   "sources": "The Hacker News, BleepingComputer",
+   "url": "story/248e80a20b90.html"
+  },
+  {
+   "id": "61da39fb5c3f",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 13:30 UTC",
+   "sources": "The Record, BleepingComputer, The Hacker News",
+   "url": "story/61da39fb5c3f.html"
+  },
+  {
+   "id": "2d88ff376e3e",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Jan 2027, 06:54 UTC",
+   "sources": "The Hacker News",
+   "url": "story/2d88ff376e3e.html"
   },
   {
    "id": "f5263fca1208",
@@ -151,46 +191,6 @@
    "url": "story/419584889c10.html"
   },
   {
-   "id": "248e80a20b90",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "29 Dec 2026, 16:11 UTC",
-   "sources": "The Hacker News, BleepingComputer",
-   "url": "story/248e80a20b90.html"
-  },
-  {
-   "id": "61da39fb5c3f",
-   "title": "Citrix says breach exposed customers’ device management credentials",
-   "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "29 Dec 2026, 13:30 UTC",
-   "sources": "The Record, BleepingComputer, The Hacker News",
-   "url": "story/61da39fb5c3f.html"
-  },
-  {
-   "id": "2d88ff376e3e",
-   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "01 Jan 2027, 06:54 UTC",
-   "sources": "The Hacker News",
-   "url": "story/2d88ff376e3e.html"
-  },
-  {
-   "id": "278b500f7ddd",
-   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 15:49 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/278b500f7ddd.html"
-  },
-  {
    "id": "e18599940cbb",
    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
    "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth…",
@@ -219,26 +219,6 @@
    "date": "30 Dec 2026, 21:00 UTC",
    "sources": "Microsoft Security Blog",
    "url": "story/5a0d4f048784.html"
-  },
-  {
-   "id": "0fdd5b70f7a8",
-   "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
-   "summary": "Updated an acknowledgement. This is an informational change only.",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "30 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/0fdd5b70f7a8.html"
-  },
-  {
-   "id": "74686739578c",
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "30 Dec 2026, 13:00 UTC",
-   "sources": "The Record",
-   "url": "story/74686739578c.html"
   },
   {
    "id": "d93ab8ba10c8",
@@ -271,6 +251,16 @@
    "url": "story/b8ecf05da1d9.html"
   },
   {
+   "id": "90eb99858eda",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI)…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Jan 2027, 11:20 UTC",
+   "sources": "The Hacker News",
+   "url": "story/90eb99858eda.html"
+  },
+  {
    "id": "11193879d502",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies…",
@@ -291,24 +281,14 @@
    "url": "story/d8e15388f739.html"
   },
   {
-   "id": "d00067abeba3",
-   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
-   "summary": "",
+   "id": "278b500f7ddd",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "31 Dec 2026, 14:30 UTC",
-   "sources": "Dark Reading",
-   "url": "story/d00067abeba3.html"
-  },
-  {
-   "id": "48e72d623643",
-   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
-   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "31 Dec 2026, 14:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/48e72d623643.html"
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 15:49 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/278b500f7ddd.html"
   },
   {
    "id": "b0f0f1532c1e",
@@ -331,24 +311,24 @@
    "url": "story/11bc0e57f996.html"
   },
   {
-   "id": "d134f9abde12",
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass…",
+   "id": "0fdd5b70f7a8",
+   "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "summary": "Updated an acknowledgement. This is an informational change only.",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "30 Dec 2026, 15:07 UTC",
-   "sources": "The Hacker News",
-   "url": "story/d134f9abde12.html"
+   "date": "30 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/0fdd5b70f7a8.html"
   },
   {
-   "id": "27f49003ddfe",
-   "title": "Apache Software Foundation discloses breach, resets credentials",
-   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+   "id": "74686739578c",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16…",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 13:58 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/27f49003ddfe.html"
+   "category": "AI Risk Lab",
+   "date": "30 Dec 2026, 13:00 UTC",
+   "sources": "The Record",
+   "url": "story/74686739578c.html"
   },
   {
    "id": "00f96adf4335",
@@ -571,6 +551,26 @@
    "url": "story/59c0cccf8051.html"
   },
   {
+   "id": "639d5646de2a",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "01 Jan 2027, 13:31 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/639d5646de2a.html"
+  },
+  {
+   "id": "0897eed15c39",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Jan 2027, 10:32 UTC",
+   "sources": "The Hacker News",
+   "url": "story/0897eed15c39.html"
+  },
+  {
    "id": "0b57e6e8be77",
    "title": "Elster-Phishing mit Steuererklärung wieder im Anflug (Dez. 2026)",
    "summary": "Neues Jahr, neues Glück? Und natürlich ein neues Steuerjahr, in der da Finanzamt mit einem Steuerbescheid an die Türe klopft. In diesem Dunstkreis segeln natürlich auch…",
@@ -581,64 +581,24 @@
    "url": "story/0b57e6e8be77.html"
   },
   {
-   "id": "99650fa7cd33",
-   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
-   "summary": "We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and…",
+   "id": "d00067abeba3",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "summary": "",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "31 Dec 2026, 15:44 UTC",
-   "sources": "Troy Hunt",
-   "url": "story/99650fa7cd33.html"
+   "category": "AI Risk Lab",
+   "date": "31 Dec 2026, 14:30 UTC",
+   "sources": "Dark Reading",
+   "url": "story/d00067abeba3.html"
   },
   {
-   "id": "c2f91f5b1a53",
-   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
-   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning…",
+   "id": "48e72d623643",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 14:15 UTC",
-   "sources": "The Record",
-   "url": "story/c2f91f5b1a53.html"
-  },
-  {
-   "id": "d16b2ade6a70",
-   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
-   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 13:15 UTC",
-   "sources": "The Record",
-   "url": "story/d16b2ade6a70.html"
-  },
-  {
-   "id": "c925fe82a2ab",
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "31 Dec 2026, 11:54 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c925fe82a2ab.html"
-  },
-  {
-   "id": "9de55f857dce",
-   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 10:47 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/9de55f857dce.html"
-  },
-  {
-   "id": "e539d5c89f97",
-   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
-   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 10:11 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/e539d5c89f97.html"
+   "category": "AI Risk Lab",
+   "date": "31 Dec 2026, 14:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/48e72d623643.html"
   },
   {
    "id": "d5d62ae2917e",
@@ -681,24 +641,24 @@
    "url": "story/22494c23da08.html"
   },
   {
-   "id": "2ea104575712",
-   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
-   "summary": "Added FAQ information. This is an informational change only.",
+   "id": "d134f9abde12",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "30 Dec 2026, 16:00 UTC",
-   "sources": "Microsoft Security Response Center",
-   "url": "story/2ea104575712.html"
+   "date": "30 Dec 2026, 15:07 UTC",
+   "sources": "The Hacker News",
+   "url": "story/d134f9abde12.html"
   },
   {
-   "id": "4002a00eb67f",
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+   "id": "27f49003ddfe",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 15:26 UTC",
+   "date": "30 Dec 2026, 13:58 UTC",
    "sources": "BleepingComputer",
-   "url": "story/4002a00eb67f.html"
+   "url": "story/27f49003ddfe.html"
   },
   {
    "id": "b31abb41083e",
@@ -991,34 +951,64 @@
    "url": "story/b9394972bca7.html"
   },
   {
-   "id": "89c144aa7398",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\"…",
+   "id": "99650fa7cd33",
+   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+   "summary": "We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "25 Dec 2026, 17:19 UTC",
-   "sources": "The Hacker News",
-   "url": "story/89c144aa7398.html"
+   "category": "Industry & Research",
+   "date": "31 Dec 2026, 15:44 UTC",
+   "sources": "Troy Hunt",
+   "url": "story/99650fa7cd33.html"
   },
   {
-   "id": "e0673355fb32",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes…",
+   "id": "c2f91f5b1a53",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning…",
    "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "25 Dec 2026, 15:53 UTC",
-   "sources": "The Hacker News",
-   "url": "story/e0673355fb32.html"
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 14:15 UTC",
+   "sources": "The Record",
+   "url": "story/c2f91f5b1a53.html"
   },
   {
-   "id": "d40cf565d754",
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices…",
+   "id": "d16b2ade6a70",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 13:15 UTC",
+   "sources": "The Record",
+   "url": "story/d16b2ade6a70.html"
+  },
+  {
+   "id": "c925fe82a2ab",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions…",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "25 Dec 2026, 12:33 UTC",
+   "date": "31 Dec 2026, 11:54 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c925fe82a2ab.html"
+  },
+  {
+   "id": "9de55f857dce",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 10:47 UTC",
    "sources": "SecurityWeek",
-   "url": "story/d40cf565d754.html"
+   "url": "story/9de55f857dce.html"
+  },
+  {
+   "id": "e539d5c89f97",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 10:11 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/e539d5c89f97.html"
   },
   {
    "id": "eec837a818cc",
@@ -1071,64 +1061,24 @@
    "url": "story/a0d692c8718f.html"
   },
   {
-   "id": "78977cfc8bbd",
-   "title": "Princess Cruises phishing emails use real customer booking data",
-   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 16:31 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/78977cfc8bbd.html"
-  },
-  {
-   "id": "a4f8d2916649",
-   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
-   "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
-   "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "30 Dec 2026, 14:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/a4f8d2916649.html"
-  },
-  {
-   "id": "2508678e311d",
-   "title": "Slovakia confirms cyberattack on government systems",
-   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 13:15 UTC",
-   "sources": "The Record",
-   "url": "story/2508678e311d.html"
-  },
-  {
-   "id": "dfe322c00069",
-   "title": "Webinar: Why protecting passwords is no longer enough",
-   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 13:10 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/dfe322c00069.html"
-  },
-  {
-   "id": "c054d645650f",
-   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux…",
+   "id": "2ea104575712",
+   "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "summary": "Added FAQ information. This is an informational change only.",
    "priority": "Standard",
    "category": "Patch Radar",
-   "date": "30 Dec 2026, 12:51 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/c054d645650f.html"
+   "date": "30 Dec 2026, 16:00 UTC",
+   "sources": "Microsoft Security Response Center",
+   "url": "story/2ea104575712.html"
   },
   {
-   "id": "1f9dbd873b93",
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of…",
+   "id": "4002a00eb67f",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "30 Dec 2026, 11:42 UTC",
-   "sources": "The Hacker News",
-   "url": "story/1f9dbd873b93.html"
+   "date": "30 Dec 2026, 15:26 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/4002a00eb67f.html"
   },
   {
    "id": "459b36c1aa6e",
@@ -1349,6 +1299,66 @@
    "date": "26 Dec 2026, 16:49 UTC",
    "sources": "BleepingComputer",
    "url": "story/ada30f1d438a.html"
+  },
+  {
+   "id": "78977cfc8bbd",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Dec 2026, 16:31 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/78977cfc8bbd.html"
+  },
+  {
+   "id": "a4f8d2916649",
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "priority": "Standard",
+   "category": "Industry & Research",
+   "date": "30 Dec 2026, 14:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/a4f8d2916649.html"
+  },
+  {
+   "id": "2508678e311d",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Dec 2026, 13:15 UTC",
+   "sources": "The Record",
+   "url": "story/2508678e311d.html"
+  },
+  {
+   "id": "dfe322c00069",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Dec 2026, 13:10 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/dfe322c00069.html"
+  },
+  {
+   "id": "c054d645650f",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "30 Dec 2026, 12:51 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/c054d645650f.html"
+  },
+  {
+   "id": "1f9dbd873b93",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "30 Dec 2026, 11:42 UTC",
+   "sources": "The Hacker News",
+   "url": "story/1f9dbd873b93.html"
   },
   {
    "id": "cd451cd0776c",
@@ -1699,26 +1709,6 @@
    "date": "25 Dec 2026, 18:28 UTC",
    "sources": "The Hacker News",
    "url": "story/e24ba72ff7ed.html"
-  },
-  {
-   "id": "4a3ad37d1c0f",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "25 Dec 2026, 15:21 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/4a3ad37d1c0f.html"
-  },
-  {
-   "id": "ae09608f5ff7",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "25 Dec 2026, 10:01 UTC",
-   "sources": "The Hacker News",
-   "url": "story/ae09608f5ff7.html"
   }
  ]
 }
