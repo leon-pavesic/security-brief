@@ -73,7 +73,7 @@
   {
    "id": "e11e4fb4ad53",
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious…",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious…",
    "priority": "High",
    "category": "Microsoft",
    "date": "01 Jan 2027, 07:02 UTC",
@@ -89,6 +89,66 @@
    "date": "01 Jan 2027, 02:03 UTC",
    "sources": "The Hacker News",
    "url": "story/888326b900ea.html"
+  },
+  {
+   "id": "37b7c4e7b245",
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "02 Jan 2027, 15:34 UTC",
+   "sources": "The Hacker News",
+   "url": "story/37b7c4e7b245.html"
+  },
+  {
+   "id": "9fe2446d4f51",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "02 Jan 2027, 15:11 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/9fe2446d4f51.html"
+  },
+  {
+   "id": "248e80a20b90",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "29 Dec 2026, 16:11 UTC",
+   "sources": "The Hacker News, BleepingComputer",
+   "url": "story/248e80a20b90.html"
+  },
+  {
+   "id": "61da39fb5c3f",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "29 Dec 2026, 13:30 UTC",
+   "sources": "The Record, BleepingComputer, The Hacker News",
+   "url": "story/61da39fb5c3f.html"
+  },
+  {
+   "id": "872e5292b458",
+   "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially…",
+   "priority": "Standard",
+   "category": "Microsoft",
+   "date": "02 Jan 2027, 16:04 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/872e5292b458.html"
+  },
+  {
+   "id": "aff5ac26cafc",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "02 Jan 2027, 12:00 UTC",
+   "sources": "The Hacker News",
+   "url": "story/aff5ac26cafc.html"
   },
   {
    "id": "7eb745acd846",
@@ -121,24 +181,74 @@
    "url": "story/d5f6fd2bba18.html"
   },
   {
-   "id": "248e80a20b90",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4…",
+   "id": "d93ab8ba10c8",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "29 Dec 2026, 16:11 UTC",
-   "sources": "The Hacker News, BleepingComputer",
-   "url": "story/248e80a20b90.html"
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 20:36 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/d93ab8ba10c8.html"
   },
   {
-   "id": "61da39fb5c3f",
-   "title": "Citrix says breach exposed customers’ device management credentials",
-   "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to…",
+   "id": "1f8a48d3aba0",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "29 Dec 2026, 09:16 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/1f8a48d3aba0.html"
+  },
+  {
+   "id": "b8ecf05da1d9",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "28 Dec 2026, 04:34 UTC",
+   "sources": "The Hacker News",
+   "url": "story/b8ecf05da1d9.html"
+  },
+  {
+   "id": "eeada6438817",
+   "title": "I Was on Lex Fridman’s Podcast",
+   "summary": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here ). We talked about cryptography, AI, hacking…many of the topics…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "02 Jan 2027, 15:56 UTC",
+   "sources": "Schneier on Security",
+   "url": "story/eeada6438817.html"
+  },
+  {
+   "id": "13b462a73952",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some…",
    "priority": "Standard",
    "category": "Attacks & Breaches",
-   "date": "29 Dec 2026, 13:30 UTC",
-   "sources": "The Record, BleepingComputer, The Hacker News",
-   "url": "story/61da39fb5c3f.html"
+   "date": "02 Jan 2027, 12:30 UTC",
+   "sources": "The Hacker News",
+   "url": "story/13b462a73952.html"
+  },
+  {
+   "id": "8a7c0776a5c4",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "02 Jan 2027, 12:25 UTC",
+   "sources": "The Hacker News",
+   "url": "story/8a7c0776a5c4.html"
+  },
+  {
+   "id": "6f107b622ae4",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "02 Jan 2027, 01:52 UTC",
+   "sources": "The Hacker News, BleepingComputer",
+   "url": "story/6f107b622ae4.html"
   },
   {
    "id": "08151285bf49",
@@ -149,6 +259,16 @@
    "date": "01 Jan 2027, 14:43 UTC",
    "sources": "Born's IT and Windows Blog",
    "url": "story/08151285bf49.html"
+  },
+  {
+   "id": "2d88ff376e3e",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "01 Jan 2027, 06:54 UTC",
+   "sources": "The Hacker News",
+   "url": "story/2d88ff376e3e.html"
   },
   {
    "id": "f5263fca1208",
@@ -189,76 +309,6 @@
    "date": "31 Dec 2026, 11:00 UTC",
    "sources": "The Record",
    "url": "story/419584889c10.html"
-  },
-  {
-   "id": "d93ab8ba10c8",
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "29 Dec 2026, 20:36 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/d93ab8ba10c8.html"
-  },
-  {
-   "id": "1f8a48d3aba0",
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "29 Dec 2026, 09:16 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/1f8a48d3aba0.html"
-  },
-  {
-   "id": "b8ecf05da1d9",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "28 Dec 2026, 04:34 UTC",
-   "sources": "The Hacker News",
-   "url": "story/b8ecf05da1d9.html"
-  },
-  {
-   "id": "6f107b622ae4",
-   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "02 Jan 2027, 01:52 UTC",
-   "sources": "The Hacker News, BleepingComputer",
-   "url": "story/6f107b622ae4.html"
-  },
-  {
-   "id": "90eb99858eda",
-   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI)…",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "01 Jan 2027, 11:20 UTC",
-   "sources": "The Hacker News",
-   "url": "story/90eb99858eda.html"
-  },
-  {
-   "id": "2d88ff376e3e",
-   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "01 Jan 2027, 06:54 UTC",
-   "sources": "The Hacker News",
-   "url": "story/2d88ff376e3e.html"
-  },
-  {
-   "id": "278b500f7ddd",
-   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 15:49 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/278b500f7ddd.html"
   },
   {
    "id": "e18599940cbb",
@@ -541,6 +591,16 @@
    "url": "story/5183465130d0.html"
   },
   {
+   "id": "90eb99858eda",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI)…",
+   "priority": "Standard",
+   "category": "AI Risk Lab",
+   "date": "01 Jan 2027, 11:20 UTC",
+   "sources": "The Hacker News",
+   "url": "story/90eb99858eda.html"
+  },
+  {
    "id": "11193879d502",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies…",
@@ -561,24 +621,14 @@
    "url": "story/d8e15388f739.html"
   },
   {
-   "id": "d00067abeba3",
-   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
-   "summary": "",
+   "id": "278b500f7ddd",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "31 Dec 2026, 14:30 UTC",
-   "sources": "Dark Reading",
-   "url": "story/d00067abeba3.html"
-  },
-  {
-   "id": "48e72d623643",
-   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
-   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
-   "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "31 Dec 2026, 14:00 UTC",
-   "sources": "Dark Reading",
-   "url": "story/48e72d623643.html"
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 15:49 UTC",
+   "sources": "BleepingComputer",
+   "url": "story/278b500f7ddd.html"
   },
   {
    "id": "b0f0f1532c1e",
@@ -891,16 +941,6 @@
    "url": "story/d461037c15c2.html"
   },
   {
-   "id": "17a9de14ad22",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "26 Dec 2026, 15:32 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/17a9de14ad22.html"
-  },
-  {
    "id": "0897eed15c39",
    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it…",
@@ -921,54 +961,24 @@
    "url": "story/0b57e6e8be77.html"
   },
   {
-   "id": "99650fa7cd33",
-   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
-   "summary": "We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and…",
+   "id": "d00067abeba3",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "summary": "",
    "priority": "Standard",
-   "category": "Industry & Research",
-   "date": "31 Dec 2026, 15:44 UTC",
-   "sources": "Troy Hunt",
-   "url": "story/99650fa7cd33.html"
+   "category": "AI Risk Lab",
+   "date": "31 Dec 2026, 14:30 UTC",
+   "sources": "Dark Reading",
+   "url": "story/d00067abeba3.html"
   },
   {
-   "id": "c2f91f5b1a53",
-   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
-   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning…",
+   "id": "48e72d623643",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
    "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 14:15 UTC",
-   "sources": "The Record",
-   "url": "story/c2f91f5b1a53.html"
-  },
-  {
-   "id": "d16b2ade6a70",
-   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
-   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 13:15 UTC",
-   "sources": "The Record",
-   "url": "story/d16b2ade6a70.html"
-  },
-  {
-   "id": "c925fe82a2ab",
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "31 Dec 2026, 11:54 UTC",
-   "sources": "The Hacker News",
-   "url": "story/c925fe82a2ab.html"
-  },
-  {
-   "id": "9de55f857dce",
-   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis…",
-   "priority": "Standard",
-   "category": "Attacks & Breaches",
-   "date": "31 Dec 2026, 10:47 UTC",
-   "sources": "SecurityWeek",
-   "url": "story/9de55f857dce.html"
+   "category": "AI Risk Lab",
+   "date": "31 Dec 2026, 14:00 UTC",
+   "sources": "Dark Reading",
+   "url": "story/48e72d623643.html"
   },
   {
    "id": "d5d62ae2917e",
@@ -1241,14 +1251,54 @@
    "url": "story/e8b4068bee21.html"
   },
   {
-   "id": "ada30f1d438a",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take…",
+   "id": "99650fa7cd33",
+   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+   "summary": "We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and…",
    "priority": "Standard",
-   "category": "AI Risk Lab",
-   "date": "26 Dec 2026, 16:49 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/ada30f1d438a.html"
+   "category": "Industry & Research",
+   "date": "31 Dec 2026, 15:44 UTC",
+   "sources": "Troy Hunt",
+   "url": "story/99650fa7cd33.html"
+  },
+  {
+   "id": "c2f91f5b1a53",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 14:15 UTC",
+   "sources": "The Record",
+   "url": "story/c2f91f5b1a53.html"
+  },
+  {
+   "id": "d16b2ade6a70",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 13:15 UTC",
+   "sources": "The Record",
+   "url": "story/d16b2ade6a70.html"
+  },
+  {
+   "id": "c925fe82a2ab",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions…",
+   "priority": "Standard",
+   "category": "Patch Radar",
+   "date": "31 Dec 2026, 11:54 UTC",
+   "sources": "The Hacker News",
+   "url": "story/c925fe82a2ab.html"
+  },
+  {
+   "id": "9de55f857dce",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis…",
+   "priority": "Standard",
+   "category": "Attacks & Breaches",
+   "date": "31 Dec 2026, 10:47 UTC",
+   "sources": "SecurityWeek",
+   "url": "story/9de55f857dce.html"
   },
   {
    "id": "e539d5c89f97",
@@ -1669,16 +1719,6 @@
    "date": "28 Dec 2026, 03:04 UTC",
    "sources": "The Hacker News",
    "url": "story/1535b36aa7ac.html"
-  },
-  {
-   "id": "a4d4eb392296",
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and…",
-   "priority": "Standard",
-   "category": "Patch Radar",
-   "date": "26 Dec 2026, 14:31 UTC",
-   "sources": "BleepingComputer",
-   "url": "story/a4d4eb392296.html"
   }
  ]
 }

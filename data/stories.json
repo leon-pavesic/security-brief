@@ -1906,6 +1906,25 @@
    "instructions_checked": true
   },
   {
+   "id": "13b462a73952",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "published": "2027-01-02T12:30:52+00:00",
+   "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg",
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
+   "instructions": [
+    "There is no fix to install: the project lists no advisory for the incident on its security page , and its latest release shipped last week, before the breach.",
+    "Closing channels from a running Hub carries its own risk, according to Thorn, who counted 155 closures since the theft began and said 145 of them had their proceeds swept to the attacker in the next block."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "0897eed15c39",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1948,6 +1967,27 @@
    "instructions_checked": true
   },
   {
+   "id": "37b7c4e7b245",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "published": "2027-01-02T15:34:53+00:00",
+   "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console. The scope of the breach is below…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png",
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
+   "instructions": [
+    "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console.",
+    "In an advisory released on December 31, 2026, Foxit revealed that unknown attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials.",
+    "Users who have a separate Foxit eSign account or a legacy eSign Genie account are advised to change those passwords as well, and change it on other accounts if the same password has been reused.",
+    "Organizations using the Foxit eSign API should revoke and replace existing API keys and associated access tokens in accordance with Foxit's security guidance.\""
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "e11e4fb4ad53",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1956,7 +1996,7 @@
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
    "published": "2027-01-01T07:02:29+00:00",
-   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain…",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
    "cves": [],
    "first_seen": "2027-01-01T09:38:32.681624+00:00",
@@ -1969,6 +2009,47 @@
    "instructions_checked": true
   },
   {
+   "id": "aff5ac26cafc",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "published": "2027-01-02T12:00:38+00:00",
+   "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw02BlPmqsiAOIRGNyLAzDpS4blG4Vo8FrA0NlrOaf2Dwzw-NZhyphenhyphenisgC1aJdeU2p97bpZFoFWhrrVshK4_YAuII9gb3keD51B1QWecbaJMgl8-JNuK-6bgv9Av1s1cK5MA9r-zQj_VY2-qNv3C4oUY3eznpigvgEgDp87alwqY1UYpAoimwIgMbIK2oKM/s1600/almalinux.jpg",
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
+   "instructions": [
+    "Those users must set a new password before they can sign in to their central AlmaLinux account again.",
+    "Nothing matching the flaw appeared in the maintainers' advisory index as of today, and the newest entries there date from November 22, 2026.",
+    "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT , the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.",
+    "The reset still reaches each affected user's accounts.almalinux.org password, the credential for their account across the project's whole infrastructure."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "8a7c0776a5c4",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "published": "2027-01-02T12:25:16+00:00",
+   "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg",
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
+   "instructions": [
+    "Customers should confirm payment, app-install or identity requests through the company's app or its official number, the report advises.",
+    "A PIN, one-time code or card number should never be shared in chat, even with a verified account.",
+    "Rotate exposed app secrets, then revoke and replace tokens, starting with the ones that never expire."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "6f107b622ae4",
    "source": "thehackernews",
    "source_name": "The Hacker News",
@@ -1977,7 +2058,7 @@
    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "published": "2027-01-02T01:52:58+00:00",
-   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based…",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree separate iOS 27 clustehas been codenamed d0wnp0ur, a reference to an exploit chain called…",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
    "cves": [
     "CVE-2026-132519"
@@ -2723,23 +2804,6 @@
    "instructions_checked": true
   },
   {
-   "id": "17a9de14ad22",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "published": "2026-12-26T15:32:34+00:00",
-   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
-   "cves": [],
-   "first_seen": "2026-12-26T15:38:42.080758+00:00",
-   "image_checked": true,
-   "instructions": [],
-   "instructions_checked": true
-  },
-  {
    "id": "b31abb41083e",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2864,28 +2928,6 @@
    "instructions_checked": true
   },
   {
-   "id": "a4d4eb392296",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "published": "2026-12-26T14:31:40+00:00",
-   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
-   "cves": [],
-   "first_seen": "2026-12-26T15:38:42.080758+00:00",
-   "image_checked": true,
-   "instructions": [
-    "For those updating from a previous version, Kali recommends using the following commands to upgrade to the latest version.",
-    "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
-    "In the Kali Linux 2026.4 announcement , the developers explained that these security updates must first become available in Debian Testing before undergoing Kali's quality assurance testing and being distributed to users.",
-    "TicWatch Pro 3 users can also install and update apps directly through the NetHunter Store."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "9f189192657b",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -2972,27 +3014,6 @@
    "instructions_checked": true
   },
   {
-   "id": "ada30f1d438a",
-   "source": "bleepingcomputer",
-   "source_name": "BleepingComputer",
-   "official": false,
-   "source_type": "news",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "published": "2026-12-26T16:49:38+00:00",
-   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
-   "cves": [],
-   "first_seen": "2026-12-26T19:43:59.533609+00:00",
-   "image_checked": true,
-   "instructions": [
-    "In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and employees, and its systems.",
-    "In a Christmas Day update, Orlando Health said its IT teams continue to make progress in containing the ARTEX threat and are requiring password resets for employees.",
-    "In a Saturday update, Orlando Health said it believes the cyberattack has been contained and is working with its cybersecurity experits to verify that its systems are secure."
-   ],
-   "instructions_checked": true
-  },
-  {
    "id": "d93ab8ba10c8",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3059,6 +3080,28 @@
    "instructions_checked": true
   },
   {
+   "id": "872e5292b458",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+   "published": "2027-01-02T16:04:44+00:00",
+   "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2022/06/09/roblox.jpg",
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
+   "image_checked": true,
+   "instructions": [
+    "Affected players are advised to update Roblox, change their passwords, enable two-step verification, review active login sessions, and scan their computers for malware using trusted security software.",
+    "Roblox also recommends that players review their inventories for missing items and their purchase histories for unauthorized transactions since December 26.",
+    "Parents and guardians are advised to help their children scan their computers and change their passwords, including potentially changing passwords for other services accessed from the same computer, such as email and school accounts.",
+    "Roblox says it has signed affected players out of all sessions, released updates for its Windows and Mac applications and game servers, and changed server-side settings to block the attacks."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "5b681e89c940",
    "source": "bleepingcomputer",
    "source_name": "BleepingComputer",
@@ -3074,6 +3117,28 @@
    "image_checked": true,
    "instructions": [
     "The company also recommends using strong, unique passwords and regularly updating the security questions associated with online accounts."
+   ],
+   "instructions_checked": true
+  },
+  {
+   "id": "9fe2446d4f51",
+   "source": "bleepingcomputer",
+   "source_name": "BleepingComputer",
+   "official": false,
+   "source_type": "news",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "published": "2027-01-02T15:11:21+00:00",
+   "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful…",
+   "image": "https://www.bleepstatic.com/content/hl-images/2027/01/01/2026-header.jpg",
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
+   "image_checked": true,
+   "instructions": [
+    "After the incident, Microsoft published guidance on strengthening Intune administrative controls, and CISA urged U.S. organizations to implement the recommendations to prevent similar attacks.",
+    "In July, Microsoft warned that Windows users should expect more security updates as the company increasingly uses AI to discover vulnerabilities in its codebase.",
+    "Between April and July, hackers reportedly compromised AOMEI's update and notification infrastructure to distribute malware through the company's popular Windows backup software, impacting organizations in multiple countries.",
+    "The exposed data included credentials and firewall configuration files that could enable threat actors to gain unauthorized access to corporate networks."
    ],
    "instructions_checked": true
   },
@@ -3588,6 +3653,23 @@
    "image": null,
    "cves": [],
    "first_seen": "2027-01-01T22:55:39.880616+00:00",
+   "image_checked": true,
+   "instructions": [],
+   "instructions_checked": true
+  },
+  {
+   "id": "eeada6438817",
+   "source": "schneier",
+   "source_name": "Schneier on Security",
+   "official": false,
+   "source_type": "news",
+   "title": "I Was on Lex Fridman’s Podcast",
+   "link": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+   "published": "2027-01-02T15:56:14+00:00",
+   "summary": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here ). We talked about cryptography, AI, hacking…many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long, but the time flew by and it was all…",
+   "image": null,
+   "cves": [],
+   "first_seen": "2027-01-02T17:07:17.823770+00:00",
    "image_checked": true,
    "instructions": [],
    "instructions_checked": true
