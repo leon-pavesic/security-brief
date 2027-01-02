@@ -2003,6 +2003,29 @@
    "instructions_checked": true
   },
   {
+   "id": "6f107b622ae4",
+   "source": "thehackernews",
+   "source_name": "The Hacker News",
+   "official": false,
+   "source_type": "news",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "published": "2027-01-02T01:52:58+00:00",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based…",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "first_seen": "2027-01-02T03:19:37.790019+00:00",
+   "instructions": [
+    "To counter the threat, iPhone and iPad users are advised to update to the latest version.",
+    "Organizations are recommended to use mobile device management to list devices on iOS 27.0 through 27.2.1, and restrict their access until they update.",
+    "Website owners are advised to enforce a Content Security Policy (CSP), review third-party scripts on their sites, and check for any unrecognized scripts or iframe elements.",
+    "The latter, patched by Apple in October 2026 with iOS 27.2 and iPadOS 27.2, is a vulnerability in the WebKit Process Model that could enable a remote attacker to escape the Web Content sandbox."
+   ],
+   "instructions_checked": true
+  },
+  {
    "id": "90eb99858eda",
    "source": "thehackernews",
    "source_name": "The Hacker News",
